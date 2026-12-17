@@ -4,10 +4,11 @@
  "attempts": 24,
  "contacts": 24,
  "failures_excluded": 12,
- "people": 24,
+ "people": 29,
  "companies": 22,
- "with_crm_card": 19,
+ "with_crm_card": 21,
  "replied": 0,
+ "closed_inbox": 5,
  "first_date": "2026-12-15",
  "last_date": "2026-12-17",
  "per_day": {

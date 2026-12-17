@@ -156,9 +156,12 @@ def csv_text(rows, cols):
 
 EVENT_COLS = ["channel", "event_at_ist", "event_date_ist", "company", "person", "target",
               "campaign_icp", "result", "detail", "crm_card_id", "crm_company_id"]
-PEOPLE_COLS = ["channel", "company", "person", "target", "campaign_icp", "first_contact_ist",
-               "last_contact_ist", "contacts", "latest_result", "replied",
+PEOPLE_COLS = ["channel", "company", "person", "target", "campaign_icp", "status",
+               "first_contact_ist", "last_contact_ist", "contacts", "latest_result", "replied",
                "crm_card_id", "crm_company_id"]
+# a closed inbox is not a failure to hide: the account exists and refused the DM, so it is marked
+# rather than counted. It keeps the person out of the next batch without polluting the send totals.
+CLOSED = re.compile(r"closed inbox", re.I)
 # attempts that reached nobody (closed inbox, no_connect, cap hit) are excluded from the ledgers.
 # Their reasons stay in the source send logs, and summary.json records how many were excluded.
 
@@ -194,7 +197,25 @@ def build_x(cards, icps):
             "crm_card_id": (cards.get(norm(company)) or {}).get("id", ""),
             "crm_company_id": (cards.get(norm(company)) or {}).get("companyId", ""),
         })
-    return events, rollup([e for e in events if e["result"] == "sent"], "x")
+    people = rollup([e for e in events if e["result"] == "sent"], "x")
+    delivered = {r["target"].lower() for r in people}
+    closed = {}
+    for e in events:
+        if e["result"] == "sent" or not CLOSED.search(str(e.get("detail") or "")):
+            continue
+        if e["target"].lower() in delivered:
+            continue
+        r = closed.setdefault(e["target"].lower(), {
+            "channel": "x", "company": e["company"], "person": e["person"], "target": e["target"],
+            "campaign_icp": e["campaign_icp"], "status": "closed_inbox",
+            "first_contact_ist": "", "last_contact_ist": "", "contacts": 0,
+            "latest_result": "closed inbox", "replied": "",
+            "crm_card_id": e["crm_card_id"], "crm_company_id": e["crm_company_id"]})
+        for k in ("campaign_icp", "company", "crm_card_id"):
+            if not r[k] and e[k]:
+                r[k] = e[k]
+    people = sorted(people + list(closed.values()), key=lambda r: (r["company"], r["person"]))
+    return events, people
 
 
 def build_linkedin(cards, icps):
@@ -282,6 +303,7 @@ def summary(events, people, channel, failed=0):
         "companies": len({e["company"] for e in events if e["company"]}),
         "with_crm_card": len({p["company"] for p in people if p["crm_card_id"]}),
         "replied": sum(1 for p in people if p.get("replied") == "yes"),
+        "closed_inbox": sum(1 for p in people if p.get("status") == "closed_inbox"),
         "first_date": dates[0] if dates else "",
         "last_date": dates[-1] if dates else "",
         "per_day": dict(sorted(per_day.items())),
