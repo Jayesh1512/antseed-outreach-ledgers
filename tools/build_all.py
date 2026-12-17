@@ -294,6 +294,26 @@ def main():
     push = "--push" in sys.argv
     quiet = "--quiet" in sys.argv
     os.makedirs(CACHE, exist_ok=True)
+    lock = os.path.join(CACHE, "build.lock")
+    try:
+        if os.path.exists(lock) and datetime.datetime.now().timestamp() - os.path.getmtime(lock) < 600:
+            if not quiet:
+                print("another build is running, skipping")
+            return 0
+        open(lock, "w").write(str(os.getpid()))
+    except Exception:
+        pass
+    try:
+        return _main(push, quiet)
+    finally:
+        try:
+            os.remove(lock)
+        except Exception:
+            pass
+
+
+def _main(push, quiet):
+    os.makedirs(CACHE, exist_ok=True)
     m = crm_client()
     cards = crm_cards(m)
 
