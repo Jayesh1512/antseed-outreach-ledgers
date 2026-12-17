@@ -1,18 +1,18 @@
 {
  "channel": "x",
- "events": 23,
- "attempts": 23,
- "contacts": 23,
+ "events": 24,
+ "attempts": 24,
+ "contacts": 24,
  "failures_excluded": 12,
- "people": 23,
- "companies": 21,
- "with_crm_card": 18,
+ "people": 24,
+ "companies": 22,
+ "with_crm_card": 19,
  "replied": 0,
  "first_date": "2026-12-15",
  "last_date": "2026-12-17",
  "per_day": {
   "2026-12-15": 5,
   "2026-12-16": 8,
-  "2026-12-17": 10
+  "2026-12-17": 11
  }
 }
