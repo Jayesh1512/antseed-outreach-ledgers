@@ -1,9 +1,9 @@
 {
  "channel": "x",
- "events": 25,
- "attempts": 25,
- "contacts": 16,
- "people": 19,
+ "events": 26,
+ "attempts": 26,
+ "contacts": 17,
+ "people": 20,
  "companies": 14,
  "with_crm_card": 0,
  "replied": 0,
@@ -12,6 +12,6 @@
  "per_day": {
   "2026-12-15": 5,
   "2026-12-16": 8,
-  "2026-12-17": 3
+  "2026-12-17": 4
  }
 }
