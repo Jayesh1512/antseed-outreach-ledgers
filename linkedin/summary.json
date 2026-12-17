@@ -1,12 +1,12 @@
 {
  "channel": "linkedin",
- "events": 569,
- "attempts": 569,
- "contacts": 569,
+ "events": 570,
+ "attempts": 570,
+ "contacts": 570,
  "failures_excluded": 522,
- "people": 543,
- "companies": 354,
- "with_crm_card": 352,
+ "people": 544,
+ "companies": 355,
+ "with_crm_card": 353,
  "replied": 6,
  "closed_inbox": 0,
  "first_date": "2026-11-29",
@@ -24,6 +24,6 @@
   "2026-12-14": 4,
   "2026-12-15": 118,
   "2026-12-16": 59,
-  "2026-12-17": 15
+  "2026-12-17": 16
  }
 }
