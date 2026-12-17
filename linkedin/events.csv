@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 16:25 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 16:30 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -555,3 +555,4 @@ linkedin,2026-12-16 19:50,2026-12-16,Cognigy,Jaimie Spears,http://www.linkedin.c
 linkedin,2026-12-16 19:57,2026-12-16,Cognigy,Michael Gruen,http://www.linkedin.com/in/michaelgruen1,Voice Agents,sent,1216-873,aac695f9-7b2d-45c9-ac85-2844cc5ebc08,67030c35-f878-413a-a1d7-ae847b79f5d2
 linkedin,2026-12-16 20:04,2026-12-16,Maximem Synap,Anish Yadav,http://www.linkedin.com/in/visy-ani,"Knowledge base, notes and second brain",sent,1216-874,d46e355c-8dcf-487f-bab4-77a91eed4918,3fd61711-8982-4343-b9b5-6e6f06e224d1
 linkedin,2026-12-17 16:21,2026-12-17,Kai,Victor Kwok,https://linkedin.com/in/victor-kwok-8979404a/,"AI image, design and creative tooling",sent,1205-508,f26777cf-83fc-4994-b78c-a5a1d648ab48,32aec15e-cf8b-4549-a14e-81684e86b8e1
+linkedin,2026-12-17 16:27,2026-12-17,testifly,Eyal Nayowitz,https://www.linkedin.com/in/eyal-nayowitz-54934112/,AI automation and agent orchestration,sent,1207-571,144fc1a5-6844-44a1-8051-d5e5726290a0,f9697d0f-dd28-41a6-a9f5-fdaf10e8b6b0

@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 16:25 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 16:30 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -519,6 +519,7 @@ linkedin,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559
 linkedin,tauric research,Edward Sun,https://linkedin.com/in/edward-sun-208b73203,AI search and research tools,2026-12-16 03:03,2026-12-16 03:03,1,sent,,26824c83-0880-4ff8-8875-649f38c0a855,03ad9892-632e-4455-9bd9-13f11a43b4de
 linkedin,teaflask,Ragav Sachdeva,https://www.linkedin.com/in/ragavsachdeva/,AI automation and agent orchestration,2026-12-15 22:51,2026-12-15 22:51,1,sent,,cba00501-c274-4d8a-85d0-698e2a552743,d20a5a80-5fad-426d-b7c2-ca9b58f922e7
 linkedin,teamily ai,Yize Wang,https://linkedin.com/in/yize-wang-8345a6396,Social media and content repurposing,2026-12-15 22:23,2026-12-15 22:23,1,sent,,f4f8262f-a7d7-4e66-95b3-8237ae113e54,28701a9b-1001-44e6-b1bc-7e3bfeaed778
+linkedin,testifly,Eyal Nayowitz,https://www.linkedin.com/in/eyal-nayowitz-54934112/,AI automation and agent orchestration,2026-12-17 16:27,2026-12-17 16:27,1,sent,,144fc1a5-6844-44a1-8051-d5e5726290a0,f9697d0f-dd28-41a6-a9f5-fdaf10e8b6b0
 linkedin,three.dev,Mike Dougherty,https://linkedin.com/in/mikedougherty,"AI infra tooling: RAG, evals, observability",2026-12-15 01:49,2026-12-15 01:49,1,sent,,f6542094-ca24-481d-8593-d568ad3cbeb1,3effff96-c962-4371-8636-d8581be257d2
 linkedin,tiden,Nitin T. Deshmukh,https://linkedin.com/in/deshmukh-nitin,AI coding agents and code tooling,2026-12-11 08:20,2026-12-11 08:20,1,sent,,a2b33844-3d6e-424e-ae16-b188beb5e388,0f89b508-a9cd-49c7-b615-b5e81caa2c18
 linkedin,tracex,Alexey Zinoviev,https://linkedin.com/in/aszinoviev,,2026-12-16 19:00,2026-12-16 19:00,1,sent,,2d1af446-5d11-4b31-93a2-1b6fc680a1c9,c3f834ec-c730-4de4-8a32-0defda808b81
