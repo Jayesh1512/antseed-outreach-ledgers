@@ -1,7 +1,6 @@
-# generated_at 2026-12-17 13:44 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 13:45 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,first_contact_ist,last_contact_ist,attempts,contacts,failures,latest_result,replied,crm_card_id,crm_company_id
 x,,@LibreChatAI,@LibreChatAI,,,,1,0,1,failed,,,
-x,,@descript,@descript,,2026-12-17 13:44,2026-12-17 13:44,1,1,0,sent,,,
 x,,@marvin_tong,@marvin_tong,,,,2,0,2,failed,,,
 x,,@scottshics,@scottshics,,,,1,0,1,failed,,,
 x,Agent Zero,Agent Zero (brand),@Agent0ai,,2026-12-16 12:36,2026-12-16 12:36,1,1,0,sent,,,
@@ -10,6 +9,7 @@ x,Command Code,Ahmad Awais,@MrAhmadAwais,,2026-12-15 19:20,2026-12-15 19:20,1,1,
 x,CrewAI,"Joao Moura, founder",@joaomdmoura,,2026-12-16 00:18,2026-12-16 00:18,2,1,1,sent,,,
 x,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,2026-12-15 17:40,2026-12-15 17:40,1,1,0,sent,,,
 x,DXAP - Agentic Trading Protocol,DX Research Group (brand),@DXRGai,,2026-12-16 12:38,2026-12-16 12:38,1,1,0,sent,,,
+x,Descript,Descript (brand account),@descript,,2026-12-17 13:44,2026-12-17 13:44,1,1,0,sent,,,
 x,Dify,Dify (brand account),@dify_ai,,2026-12-17 12:54,2026-12-17 12:54,1,1,0,sent,,,
 x,Digen AI,Digen AI (brand),@Digen_AI,,2026-12-15 19:14,2026-12-15 19:14,1,1,0,sent,,,
 x,Ekko Studio,Ekko Studio Bot,@ekkostudio,,2026-12-16 12:37,2026-12-16 12:37,1,1,0,sent,,,

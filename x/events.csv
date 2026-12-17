@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 13:44 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 13:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,,
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,,
@@ -28,4 +28,4 @@ x,2026-12-17 12:52,2026-12-17,Cline,Cline (brand account),@cline,,sent,Cline @cl
 x,2026-12-17 12:54,2026-12-17,Dify,Dify (brand account),@dify_ai,,sent,Dify @dify_ai,,
 x,2026-12-17 12:56,2026-12-17,Open WebUI,Open WebUI (brand account),@openwebui,,sent,Open WebUI @OpenWebUI,,
 x,2026-12-17 12:58,2026-12-17,,@LibreChatAI,@LibreChatAI,,failed,closed inbox,,
-x,2026-12-17 13:44,2026-12-17,,@descript,@descript,,sent,Descript @descript,,
+x,2026-12-17 13:44,2026-12-17,Descript,Descript (brand account),@descript,,sent,Descript @descript,,
