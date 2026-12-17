@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 03:20 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 03:25 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -281,6 +281,7 @@ linkedin,Pexo,Evan Liao,https://linkedin.com/in/evanliaoq,,,2026-12-02 18:21,202
 linkedin,Phonely,Nisal Ranasinghe,https://www.linkedin.com/in/nisalr/,Voice Agents,,2026-12-01 19:23,2026-12-01 19:23,1,sent,,a14ce620-e399-48f7-9dfe-2b27cfea37ff,6cc21b0d-d8f7-49c6-8e5b-efcc07e70e53
 linkedin,Pika,Madi Khamitbekov,https://linkedin.com/in/khmadi,AI creative generation platforms (multi-model aggregators),,2026-12-16 18:03,2026-12-16 18:03,1,sent,,3281f7ce-5ff6-4f0a-9ffa-21e7af04449f,c808592b-6387-4b26-b8ac-c397fbfe9d41
 linkedin,Ploid,Kevin Wang,https://linkedin.com/in/kevin-wang-02a801232,,,2026-12-03 07:40,2026-12-03 07:40,1,sent,,49668da7-41e0-48f7-9f39-fabf52346a3e,78c2b9e1-a4fc-4b3b-8d89-d29a979f41f5
+linkedin,Plurai Simulation,Ilan Kadar,http://www.linkedin.com/in/ilan-kadar,AI Infra,,2026-12-18 03:21,2026-12-18 03:21,1,sent,,96b8892b-a92c-4f19-8e2e-d3109d6deb98,79ede0f1-fcee-4282-b064-05a134a5fdef
 linkedin,Plurio,Denis Pushkin,https://www.linkedin.com/in/densmr/,,,2026-11-30 01:13,2026-11-30 01:13,1,sent,,f3536553-5f44-4f50-b596-601e8554da5d,1a51c3aa-712c-4472-8343-b2c8ded82df8
 linkedin,Plurio,Kirill Kasimskiy,https://www.linkedin.com/in/kirill-kasimskiy/,,,2026-11-30 01:12,2026-11-30 01:12,1,sent,,f3536553-5f44-4f50-b596-601e8554da5d,1a51c3aa-712c-4472-8343-b2c8ded82df8
 linkedin,Plurio,Seva Ustinov,https://www.linkedin.com/in/sevaustinov/,,,2026-11-30 01:11,2026-11-30 01:11,1,sent,,f3536553-5f44-4f50-b596-601e8554da5d,1a51c3aa-712c-4472-8343-b2c8ded82df8
