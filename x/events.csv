@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 16:54 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:00 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
@@ -19,3 +19,4 @@ x,2026-12-17 12:56,2026-12-17,Open WebUI,Open WebUI (brand account),@openwebui,,
 x,2026-12-17 13:44,2026-12-17,Descript,Descript (brand account),@descript,,sent,Descript @descript,e6f29fa7-1961-4eb7-a579-e1b67c14d232,c9c5c7c0-66ce-4302-9f83-540787a27c73
 x,2026-12-17 16:41,2026-12-17,pi,pi (brand account),@pidotdev,,sent,Pi @pidotdev,,
 x,2026-12-17 16:54,2026-12-17,13.Strixstrix.aiCLI Agents,13.Strixstrix.aiCLI Agents (brand account),@strix_ai,,sent,Strix @strix_ai,,
+x,2026-12-17 17:00,2026-12-17,17.HighLevelwww.gohighlevel.com,17.HighLevelwww.gohighlevel.com (brand account),@gohighlevel,,sent,HighLevel @gohighlevel,,
