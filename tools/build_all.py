@@ -387,6 +387,12 @@ def _main(push, quiet):
                        cwd=ROOT, check=False)
         r = subprocess.run(["git", "push", "-q", "origin", "main"], cwd=ROOT,
                            capture_output=True, text=True)
+        if r.returncode != 0:
+            # another writer (worker hook vs cron tick) can land a commit between add and push
+            subprocess.run(["git", "pull", "--rebase", "--autostash", "-q", "origin", "main"],
+                           cwd=ROOT, check=False)
+            r = subprocess.run(["git", "push", "-q", "origin", "main"], cwd=ROOT,
+                               capture_output=True, text=True)
         print(("pushed " + msg) if r.returncode == 0 else f"push failed: {r.stderr.strip()[:160]}")
     return 0
 
