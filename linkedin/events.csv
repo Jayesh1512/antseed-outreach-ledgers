@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 17:06 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:10 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -562,3 +562,4 @@ linkedin,2026-12-17 16:47,2026-12-17,Convin,Mahen Parameshwar,https://linkedin.c
 linkedin,2026-12-17 16:53,2026-12-17,Overmind,Sam Brunt,https://linkedin.com/in/sam-brunt-30b5b9a8,AI education and tutoring,sent,1207-586,34c9fe1c-6e95-45f0-a1ce-722b68847288,91221239-e77f-4c7f-9d2e-ec46c0209566
 linkedin,2026-12-17 16:59,2026-12-17,Specsight,Ola Piętka,https://linkedin.com/in/olapietka,"AI infra tooling: RAG, evals, observability",sent,1207-587,0c305ed1-8e5e-4a40-b8e6-193d481e3e3f,020d90d6-662e-4e3b-8419-8907ca15f46d
 linkedin,2026-12-17 17:05,2026-12-17,Maxma,Yurong Fan,https://linkedin.com/in/yurongfan,AI automation and agent orchestration,sent,1207-588,c52b76ab-5aad-4d0f-b666-122ebc981980,e62718cf-6b1d-4625-be5c-95a3293548b7
+linkedin,2026-12-17 17:10,2026-12-17,Beam,Benjamin Parker,https://linkedin.com/in/benjamin-parker-609a05b5,AI automation and agent orchestration,sent,1207-593,4b7b7f56-886b-406e-8257-a85cbe27519d,49bc2efb-5dfc-49bb-bd10-f7e17f82ee9d

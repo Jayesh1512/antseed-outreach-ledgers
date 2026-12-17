@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 17:06 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:10 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -40,6 +40,7 @@ linkedin,Autonomyware,Yannick Selg,https://linkedin.com/in/yannick-selg,AI autom
 linkedin,Autorys,Richard Market,https://linkedin.com/in/richardmarket,Voice Agents,2026-12-04 07:34,2026-12-04 07:34,1,sent,,9fc74e3f-a82f-4ddb-80cd-65b06953f544,5a325dca-517d-4659-993b-6116c5b879f7
 linkedin,Axari,Komal Shah,https://linkedin.com/in/komal-shah-a1893214,AI security and compliance,2026-12-04 07:10,2026-12-04 07:10,1,sent,,dddf42b3-fa26-420e-9db5-e205b08d268f,60682e13-995f-46b4-84c2-21539d199b48
 linkedin,Axari,Xiaoyun Zhu,https://linkedin.com/in/xiaoyunzhu,AI security and compliance,2026-12-04 07:06,2026-12-04 07:06,1,sent,,dddf42b3-fa26-420e-9db5-e205b08d268f,60682e13-995f-46b4-84c2-21539d199b48
+linkedin,Beam,Benjamin Parker,https://linkedin.com/in/benjamin-parker-609a05b5,AI automation and agent orchestration,2026-12-17 17:10,2026-12-17 17:10,1,sent,,4b7b7f56-886b-406e-8257-a85cbe27519d,49bc2efb-5dfc-49bb-bd10-f7e17f82ee9d
 linkedin,Belki,Bertel Skjellerup,https://linkedin.com/in/bertel-skjellerup-58ab612a,GTM and Marketing,2026-12-02 22:24,2026-12-02 22:24,1,sent,,8e58a4c2-9e87-4eba-960f-6bcc3b8f8f19,85bda501-e86b-42c8-a9c2-90434bd158c5
 linkedin,Bland,Michael Burke,https://linkedin.com/in/michael-burke-223285175,Voice Agents,2026-12-04 07:25,2026-12-04 07:25,1,sent,,a9f11684-820b-403d-ac16-5ed69a12bfac,4ff2a7b6-a9ee-47df-8a9d-6652559e5598
 linkedin,Bland,Taylor Hyde,https://linkedin.com/in/taylor-hyde,Voice Agents,2026-12-04 07:29,2026-12-04 07:29,1,sent,,a9f11684-820b-403d-ac16-5ed69a12bfac,4ff2a7b6-a9ee-47df-8a9d-6652559e5598
