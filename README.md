@@ -3,11 +3,11 @@
 One repo, two channels, rebuilt from the send logs and enriched with the live CRM.
 Kept private on purpose: the rows are real people and companies we have contacted.
 
-    x/events.csv         one row per X DM attempt (sent or failed)
-    x/people.csv         one row per handle, rolled up
-    x/summary.json       totals, per-day counts, date range
-    linkedin/events.csv  one row per LinkedIn invite attempt, every result
-    linkedin/people.csv  one row per person, rolled up
+    x/events.csv         one row per delivered X DM
+    x/people.csv         one row per handle reached, rolled up
+    x/summary.json       totals, per-day counts, date range, excluded-attempt count
+    linkedin/events.csv  one row per LinkedIn invite that reached someone
+    linkedin/people.csv  one row per person reached, rolled up
     linkedin/summary.json
 
 ## Columns
@@ -16,14 +16,19 @@ events.csv: channel, event_at_ist, event_date_ist, company, person, target, camp
 result, detail, crm_card_id, crm_company_id
 
 people.csv: channel, company, person, target, campaign_icp, first_contact_ist,
-last_contact_ist, attempts, contacts, failures, latest_result, replied, crm_card_id,
-crm_company_id
+last_contact_ist, contacts, latest_result, replied, crm_card_id, crm_company_id
 
-## What counts as a contact
+## What is in the ledgers
 
-  X          result = sent. A failed send is an attempt on the person's row, not a contact.
-  LinkedIn   sent, sent_unverified, already_pending, already_connected. `error`, `no_connect`
-             and `limit_hit` are attempts only: limit_hit is our cap, not a person's fault.
+Only people we actually reached. An attempt that delivered nothing (closed inbox, no_connect,
+error, our own daily cap, a diagnostic row) is not written here at all, so no row is a maybe.
+
+  X          result = sent
+  LinkedIn   sent, sent_unverified, already_pending, already_connected
+
+The excluded attempts are still in the source send logs, and each `summary.json` records how many
+were left out (`failures_excluded`) so the totals reconcile against the raw log rather than
+silently shrinking.
 
 `replied` is set from the replier ledger for LinkedIn; X has no reply rail yet, so the column
 stays empty there rather than guessing from the Chat UI.

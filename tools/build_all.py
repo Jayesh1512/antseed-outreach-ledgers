@@ -157,8 +157,10 @@ def csv_text(rows, cols):
 EVENT_COLS = ["channel", "event_at_ist", "event_date_ist", "company", "person", "target",
               "campaign_icp", "result", "detail", "crm_card_id", "crm_company_id"]
 PEOPLE_COLS = ["channel", "company", "person", "target", "campaign_icp", "first_contact_ist",
-               "last_contact_ist", "attempts", "contacts", "failures", "latest_result",
-               "replied", "crm_card_id", "crm_company_id"]
+               "last_contact_ist", "contacts", "latest_result", "replied",
+               "crm_card_id", "crm_company_id"]
+# attempts that reached nobody (closed inbox, no_connect, cap hit) are excluded from the ledgers.
+# Their reasons stay in the source send logs, and summary.json records how many were excluded.
 
 LI_CONTACT = {"sent", "sent_unverified", "already_pending", "already_connected"}
 
@@ -192,7 +194,7 @@ def build_x(cards, icps):
             "crm_card_id": (cards.get(norm(company)) or {}).get("id", ""),
             "crm_company_id": (cards.get(norm(company)) or {}).get("companyId", ""),
         })
-    return events, rollup(events, "x")
+    return events, rollup([e for e in events if e["result"] == "sent"], "x")
 
 
 def build_linkedin(cards, icps):
@@ -231,7 +233,7 @@ def build_linkedin(cards, icps):
             "crm_company_id": (cards.get(norm(company)) or {}).get("companyId", ""),
         })
     events.sort(key=lambda e: e["event_at_ist"])
-    people = rollup(events, "linkedin")
+    people = rollup([e for e in events if e["result"] in LI_CONTACT], "linkedin")
     for row in people:
         key = (norm(row["company"]), norm(row["person"]))
         row["replied"] = "yes" if key in replies else ""
@@ -245,18 +247,13 @@ def rollup(events, channel):
         r = by.setdefault(key, {"channel": channel, "company": e["company"], "person": e["person"],
                                 "target": e["target"], "campaign_icp": e["campaign_icp"],
                                 "first_contact_ist": None, "last_contact_ist": None,
-                                "attempts": 0, "contacts": 0, "failures": 0,
+                                "contacts": 0,
                                 "latest_result": "", "replied": "",
                                 "crm_card_id": e["crm_card_id"], "crm_company_id": e["crm_company_id"]})
-        r["attempts"] += 1
-        contacted = (e["result"] == "sent") if channel == "x" else (e["result"] in LI_CONTACT)
-        if contacted:
-            r["contacts"] += 1
-            if not r["first_contact_ist"]:
-                r["first_contact_ist"] = e["event_at_ist"]
-            r["last_contact_ist"] = e["event_at_ist"]
-        else:
-            r["failures"] += 1
+        r["contacts"] += 1
+        if not r["first_contact_ist"]:
+            r["first_contact_ist"] = e["event_at_ist"]
+        r["last_contact_ist"] = e["event_at_ist"]
         r["latest_result"] = e["result"]
         if not r["campaign_icp"]:
             r["campaign_icp"] = e["campaign_icp"]
@@ -268,7 +265,7 @@ def is_contact(result, channel):
     return (result == "sent") if channel == "x" else (result in LI_CONTACT)
 
 
-def summary(events, people, channel):
+def summary(events, people, channel, failed=0):
     dates = sorted({e["event_date_ist"] for e in events})
     per_day = {}
     for e in events:
@@ -280,6 +277,7 @@ def summary(events, people, channel):
         "events": len(events),
         "attempts": len(events),
         "contacts": contacts,
+        "failures_excluded": failed,
         "people": len(people),
         "companies": len({e["company"] for e in events if e["company"]}),
         "with_crm_card": len({p["company"] for p in people if p["crm_card_id"]}),
@@ -330,13 +328,15 @@ def _main(push, quiet):
 
     changed = []
     stamp = datetime.datetime.now(TZ).strftime("%Y-%m-%d %H:%M IST")
-    for ch, events, people in (("x", x_events, x_people), ("linkedin", li_events, li_people)):
+    for ch, all_events, people in (("x", x_events, x_people), ("linkedin", li_events, li_people)):
+        events = [e for e in all_events if is_contact(e["result"], ch)]
+        fails = [e for e in all_events if not is_contact(e["result"], ch)]
         head = f"# generated_at {stamp} from the send log and live CRM - do not edit by hand\n"
         if write_if_changed(os.path.join(ROOT, ch, "events.csv"), head + csv_text(events, EVENT_COLS)):
             changed.append(f"{ch}/events.csv")
         if write_if_changed(os.path.join(ROOT, ch, "people.csv"), head + csv_text(people, PEOPLE_COLS)):
             changed.append(f"{ch}/people.csv")
-        s = summary(events, people, ch)
+        s = summary(events, people, ch, len(fails))
         if write_if_changed(os.path.join(ROOT, ch, "summary.json"), json.dumps(s, indent=1) + "\n"):
             changed.append(f"{ch}/summary.json")
         if not quiet:

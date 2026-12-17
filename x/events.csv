@@ -1,31 +1,19 @@
-# generated_at 2026-12-17 13:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 13:47 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,,
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,,
-x,2026-12-15 19:00,2026-12-15,Together,"Ce Zhang, CTO",@ce_zhang,,failed,,,
 x,2026-12-15 19:04,2026-12-15,Together,"Ce Zhang, CTO",@ce_zhang,,sent,Ce Zhang @ce_zhang,,
 x,2026-12-15 19:14,2026-12-15,Digen AI,Digen AI (brand),@Digen_AI,,sent,digen.ai @Digen_AI,,
 x,2026-12-15 19:20,2026-12-15,Command Code,Ahmad Awais,@MrAhmadAwais,,sent,Ahmad Awais @MrAhmadAwais,,
-x,2026-12-16 00:04,2026-12-16,CrewAI,"Joao Moura, founder",@joaomdmoura,,failed,"locator.click: Target page, context or browser has been closed",,
-x,2026-12-16 00:05,2026-12-16,Menlo Research,Daniel Ong,@dan_menlo,,failed,"locator.click: Target page, context or browser has been closed",,
-x,2026-12-16 00:05,2026-12-16,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,failed,"locator.click: Target page, context or browser has been closed",,
-x,2026-12-16 00:06,2026-12-16,,@marvin_tong,@marvin_tong,,failed,"locator.click: Target page, context or browser has been closed",,
 x,2026-12-16 00:18,2026-12-16,CrewAI,"Joao Moura, founder",@joaomdmoura,,sent,João Moura @joaomdmoura,,
 x,2026-12-16 00:19,2026-12-16,Menlo Research,Daniel Ong,@dan_menlo,,sent,Daniel Ong @dan_menlo,,
 x,2026-12-16 00:21,2026-12-16,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,sent,ag @ashokgelal,,
-x,2026-12-16 00:22,2026-12-16,,@marvin_tong,@marvin_tong,,failed,closed inbox,,
 x,2026-12-16 12:36,2026-12-16,Agent Zero,Agent Zero (brand),@Agent0ai,,sent,Agent Zero @Agent0ai,,
 x,2026-12-16 12:37,2026-12-16,Ekko Studio,Ekko Studio Bot,@ekkostudio,,sent,Ekko Studio Bot @ekkostudio,,
 x,2026-12-16 12:38,2026-12-16,DXAP - Agentic Trading Protocol,DX Research Group (brand),@DXRGai,,sent,DX Research Group @DXRGai,,
-x,2026-12-16 12:39,2026-12-16,Giza,Renc Korzay,@renckorzay,,failed,"keyboard.type: Target page, context or browser has been closed",,
 x,2026-12-16 12:45,2026-12-16,Giza,Renc Korzay,@renckorzay,,sent,Renç Korzay @renckorzay,,
 x,2026-12-16 12:47,2026-12-16,Kite AI,"Chi Zhang, CEO Kite AI",@ChiZhangData,,sent,Chi Zhang @ChiZhangData,,
-x,2026-12-16 19:49,2026-12-16,,@scottshics,@scottshics,,failed,"locator.click: Timeout 30000ms exceeded.
-Call log:
-[2m  - waiting for getByRole('button', { name: /^(New chat|New message)$/i }).first()[22m
-",,
 x,2026-12-17 12:52,2026-12-17,Cline,Cline (brand account),@cline,,sent,Cline @cline,,
 x,2026-12-17 12:54,2026-12-17,Dify,Dify (brand account),@dify_ai,,sent,Dify @dify_ai,,
 x,2026-12-17 12:56,2026-12-17,Open WebUI,Open WebUI (brand account),@openwebui,,sent,Open WebUI @OpenWebUI,,
-x,2026-12-17 12:58,2026-12-17,,@LibreChatAI,@LibreChatAI,,failed,closed inbox,,
 x,2026-12-17 13:44,2026-12-17,Descript,Descript (brand account),@descript,,sent,Descript @descript,,

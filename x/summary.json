@@ -1,9 +1,10 @@
 {
  "channel": "x",
- "events": 26,
- "attempts": 26,
+ "events": 17,
+ "attempts": 17,
  "contacts": 17,
- "people": 20,
+ "failures_excluded": 9,
+ "people": 17,
  "companies": 15,
  "with_crm_card": 0,
  "replied": 0,
