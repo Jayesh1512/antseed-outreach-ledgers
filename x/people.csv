@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 17:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:06 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 x,13.Strixstrix.aiCLI Agents,13.Strixstrix.aiCLI Agents (brand account),@strix_ai,,2026-12-17 16:54,2026-12-17 16:54,1,sent,,,
 x,17.HighLevelwww.gohighlevel.com,17.HighLevelwww.gohighlevel.com (brand account),@gohighlevel,,2026-12-17 17:00,2026-12-17 17:00,1,sent,,,
@@ -15,6 +15,7 @@ x,Ekko Studio,Ekko Studio Bot,@ekkostudio,,2026-12-16 12:37,2026-12-16 12:37,1,s
 x,Ekko Studio,ekko (operator),@lumao_2026,,2026-12-15 18:43,2026-12-15 18:43,1,sent,,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
 x,Giza,Renc Korzay,@renckorzay,,2026-12-16 12:45,2026-12-16 12:45,1,sent,,d72be053-ceb2-4ffc-95cd-2445a7746fcf,ebf9875f-a895-4560-a3d7-f104a5d6ac91
 x,Kite AI,"Chi Zhang, CEO Kite AI",@ChiZhangData,,2026-12-16 12:47,2026-12-16 12:47,1,sent,,08109cee-c0d5-4928-b010-855bd985d6b6,3c996764-65b2-4e17-a143-3d2510f2ce58
+x,Langchain,Langchain (brand account),@LangChain,,2026-12-17 17:06,2026-12-17 17:06,1,sent,,235b9b56-b695-44ad-aa40-267470432ec3,f21281d6-b739-4158-8025-418f7a721399
 x,Menlo Research,Daniel Ong,@dan_menlo,,2026-12-16 00:19,2026-12-16 00:19,1,sent,,6d583ac1-a1d0-4f57-97b1-235bdcb979cf,2d4116d8-a370-4f8a-9f5a-de2e87480aaa
 x,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,2026-12-16 00:21,2026-12-16 00:21,1,sent,,38505130-49df-4300-a2f7-b0d1e7e1f1bb,e284792a-52b9-4436-8ebe-5511b958fd18
 x,Open WebUI,Open WebUI (brand account),@openwebui,,2026-12-17 12:56,2026-12-17 12:56,1,sent,,d369a5b8-2f29-4aba-8b4e-a7930b2572fd,5afdf027-5b27-406e-af76-8961e7fbc391

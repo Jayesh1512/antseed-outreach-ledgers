@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 17:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:06 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -193,6 +193,7 @@ linkedin,Machgtm,Vaibhav Verma,https://www.linkedin.com/in/vaibhavverma2/,AI sal
 linkedin,Maneki AI,Heyang Huang,https://www.linkedin.com/in/heyang-huang-5a89661b0/,Trading Agents,2026-12-01 18:49,2026-12-01 18:49,1,sent,,2927833f-2568-44b2-8d61-775d05e056e2,02094e3a-3b78-4624-a187-38caeeb67807
 linkedin,Maximem AI,Gaurav Dadhich,https://www.linkedin.com/in/gauravdadhich,,2026-12-04 12:46,2026-12-04 12:46,1,sent,,38c27a70-b5f8-480f-bfd4-b41a09c52d00,72cd2632-b52f-4148-ae75-ce0a8fe1f7bf
 linkedin,Maximem Synap,Anish Yadav,http://www.linkedin.com/in/visy-ani,"Knowledge base, notes and second brain",2026-12-16 20:04,2026-12-16 20:04,1,sent,,d46e355c-8dcf-487f-bab4-77a91eed4918,3fd61711-8982-4343-b9b5-6e6f06e224d1
+linkedin,Maxma,Yurong Fan,https://linkedin.com/in/yurongfan,AI automation and agent orchestration,2026-12-17 17:05,2026-12-17 17:05,1,sent,,c52b76ab-5aad-4d0f-b666-122ebc981980,e62718cf-6b1d-4625-be5c-95a3293548b7
 linkedin,Meikai,Jean-Baptiste Pringuey,https://www.linkedin.com/in/jbpringuey/,GTM and Marketing,2026-12-01 19:02,2026-12-01 19:02,1,sent,,3e8f36e7-412c-462b-bf23-d7371943acf7,2fa01074-7c5c-4627-b0e6-fa4fafd69d48
 linkedin,Meikai,Mikko Kortesluoma,https://linkedin.com/in/mikko-kortesluoma,GTM and Marketing,2026-12-04 07:05,2026-12-04 07:05,1,sent,yes,3e8f36e7-412c-462b-bf23-d7371943acf7,2fa01074-7c5c-4627-b0e6-fa4fafd69d48
 linkedin,Meilisearch,Bruno Casali,https://linkedin.com/in/brunoocasali,AI search and research tools,2026-12-16 17:16,2026-12-16 17:16,1,sent,,2e9afaa6-c04c-49fd-b3b6-dfaf23297c28,3d8cb02a-7757-4d72-acad-fb97a0790daa

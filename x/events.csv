@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 17:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:06 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
@@ -20,3 +20,4 @@ x,2026-12-17 13:44,2026-12-17,Descript,Descript (brand account),@descript,,sent,
 x,2026-12-17 16:41,2026-12-17,pi,pi (brand account),@pidotdev,,sent,Pi @pidotdev,,
 x,2026-12-17 16:54,2026-12-17,13.Strixstrix.aiCLI Agents,13.Strixstrix.aiCLI Agents (brand account),@strix_ai,,sent,Strix @strix_ai,,
 x,2026-12-17 17:00,2026-12-17,17.HighLevelwww.gohighlevel.com,17.HighLevelwww.gohighlevel.com (brand account),@gohighlevel,,sent,HighLevel @gohighlevel,,
+x,2026-12-17 17:06,2026-12-17,Langchain,Langchain (brand account),@LangChain,,sent,LangChain @LangChain,235b9b56-b695-44ad-aa40-267470432ec3,f21281d6-b739-4158-8025-418f7a721399
