@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 22:35 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 22:46 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -564,3 +564,4 @@ linkedin,2026-12-17 16:59,2026-12-17,Specsight,Ola Piętka,https://linkedin.com/
 linkedin,2026-12-17 17:05,2026-12-17,Maxma,Yurong Fan,https://linkedin.com/in/yurongfan,AI automation and agent orchestration,sent,1207-588,c52b76ab-5aad-4d0f-b666-122ebc981980,e62718cf-6b1d-4625-be5c-95a3293548b7
 linkedin,2026-12-17 17:10,2026-12-17,Beam,Benjamin Parker,https://linkedin.com/in/benjamin-parker-609a05b5,AI automation and agent orchestration,sent,1207-593,4b7b7f56-886b-406e-8257-a85cbe27519d,49bc2efb-5dfc-49bb-bd10-f7e17f82ee9d
 linkedin,2026-12-17 22:34,2026-12-17,Kleros,Santiago Algozino,https://linkedin.com/in/salgozino,AI Infra,sent,1207-597,e69c2c29-eafc-4fc5-bb0b-6e32560d975b,afe8a7be-4042-4000-8200-68f28f39afab
+linkedin,2026-12-17 22:45,2026-12-17,Context Engine,Malhar Chaudhari,https://linkedin.com/in/malharc,"Knowledge base, notes and second brain",sent,1207-598,0ecf5a85-f23d-48c8-9bc2-5bfe8d4f28f3,3422b4fc-67bd-4143-a1ee-4f13f838bd04

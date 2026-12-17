@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 22:35 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 22:46 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -80,6 +80,7 @@ linkedin,Cognizo,Deniz Ozcan,https://www.linkedin.com/in/denizo/,GTM and Marketi
 linkedin,Cognizo,Mete K.,https://linkedin.com/in/metekabak,GTM and Marketing,,2026-12-10 19:39,2026-12-10 19:39,1,sent,,a92df0ce-db95-4ab8-8772-5d70b2f5e1ae,3a1e6c24-938a-473b-ad36-0bacb5ea2d82
 linkedin,Conductor,Alexandra Dritsas,https://linkedin.com/in/alexandradritsas,GTM and Marketing,,2026-12-04 07:11,2026-12-04 07:11,1,sent,,8bebaa00-0520-4c58-824d-1eedae0b48eb,688f67d5-1703-4146-9be4-6febcb1a81c1
 linkedin,Conductor,Wei Zheng,https://www.linkedin.com/in/weizheng28/,GTM and Marketing,,2026-12-01 19:49,2026-12-01 19:49,1,sent,,8bebaa00-0520-4c58-824d-1eedae0b48eb,688f67d5-1703-4146-9be4-6febcb1a81c1
+linkedin,Context Engine,Malhar Chaudhari,https://linkedin.com/in/malharc,"Knowledge base, notes and second brain",,2026-12-17 22:45,2026-12-17 22:45,1,sent,,0ecf5a85-f23d-48c8-9bc2-5bfe8d4f28f3,3422b4fc-67bd-4143-a1ee-4f13f838bd04
 linkedin,Context Engine,Mert Hurturk,https://linkedin.com/in/merthurturk,"Knowledge base, notes and second brain",,2026-12-11 08:05,2026-12-11 08:05,1,sent,,0ecf5a85-f23d-48c8-9bc2-5bfe8d4f28f3,3422b4fc-67bd-4143-a1ee-4f13f838bd04
 linkedin,Convin,Ashish Santhalia,https://www.linkedin.com/in/ashishsanthalia/,Voice Agents,,2026-12-01 19:54,2026-12-01 19:54,1,sent,,01432127-cfad-4ad1-a5cb-aac57395d129,bf0c7cbb-82fd-4e39-915a-ff3bea35a36d
 linkedin,Convin,Mahen Parameshwar,https://linkedin.com/in/mahen96,Voice Agents,,2026-12-17 16:47,2026-12-17 16:47,1,sent,,01432127-cfad-4ad1-a5cb-aac57395d129,bf0c7cbb-82fd-4e39-915a-ff3bea35a36d
