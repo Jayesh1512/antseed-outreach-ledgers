@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 16:54 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 17:00 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -560,3 +560,4 @@ linkedin,2026-12-17 16:35,2026-12-17,skit.ai,Aditya Satyavada,https://linkedin.c
 linkedin,2026-12-17 16:43,2026-12-17,JustCall,Tushar Sankla,https://linkedin.com/in/tushar-sankla-030423109,Voice Agents,sent,1207-583,1476fc6b-5917-4d6e-b378-a226ed0ec63c,89ece31a-95de-4b25-a533-28d85e400e5d
 linkedin,2026-12-17 16:47,2026-12-17,Convin,Mahen Parameshwar,https://linkedin.com/in/mahen96,Voice Agents,sent,1207-584,01432127-cfad-4ad1-a5cb-aac57395d129,bf0c7cbb-82fd-4e39-915a-ff3bea35a36d
 linkedin,2026-12-17 16:53,2026-12-17,Overmind,Sam Brunt,https://linkedin.com/in/sam-brunt-30b5b9a8,AI education and tutoring,sent,1207-586,34c9fe1c-6e95-45f0-a1ce-722b68847288,91221239-e77f-4c7f-9d2e-ec46c0209566
+linkedin,2026-12-17 16:59,2026-12-17,Specsight,Ola Piętka,https://linkedin.com/in/olapietka,"AI infra tooling: RAG, evals, observability",sent,1207-587,0c305ed1-8e5e-4a40-b8e6-193d481e3e3f,020d90d6-662e-4e3b-8419-8907ca15f46d
