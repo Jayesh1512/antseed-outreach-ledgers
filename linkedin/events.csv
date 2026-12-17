@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 16:35 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-17 16:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -557,3 +557,4 @@ linkedin,2026-12-16 20:04,2026-12-16,Maximem Synap,Anish Yadav,http://www.linked
 linkedin,2026-12-17 16:21,2026-12-17,Kai,Victor Kwok,https://linkedin.com/in/victor-kwok-8979404a/,"AI image, design and creative tooling",sent,1205-508,f26777cf-83fc-4994-b78c-a5a1d648ab48,32aec15e-cf8b-4549-a14e-81684e86b8e1
 linkedin,2026-12-17 16:27,2026-12-17,testifly,Eyal Nayowitz,https://www.linkedin.com/in/eyal-nayowitz-54934112/,AI automation and agent orchestration,sent,1207-571,144fc1a5-6844-44a1-8051-d5e5726290a0,f9697d0f-dd28-41a6-a9f5-fdaf10e8b6b0
 linkedin,2026-12-17 16:35,2026-12-17,skit.ai,Aditya Satyavada,https://linkedin.com/in/adityasatyavada,Voice Agents,sent,1207-582,98dffd36-de23-46e2-b935-9769824c9491,e8b10a8f-0277-4b03-8db1-fc7e107fd697
+linkedin,2026-12-17 16:43,2026-12-17,JustCall,Tushar Sankla,https://linkedin.com/in/tushar-sankla-030423109,Voice Agents,sent,1207-583,1476fc6b-5917-4d6e-b378-a226ed0ec63c,89ece31a-95de-4b25-a533-28d85e400e5d
