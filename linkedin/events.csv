@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 03:15 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 03:20 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -575,3 +575,4 @@ linkedin,2026-12-18 02:53,2026-12-18,CoChat,Marcel Folaron,http://www.linkedin.c
 linkedin,2026-12-18 02:58,2026-12-18,Antelog,Yash Sarwaiya,http://www.linkedin.com/in/yashsarwaiya,AI coding agents and code tooling,sent,1207-608,b9cbd448-c8ce-412b-a611-1fd40e43bee9,3aae853c-ef6f-4103-b983-b9c9ff28574e
 linkedin,2026-12-18 03:05,2026-12-18,Vaani Developer Platform,Tushar Shinde,http://www.linkedin.com/in/dstartupkid,Voice Agents,sent,1207-609,3a117d96-6ce7-4b66-8bd9-096599ed2877,8a3f1b66-d8b6-4baf-9cc9-f0fcd22933bf
 linkedin,2026-12-18 03:11,2026-12-18,Living Brain,Christel Buchanan,http://www.linkedin.com/in/christelbuchanan,"Knowledge base, notes and second brain",sent,1208-610,49fdc3a1-27ab-4808-a1aa-888c80993be3,1a90ea52-2805-4e15-b96a-042d8d8cabd1
+linkedin,2026-12-18 03:17,2026-12-18,bolt forge,Alexander Berger,https://linkedin.com/in/alexanderbergerlinkedin,AI coding agents and code tooling,sent,1208-611,ffc6cfc8-d566-43f4-a8ea-337095534c53,93da8c91-6604-4ce4-9096-cdba7f33a24c
