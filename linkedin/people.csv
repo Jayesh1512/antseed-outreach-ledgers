@@ -1,4 +1,4 @@
-# generated_at 2026-12-17 23:30 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 02:51 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -415,6 +415,7 @@ linkedin,Trypost,Paulo Castellano,https://linkedin.com/in/paulocastellano,Social
 linkedin,Turnstone,Cole Jaillet,https://linkedin.com/in/colejaillet,AI automation and agent orchestration,,2026-12-15 03:57,2026-12-15 03:57,1,sent,,891ddf10-08a2-4107-9b8d-b1dd91bbbbe8,3954236d-76fd-4f7b-80a4-cc04573b7dac
 linkedin,Turnstone,Jai Bhatia,https://linkedin.com/in/jai-bhatia-,AI automation and agent orchestration,,2026-12-15 03:59,2026-12-15 03:59,1,sent,,891ddf10-08a2-4107-9b8d-b1dd91bbbbe8,3954236d-76fd-4f7b-80a4-cc04573b7dac
 linkedin,Twigg,Matti de Beer,https://www.linkedin.com/in/mattidebeer/,,,2026-12-10 15:38,2026-12-10 15:38,1,sent,,667928dd-2f7e-4e24-90c5-4986a89d29e3,0d31e60a-8242-4afb-a27d-cf1f255f1e0f
+linkedin,TwinMind for Desktop,Sunny Tang,http://www.linkedin.com/in/kwoksun,AI writing and content tools,,2026-12-18 02:47,2026-12-18 02:47,1,sent,,161fd84c-f046-461e-9e14-59476d96d136,eab98a2b-4fdf-4e3c-befe-5e1d5c5e16ce
 linkedin,Typewise Nova,George Roberts,https://www.linkedin.com/in/georgeroberts-phd,AI automation and agent orchestration,,2026-12-17 23:10,2026-12-17 23:10,1,sent,,6db5266f-ecd6-4a50-b262-6118863f82b7,d1ed8fb7-f61f-4e8c-8144-8a74b4a0a115
 linkedin,Typewise Nova,Victor Ceban,https://www.linkedin.com/in/c-vt,AI automation and agent orchestration,,2026-12-17 23:14,2026-12-17 23:14,1,sent,,6db5266f-ecd6-4a50-b262-6118863f82b7,d1ed8fb7-f61f-4e8c-8144-8a74b4a0a115
 linkedin,UMA,Hart Lambur,https://www.linkedin.com/in/hartlambur/,AI Infra,,2026-11-30 01:41,2026-11-30 01:41,1,sent,,8ae67722-413f-4168-9758-f3c87e5225f5,1ac3c7a7-ac67-4411-bef4-52781d5a6716
