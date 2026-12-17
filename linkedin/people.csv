@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 03:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 03:10 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -429,6 +429,7 @@ linkedin,UMA,Simon Alibert,https://www.linkedin.com/in/salibert/,AI Infra,,2026-
 linkedin,Ultravox.ai,Justin Uberti,https://www.linkedin.com/in/juberti/,Voice Agents,,2026-11-30 01:43,2026-11-30 01:43,1,already_pending,,c25c7f84-d761-4ef0-872b-14d45411fd35,5f82e611-30b0-4ab0-a266-e54055795c02
 linkedin,Ultravox.ai,Zhongqiang Huang,https://www.linkedin.com/in/zhongqiang-huang-9482b327/,Voice Agents,,2026-11-30 01:43,2026-11-30 01:43,1,sent,,c25c7f84-d761-4ef0-872b-14d45411fd35,5f82e611-30b0-4ab0-a266-e54055795c02
 linkedin,Unilytics,Bala Dass,https://linkedin.com/in/bala-dass-7099a1250,GTM and Marketing,,2026-12-01 21:15,2026-12-01 21:15,1,sent,,df729b3e-cb3f-4064-be07-63e1b7e74fb4,a03bf3e6-dcc8-4a11-94bb-ce1acf9bda27
+linkedin,Vaani Developer Platform,Tushar Shinde,http://www.linkedin.com/in/dstartupkid,Voice Agents,,2026-12-18 03:05,2026-12-18 03:05,1,sent,,3a117d96-6ce7-4b66-8bd9-096599ed2877,8a3f1b66-d8b6-4baf-9cc9-f0fcd22933bf
 linkedin,Val Town,Tom MacWright,https://linkedin.com/in/macwright,,,2026-12-16 00:37,2026-12-16 00:37,1,sent,,663fdbe0-cbfa-414a-bd48-764f9b1e5b82,912de6fc-c949-45a6-be18-c71d6dbcf149
 linkedin,Vapi,Bharatharajan Pudugramam,https://www.linkedin.com/in/bharatharajan/,Voice Agents,,2026-11-30 01:46,2026-11-30 01:46,1,sent,,094094c0-99cf-402a-8c16-37915df54193,2c51abbe-045d-4324-ba7c-9aab1c7fc524
 linkedin,Vapi,Jordan Dearsley,https://www.linkedin.com/in/jordandearsley/,Voice Agents,,2026-11-30 01:44,2026-11-30 01:44,1,sent,,094094c0-99cf-402a-8c16-37915df54193,2c51abbe-045d-4324-ba7c-9aab1c7fc524
