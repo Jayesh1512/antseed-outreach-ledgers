@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 02:51 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 02:56 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -571,3 +571,4 @@ linkedin,2026-12-17 23:14,2026-12-17,Typewise Nova,Victor Ceban,https://www.link
 linkedin,2026-12-17 23:22,2026-12-17,Rainbrand,Ray Fitzgerald,https://linkedin.com/in/ray-fitzgerald-86b451148,AI automation and agent orchestration,sent,1207-602,572a88f0-ebc6-4f92-884a-2a25519a47c0,afbc8e34-bba5-4f66-9fa3-206583a736a9
 linkedin,2026-12-17 23:29,2026-12-17,Spacesheep,Michael Makarov,http://www.linkedin.com/in/micmakarov,AI writing and content tools,sent,1207-605,7c3e3058-c360-40b4-957d-08d503259c3f,91a629d2-9692-4cdd-ab6f-35b903035027
 linkedin,2026-12-18 02:47,2026-12-18,TwinMind for Desktop,Sunny Tang,http://www.linkedin.com/in/kwoksun,AI writing and content tools,sent,1207-606,161fd84c-f046-461e-9e14-59476d96d136,eab98a2b-4fdf-4e3c-befe-5e1d5c5e16ce
+linkedin,2026-12-18 02:53,2026-12-18,CoChat,Marcel Folaron,http://www.linkedin.com/in/marcelfolaron,,already_pending,1207-607,3b54b47d-59fe-45d2-8780-de190180cfbc,20448436-9356-4f9f-b77d-0ffaf2f74f5d

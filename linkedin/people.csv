@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 02:51 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 02:56 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -72,6 +72,7 @@ linkedin,Clarity AI,Yago González,https://linkedin.com/in/yago-gonzalez,"AI ima
 linkedin,Claude-Mem,Alex Newman,https://linkedin.com/in/alexnewman,AI coding agents and code tooling,,2026-12-02 15:10,2026-12-02 15:10,1,sent,,ef911392-18ba-4e48-9060-af7f542c69ac,81824925-59ae-43f2-bb4b-e7d3f503966b
 linkedin,Clay,Stefanie M. Tignor,https://linkedin.com/in/stefanie-tignor-phd,AI sales and advertising tools,,2026-12-16 16:44,2026-12-16 16:44,1,sent,,c144ff45-09f3-4d3e-89f7-68532d24ba17,3aa8060a-c120-46a0-b21d-546f14f4dd8d
 linkedin,Clinic Lab AI,Sebastian Dutra,https://linkedin.com/in/sebastian-a-dutra,Voice Agents,,2026-12-04 09:27,2026-12-04 09:27,1,sent,,c9195bd7-1104-4c27-a37f-9a4ac3946319,dc415fcc-00d1-453d-b208-9b70f98484c8
+linkedin,CoChat,Marcel Folaron,http://www.linkedin.com/in/marcelfolaron,,,2026-12-18 02:53,2026-12-18 02:53,1,already_pending,,3b54b47d-59fe-45d2-8780-de190180cfbc,20448436-9356-4f9f-b77d-0ffaf2f74f5d
 linkedin,CodeGPT,Nicolas Giordano,https://www.linkedin.com/in/nicolasgiordano/,,,2026-11-29 17:56,2026-11-29 17:56,1,already_pending,,66178460-df03-4a51-bbce-9a660b9ab3b5,e270cd88-fb63-4bd8-a289-abf08132590b
 linkedin,CodeSignal,Viktor H.,https://linkedin.com/in/viktorharutyunyan,AI education and upskilling marketplaces,,2026-12-16 18:09,2026-12-16 18:09,1,sent,,7e0fdbe1-ec08-412d-abd9-1455eaad6a4d,1ebdb89e-6fd9-401e-b99f-e70262422ded
 linkedin,Cognigy,Jaimie Spears,http://www.linkedin.com/in/jaimie-spears,Voice Agents,,2026-12-16 19:50,2026-12-16 19:50,1,sent,,aac695f9-7b2d-45c9-ac85-2844cc5ebc08,67030c35-f878-413a-a1d7-ae847b79f5d2
