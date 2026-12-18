@@ -1,11 +1,11 @@
 {
  "channel": "x",
- "events": 31,
- "attempts": 31,
- "contacts": 31,
+ "events": 32,
+ "attempts": 32,
+ "contacts": 32,
  "failures_excluded": 12,
- "people": 36,
- "companies": 29,
+ "people": 37,
+ "companies": 30,
  "with_crm_card": 22,
  "replied": 0,
  "closed_inbox": 5,
@@ -15,6 +15,6 @@
   "2026-12-15": 5,
   "2026-12-16": 8,
   "2026-12-17": 12,
-  "2026-12-18": 6
+  "2026-12-18": 7
  }
 }
