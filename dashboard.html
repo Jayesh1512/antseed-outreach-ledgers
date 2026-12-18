@@ -41,7 +41,7 @@
   /* chart: real calendar days, faint grid, labels that stay readable */
   .chartwrap{position:relative;padding-top:26px}
   .chartbox{position:relative}
-  .grid{position:absolute;left:0;right:0;border-top:1px solid var(--line-soft)}
+  .grid{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
   .grid span{position:absolute;right:0;top:-15px;font:10.5px var(--mono);color:var(--muted-dim);
              background:var(--ink);padding-left:6px}
   .chart{position:relative;display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px;
@@ -54,15 +54,19 @@
          font:10.5px var(--mono);color:var(--accent);opacity:0;transition:opacity .15s}
   .bar:hover b{opacity:1}
   .axis{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px;margin-top:10px}
-  .axis span{font:10.5px/1 var(--mono);color:var(--muted-dim);text-align:center}
+  .axis span{font:10px/1 var(--mono);color:var(--muted-dim);text-align:center;letter-spacing:-.02em}
   .axis span.hide{visibility:hidden}
 
-  .cols{display:grid;grid-template-columns:.82fr 1.18fr;border-top:1px solid var(--line)}
-  .col{padding:28px 30px 10px 0}
-  .col+.col{border-left:1px solid var(--line);padding-left:30px;padding-right:0}
-  .col h3{font:400 18px/1.3 var(--serif);margin:0 0 4px}
-  .col .lede{font:11.5px/1.7 var(--mono);color:var(--muted);margin:0 0 20px}
-  .col .lede i{color:var(--muted-dim);font-style:normal}
+  .chan{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);column-gap:0}
+  .chan .cell{padding:26px 28px 18px 0}
+  .chan .cell+.cell{border-left:1px solid var(--line);padding-left:28px;padding-right:0}
+  .chan h3{font:400 18px/1.3 var(--serif);margin:0 0 4px}
+  .chan .lede{font:11.5px/1.7 var(--mono);color:var(--muted);margin:0 0 4px}
+  .chan .lede i{color:var(--muted-dim);font-style:normal}
+  .rows{border-top:1px solid var(--line);margin-top:2px}
+  .rows col.gap{width:28px}
+  .rows td.gap,.rows th.gap{border-left:1px solid var(--line);padding:0;width:28px}
+  .rows th, .rows td{padding-left:0}
 
   table{width:100%;border-collapse:collapse;table-layout:fixed}
   th{text-align:left;font:10px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;
@@ -114,7 +118,7 @@
     <div class="meta">
       <b>2026-11-29 → 2026-12-18</b><br>
       both channels · IST<br>
-      generated 19 Dec 2026, 03:49 IST
+      generated 19 Dec 2026, 03:52 IST
     </div>
   </header>
 
@@ -142,7 +146,8 @@
   </section>
 
   <section>
-    <div class="cols" id="cols"></div>
+    <div class="chan" id="chanhead"></div>
+    <div class="rows" id="rows"></div>
   </section>
 
   <footer>
@@ -153,7 +158,7 @@
 </div>
 
 <script>
-const DATA = {"channels": [{"key": "x", "label": "X DMs", "contacts": 44, "people": 57, "companies": 37, "closed": 13, "replied": 0, "carded": 27, "excluded": 20, "first": "2026-12-15", "last": "2026-12-18", "recent": [{"person": "@yourtowhid", "company": "", "icp": "", "at": "2026-12-18 13:13", "closed": false, "replied": false}, {"person": "@adrian_horning_", "company": "", "icp": "", "at": "2026-12-18 13:06", "closed": false, "replied": false}, {"person": "@kalp_adhwaryu", "company": "", "icp": "", "at": "2026-12-18 12:37", "closed": false, "replied": false}, {"person": "@anthonyriera", "company": "", "icp": "", "at": "2026-12-18 12:32", "closed": false, "replied": false}, {"person": "@davidcondrey", "company": "", "icp": "", "at": "2026-12-18 12:22", "closed": false, "replied": false}, {"person": "Openhands (brand account)", "company": "Openhands", "icp": "", "at": "2026-12-18 11:35", "closed": false, "replied": false}, {"person": "OpenEvidence (brand account)", "company": "OpenEvidence", "icp": "", "at": "2026-12-18 11:22", "closed": false, "replied": false}, {"person": "Core Scientific (brand account)", "company": "Core Scientific", "icp": "", "at": "2026-12-18 11:10", "closed": false, "replied": false}, {"person": "VeryAI (brand account)", "company": "VeryAI", "icp": "", "at": "2026-12-18 11:05", "closed": false, "replied": false}, {"person": "Tensorplex Labs (brand account)", "company": "Tensorplex Labs", "icp": "", "at": "2026-12-18 10:59", "closed": false, "replied": false}, {"person": "Bluwhale AI (brand account)", "company": "Bluwhale AI", "icp": "", "at": "2026-12-18 10:53", "closed": false, "replied": false}, {"person": "TrueNorth (brand account)", "company": "TrueNorth", "icp": "", "at": "2026-12-18 10:46", "closed": false, "replied": false}, {"person": "Rena Labs (brand account)", "company": "Rena Labs", "icp": "", "at": "2026-12-18 10:40", "closed": false, "replied": false}], "icps": [{"name": "Unassigned", "n": 44}]}, {"key": "linkedin", "label": "LinkedIn invites", "contacts": 577, "people": 551, "companies": 361, "closed": 0, "replied": 9, "carded": 359, "excluded": 523, "first": "2026-11-29", "last": "2026-12-18", "recent": [{"person": "Ilan Kadar", "company": "Plurai Simulation", "icp": "AI Infra", "at": "2026-12-18 03:21", "closed": false, "replied": false}, {"person": "Alexander Berger", "company": "bolt forge", "icp": "AI coding agents and code tooling", "at": "2026-12-18 03:17", "closed": false, "replied": false}, {"person": "Christel Buchanan", "company": "Living Brain", "icp": "Knowledge base, notes and second brain", "at": "2026-12-18 03:11", "closed": false, "replied": false}, {"person": "Tushar Shinde", "company": "Vaani Developer Platform", "icp": "Voice Agents", "at": "2026-12-18 03:05", "closed": false, "replied": false}, {"person": "Yash Sarwaiya", "company": "Antelog", "icp": "AI coding agents and code tooling", "at": "2026-12-18 02:58", "closed": false, "replied": false}, {"person": "Marcel Folaron", "company": "CoChat", "icp": "", "at": "2026-12-18 02:53", "closed": false, "replied": false}, {"person": "Sunny Tang", "company": "TwinMind for Desktop", "icp": "AI writing and content tools", "at": "2026-12-18 02:47", "closed": false, "replied": false}, {"person": "Michael Makarov", "company": "Spacesheep", "icp": "AI writing and content tools", "at": "2026-12-17 23:29", "closed": false, "replied": false}, {"person": "Ray Fitzgerald", "company": "Rainbrand", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:22", "closed": false, "replied": false}, {"person": "Victor Ceban", "company": "Typewise Nova", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:14", "closed": false, "replied": false}, {"person": "George Roberts", "company": "Typewise Nova", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:10", "closed": false, "replied": false}, {"person": "Yue Yu", "company": "Fasset", "icp": "Neobanks", "at": "2026-12-17 22:53", "closed": false, "replied": false}, {"person": "Malhar Chaudhari", "company": "Context Engine", "icp": "Knowledge base, notes and second brain", "at": "2026-12-17 22:45", "closed": false, "replied": false}], "icps": [{"name": "Unassigned", "n": 108}, {"name": "Voice Agents", "n": 95}, {"name": "GTM and Marketing", "n": 62}, {"name": "AI automation and agent orchestration", "n": 57}, {"name": "AI coding agents and code tooling", "n": 31}, {"name": "AI Infra", "n": 23}]}], "generated": "19 Dec 2026, 03:49 IST", "timeline": [{"d": "2026-11-29", "n": 39, "x": 0, "li": 39}, {"d": "2026-11-30", "n": 53, "x": 0, "li": 53}, {"d": "2026-12-01", "n": 71, "x": 0, "li": 71}, {"d": "2026-12-02", "n": 24, "x": 0, "li": 24}, {"d": "2026-12-03", "n": 36, "x": 0, "li": 36}, {"d": "2026-12-04", "n": 60, "x": 0, "li": 60}, {"d": "2026-12-05", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-06", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-07", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-08", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-09", "n": 21, "x": 0, "li": 21}, {"d": "2026-12-10", "n": 48, "x": 0, "li": 48}, {"d": "2026-12-11", "n": 21, "x": 0, "li": 21}, {"d": "2026-12-12", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-13", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-14", "n": 4, "x": 0, "li": 4}, {"d": "2026-12-15", "n": 123, "x": 5, "li": 118}, {"d": "2026-12-16", "n": 67, "x": 8, "li": 59}, {"d": "2026-12-17", "n": 28, "x": 12, "li": 16}, {"d": "2026-12-18", "n": 26, "x": 19, "li": 7}], "span": "2026-11-29 → 2026-12-18", "totals": {"contacts": 621, "people": 608, "closed": 13, "replied": 9, "excluded": 543, "companies": 398}};
+const DATA = {"channels": [{"key": "x", "label": "X DMs", "contacts": 44, "people": 57, "companies": 37, "closed": 13, "replied": 0, "carded": 27, "excluded": 20, "first": "2026-12-15", "last": "2026-12-18", "recent": [{"person": "@yourtowhid", "company": "", "icp": "", "at": "2026-12-18 13:13", "closed": false, "replied": false}, {"person": "@adrian_horning_", "company": "", "icp": "", "at": "2026-12-18 13:06", "closed": false, "replied": false}, {"person": "@kalp_adhwaryu", "company": "", "icp": "", "at": "2026-12-18 12:37", "closed": false, "replied": false}, {"person": "@anthonyriera", "company": "", "icp": "", "at": "2026-12-18 12:32", "closed": false, "replied": false}, {"person": "@davidcondrey", "company": "", "icp": "", "at": "2026-12-18 12:22", "closed": false, "replied": false}, {"person": "Openhands (brand account)", "company": "Openhands", "icp": "", "at": "2026-12-18 11:35", "closed": false, "replied": false}, {"person": "OpenEvidence (brand account)", "company": "OpenEvidence", "icp": "", "at": "2026-12-18 11:22", "closed": false, "replied": false}, {"person": "Core Scientific (brand account)", "company": "Core Scientific", "icp": "", "at": "2026-12-18 11:10", "closed": false, "replied": false}, {"person": "VeryAI (brand account)", "company": "VeryAI", "icp": "", "at": "2026-12-18 11:05", "closed": false, "replied": false}, {"person": "Tensorplex Labs (brand account)", "company": "Tensorplex Labs", "icp": "", "at": "2026-12-18 10:59", "closed": false, "replied": false}, {"person": "Bluwhale AI (brand account)", "company": "Bluwhale AI", "icp": "", "at": "2026-12-18 10:53", "closed": false, "replied": false}, {"person": "TrueNorth (brand account)", "company": "TrueNorth", "icp": "", "at": "2026-12-18 10:46", "closed": false, "replied": false}, {"person": "Rena Labs (brand account)", "company": "Rena Labs", "icp": "", "at": "2026-12-18 10:40", "closed": false, "replied": false}], "icps": [{"name": "Unassigned", "n": 44}]}, {"key": "linkedin", "label": "LinkedIn invites", "contacts": 577, "people": 551, "companies": 361, "closed": 0, "replied": 9, "carded": 359, "excluded": 523, "first": "2026-11-29", "last": "2026-12-18", "recent": [{"person": "Ilan Kadar", "company": "Plurai Simulation", "icp": "AI Infra", "at": "2026-12-18 03:21", "closed": false, "replied": false}, {"person": "Alexander Berger", "company": "bolt forge", "icp": "AI coding agents and code tooling", "at": "2026-12-18 03:17", "closed": false, "replied": false}, {"person": "Christel Buchanan", "company": "Living Brain", "icp": "Knowledge base, notes and second brain", "at": "2026-12-18 03:11", "closed": false, "replied": false}, {"person": "Tushar Shinde", "company": "Vaani Developer Platform", "icp": "Voice Agents", "at": "2026-12-18 03:05", "closed": false, "replied": false}, {"person": "Yash Sarwaiya", "company": "Antelog", "icp": "AI coding agents and code tooling", "at": "2026-12-18 02:58", "closed": false, "replied": false}, {"person": "Marcel Folaron", "company": "CoChat", "icp": "", "at": "2026-12-18 02:53", "closed": false, "replied": false}, {"person": "Sunny Tang", "company": "TwinMind for Desktop", "icp": "AI writing and content tools", "at": "2026-12-18 02:47", "closed": false, "replied": false}, {"person": "Michael Makarov", "company": "Spacesheep", "icp": "AI writing and content tools", "at": "2026-12-17 23:29", "closed": false, "replied": false}, {"person": "Ray Fitzgerald", "company": "Rainbrand", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:22", "closed": false, "replied": false}, {"person": "Victor Ceban", "company": "Typewise Nova", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:14", "closed": false, "replied": false}, {"person": "George Roberts", "company": "Typewise Nova", "icp": "AI automation and agent orchestration", "at": "2026-12-17 23:10", "closed": false, "replied": false}, {"person": "Yue Yu", "company": "Fasset", "icp": "Neobanks", "at": "2026-12-17 22:53", "closed": false, "replied": false}, {"person": "Malhar Chaudhari", "company": "Context Engine", "icp": "Knowledge base, notes and second brain", "at": "2026-12-17 22:45", "closed": false, "replied": false}], "icps": [{"name": "Unassigned", "n": 108}, {"name": "Voice Agents", "n": 95}, {"name": "GTM and Marketing", "n": 62}, {"name": "AI automation and agent orchestration", "n": 57}, {"name": "AI coding agents and code tooling", "n": 31}, {"name": "AI Infra", "n": 23}]}], "generated": "19 Dec 2026, 03:52 IST", "timeline": [{"d": "2026-11-29", "n": 39, "x": 0, "li": 39}, {"d": "2026-11-30", "n": 53, "x": 0, "li": 53}, {"d": "2026-12-01", "n": 71, "x": 0, "li": 71}, {"d": "2026-12-02", "n": 24, "x": 0, "li": 24}, {"d": "2026-12-03", "n": 36, "x": 0, "li": 36}, {"d": "2026-12-04", "n": 60, "x": 0, "li": 60}, {"d": "2026-12-05", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-06", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-07", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-08", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-09", "n": 21, "x": 0, "li": 21}, {"d": "2026-12-10", "n": 48, "x": 0, "li": 48}, {"d": "2026-12-11", "n": 21, "x": 0, "li": 21}, {"d": "2026-12-12", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-13", "n": 0, "x": 0, "li": 0}, {"d": "2026-12-14", "n": 4, "x": 0, "li": 4}, {"d": "2026-12-15", "n": 123, "x": 5, "li": 118}, {"d": "2026-12-16", "n": 67, "x": 8, "li": 59}, {"d": "2026-12-17", "n": 28, "x": 12, "li": 16}, {"d": "2026-12-18", "n": 26, "x": 19, "li": 7}], "span": "2026-11-29 → 2026-12-18", "totals": {"contacts": 621, "people": 608, "closed": 13, "replied": 9, "excluded": 543, "companies": 398}};
 const el=(t,c,x)=>{const n=document.createElement(t); if(c)n.className=c; if(x!=null)n.textContent=x; return n;};
 
 const tl = DATA.timeline, max = Math.max(1, ...tl.map(d=>d.n));
@@ -165,26 +170,49 @@ tl.forEach((d,i)=>{
   bar.append(fill, el('b', null, String(d.n)));
   bar.title = d.d + ' — ' + d.n + ' delivered (X ' + d.x + ', LinkedIn ' + d.li + ')';
   chart.append(bar);
-  const every = window.innerWidth < 700 ? 4 : 2;
+  const every = window.innerWidth < 700 ? 4 : (window.innerWidth < 1000 ? 2 : 1);
   const span = el('span', (tl.length > 10 && (i % every)) ? 'hide' : null, d.d.slice(8));
   axis.append(span);
 });
 
-const cols = document.getElementById('cols');
+// channel headers: title, one-line stats, ICP pills
+const head = document.getElementById('chanhead');
 DATA.channels.forEach(c=>{
-  const col = el('div','col');
-  col.append(el('h3', null, c.label));
+  const cell = el('div','cell');
+  cell.append(el('h3', null, c.label));
   const lede = el('p','lede');
   lede.innerHTML = c.contacts + ' contacts · ' + c.people + ' people · ' + c.companies + ' companies · '
     + c.carded + ' on CRM · <i>' + c.closed + ' closed inbox</i><br>' + c.first + ' → ' + c.last;
-  col.append(lede);
+  cell.append(lede);
+  if (c.icps.length){
+    const wrap = el('div','icps');
+    c.icps.forEach(i=>{const s=el('span','icp'); s.append(el('b',null,String(i.n)), document.createTextNode(i.name)); wrap.append(s);});
+    cell.append(wrap);
+  }
+  head.append(cell);
+});
 
-  const t = el('table'), thead = el('thead'), hr = el('tr');
-  ['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
-  thead.append(hr); t.append(thead);
-  const tb = el('tbody');
-  c.recent.forEach(p=>{
-    const tr = el('tr');
+// one table, two channel groups: the company/when/dot columns line up across the divider
+const host = document.getElementById('rows');
+const t = el('table');
+const cg = el('colgroup');
+[['',46],['',26],['',16],['',6],['gap',0],['',46],['',26],['',16],['',6]].forEach(([cls,w])=>{
+  const c = el('col'); if (cls) c.className = cls; if (w) c.style.width = w + '%'; cg.append(c);
+});
+t.append(cg);
+const thead = el('thead'), hr = el('tr');
+['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
+hr.append(el('th','gap'));
+['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
+thead.append(hr); t.append(thead);
+const tb = el('tbody');
+const rowsN = Math.max(...DATA.channels.map(c=>c.recent.length));
+for (let i=0;i<rowsN;i++){
+  const tr = el('tr');
+  DATA.channels.forEach((c,ci)=>{
+    if (ci===1) tr.append(el('td','gap'));
+    const p = c.recent[i];
+    if (!p){ tr.append(el('td'), el('td'), el('td'), el('td')); return; }
     const td1 = el('td');
     td1.append(el('div','who', p.person), el('div','sub', p.icp || 'Unassigned'));
     const td2 = el('td'); td2.append(el('div','num', p.company || '—'));
@@ -192,17 +220,11 @@ DATA.channels.forEach(c=>{
     const td4 = el('td','r');
     if (p.replied) td4.append(el('span','chip reply','replied'));
     else if (p.closed) td4.append(el('span','chip closed','closed'));
-    else td4.append(el('span','flag'));            // delivered: one dot, no repeated label
-    tr.append(td1,td2,td3,td4); tb.append(tr);
+    else td4.append(el('span','flag'));
+    tr.append(td1,td2,td3,td4);
   });
-  t.append(tb); col.append(t);
-
-  if (c.icps.length){
-    const wrap = el('div','icps');
-    c.icps.forEach(i=>{const s=el('span','icp'); s.append(el('b',null,String(i.n)), document.createTextNode(i.name)); wrap.append(s);});
-    col.append(wrap);
-  }
-  cols.append(col);
-});
+  tb.append(tr);
+}
+t.append(tb); host.append(t);
 </script>
 </body></html>

@@ -144,12 +144,16 @@ HTML = """<!doctype html>
   .axis span{font:10px/1 var(--mono);color:var(--muted-dim);text-align:center;letter-spacing:-.02em}
   .axis span.hide{visibility:hidden}
 
-  .cols{display:grid;grid-template-columns:.82fr 1.18fr;border-top:1px solid var(--line)}
-  .col{padding:28px 30px 10px 0}
-  .col+.col{border-left:1px solid var(--line);padding-left:30px;padding-right:0}
-  .col h3{font:400 18px/1.3 var(--serif);margin:0 0 4px}
-  .col .lede{font:11.5px/1.7 var(--mono);color:var(--muted);margin:0 0 20px}
-  .col .lede i{color:var(--muted-dim);font-style:normal}
+  .chan{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);column-gap:0}
+  .chan .cell{padding:26px 28px 18px 0}
+  .chan .cell+.cell{border-left:1px solid var(--line);padding-left:28px;padding-right:0}
+  .chan h3{font:400 18px/1.3 var(--serif);margin:0 0 4px}
+  .chan .lede{font:11.5px/1.7 var(--mono);color:var(--muted);margin:0 0 4px}
+  .chan .lede i{color:var(--muted-dim);font-style:normal}
+  .rows{border-top:1px solid var(--line);margin-top:2px}
+  .rows col.gap{width:28px}
+  .rows td.gap,.rows th.gap{border-left:1px solid var(--line);padding:0;width:28px}
+  .rows th, .rows td{padding-left:0}
 
   table{width:100%;border-collapse:collapse;table-layout:fixed}
   th{text-align:left;font:10px/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;
@@ -229,7 +233,8 @@ HTML = """<!doctype html>
   </section>
 
   <section>
-    <div class="cols" id="cols"></div>
+    <div class="chan" id="chanhead"></div>
+    <div class="rows" id="rows"></div>
   </section>
 
   <footer>
@@ -257,21 +262,44 @@ tl.forEach((d,i)=>{
   axis.append(span);
 });
 
-const cols = document.getElementById('cols');
+// channel headers: title, one-line stats, ICP pills
+const head = document.getElementById('chanhead');
 DATA.channels.forEach(c=>{
-  const col = el('div','col');
-  col.append(el('h3', null, c.label));
+  const cell = el('div','cell');
+  cell.append(el('h3', null, c.label));
   const lede = el('p','lede');
   lede.innerHTML = c.contacts + ' contacts · ' + c.people + ' people · ' + c.companies + ' companies · '
     + c.carded + ' on CRM · <i>' + c.closed + ' closed inbox</i><br>' + c.first + ' → ' + c.last;
-  col.append(lede);
+  cell.append(lede);
+  if (c.icps.length){
+    const wrap = el('div','icps');
+    c.icps.forEach(i=>{const s=el('span','icp'); s.append(el('b',null,String(i.n)), document.createTextNode(i.name)); wrap.append(s);});
+    cell.append(wrap);
+  }
+  head.append(cell);
+});
 
-  const t = el('table'), thead = el('thead'), hr = el('tr');
-  ['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
-  thead.append(hr); t.append(thead);
-  const tb = el('tbody');
-  c.recent.forEach(p=>{
-    const tr = el('tr');
+// one table, two channel groups: the company/when/dot columns line up across the divider
+const host = document.getElementById('rows');
+const t = el('table');
+const cg = el('colgroup');
+[['',46],['',26],['',16],['',6],['gap',0],['',46],['',26],['',16],['',6]].forEach(([cls,w])=>{
+  const c = el('col'); if (cls) c.className = cls; if (w) c.style.width = w + '%'; cg.append(c);
+});
+t.append(cg);
+const thead = el('thead'), hr = el('tr');
+['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
+hr.append(el('th','gap'));
+['Person','Company','When',''].forEach((h,i)=>hr.append(el('th', i>=2?'r':null, h)));
+thead.append(hr); t.append(thead);
+const tb = el('tbody');
+const rowsN = Math.max(...DATA.channels.map(c=>c.recent.length));
+for (let i=0;i<rowsN;i++){
+  const tr = el('tr');
+  DATA.channels.forEach((c,ci)=>{
+    if (ci===1) tr.append(el('td','gap'));
+    const p = c.recent[i];
+    if (!p){ tr.append(el('td'), el('td'), el('td'), el('td')); return; }
     const td1 = el('td');
     td1.append(el('div','who', p.person), el('div','sub', p.icp || 'Unassigned'));
     const td2 = el('td'); td2.append(el('div','num', p.company || '—'));
@@ -279,18 +307,12 @@ DATA.channels.forEach(c=>{
     const td4 = el('td','r');
     if (p.replied) td4.append(el('span','chip reply','replied'));
     else if (p.closed) td4.append(el('span','chip closed','closed'));
-    else td4.append(el('span','flag'));            // delivered: one dot, no repeated label
-    tr.append(td1,td2,td3,td4); tb.append(tr);
+    else td4.append(el('span','flag'));
+    tr.append(td1,td2,td3,td4);
   });
-  t.append(tb); col.append(t);
-
-  if (c.icps.length){
-    const wrap = el('div','icps');
-    c.icps.forEach(i=>{const s=el('span','icp'); s.append(el('b',null,String(i.n)), document.createTextNode(i.name)); wrap.append(s);});
-    col.append(wrap);
-  }
-  cols.append(col);
-});
+  tb.append(tr);
+}
+t.append(tb); host.append(t);
 </script>
 </body></html>
 """
