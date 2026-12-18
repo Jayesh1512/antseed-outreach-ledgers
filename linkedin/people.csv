@@ -1,4 +1,4 @@
-# generated_at 2026-12-19 01:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-19 03:05 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -205,7 +205,7 @@ linkedin,Meikai,Jean-Baptiste Pringuey,https://www.linkedin.com/in/jbpringuey/,G
 linkedin,Meikai,Mikko Kortesluoma,https://linkedin.com/in/mikko-kortesluoma,GTM and Marketing,,2026-12-04 07:05,2026-12-04 07:05,1,sent,yes,3e8f36e7-412c-462b-bf23-d7371943acf7,2fa01074-7c5c-4627-b0e6-fa4fafd69d48
 linkedin,Meilisearch,Bruno Casali,https://linkedin.com/in/brunoocasali,AI search and research tools,,2026-12-16 17:16,2026-12-16 17:16,1,sent,,2e9afaa6-c04c-49fd-b3b6-dfaf23297c28,3d8cb02a-7757-4d72-acad-fb97a0790daa
 linkedin,Meilisearch,Paul de Nonancourt,https://linkedin.com/in/paul-de-nonancourt,AI search and research tools,,2026-12-16 17:22,2026-12-16 17:22,1,sent,,2e9afaa6-c04c-49fd-b3b6-dfaf23297c28,3d8cb02a-7757-4d72-acad-fb97a0790daa
-linkedin,Memgraph,Josip Mrđen,https://linkedin.com/in/mrdenjosip,"Agent infrastructure: memory, evals and guardrails",,2026-12-16 19:30,2026-12-16 19:30,1,sent,,4d3821ad-7839-49a6-8bc0-01105acad5d4,77791c2a-d010-46e9-bc12-27c96b2aa237
+linkedin,Memgraph,Josip Mrđen,https://linkedin.com/in/mrdenjosip,"Agent infrastructure: memory, evals and guardrails",,2026-12-16 19:30,2026-12-16 19:30,1,sent,yes,4d3821ad-7839-49a6-8bc0-01105acad5d4,77791c2a-d010-46e9-bc12-27c96b2aa237
 linkedin,Memgraph,Marko Budiselić,https://linkedin.com/in/markobudiselic,"Agent infrastructure: memory, evals and guardrails",,2026-12-16 19:23,2026-12-16 19:23,1,sent,,4d3821ad-7839-49a6-8bc0-01105acad5d4,77791c2a-d010-46e9-bc12-27c96b2aa237
 linkedin,MentionBird,Salil Panikkaveettil,https://linkedin.com/in/salil-panikkaveettil-bba33315,GTM and Marketing,,2026-12-10 16:52,2026-12-10 16:52,1,sent,,4ecaed29-72fa-4f1b-9a45-a0c739d52976,8360871a-7de3-463c-8154-f06e28938600
 linkedin,Mermaid Flow,Ashish Jain,https://linkedin.com/in/ashishjain90,AI automation and agent orchestration,,2026-12-15 03:30,2026-12-15 03:30,1,sent,,34e56464-0065-41d4-910a-6cd9a851e381,7cc5910f-3b1e-4233-961a-202945892e0d
