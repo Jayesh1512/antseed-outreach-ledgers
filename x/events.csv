@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 10:46 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 10:53 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
@@ -33,3 +33,4 @@ x,2026-12-18 10:27,2026-12-18,Zama,Zama (brand account),@zama,,sent,Zama @zama,,
 x,2026-12-18 10:34,2026-12-18,AIT Protocol,AIT Protocol (brand account),@AITProtocol,,sent,AIT Protocol @AITProtocol,,
 x,2026-12-18 10:40,2026-12-18,Rena Labs,Rena Labs (brand account),@Rena_labs,,sent,Rena Labs @Rena_labs,,
 x,2026-12-18 10:46,2026-12-18,TrueNorth,TrueNorth (brand account),@get_truenorth,,sent,TrueNorth AI @get_truenorth,0612d994-e8ec-415c-9b23-ddbbec540e8b,2b18033b-d54a-4783-b22c-707bfc036757
+x,2026-12-18 10:53,2026-12-18,Bluwhale AI,Bluwhale AI (brand account),@bluwhaleai,,sent,Bluwhale @bluwhaleai,,
