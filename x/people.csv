@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 10:15 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 10:22 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 x,,@LibreChatAI,@LibreChatAI,,closed_inbox,,,0,closed inbox,,,
 x,,@marvin_tong,@marvin_tong,,closed_inbox,,,0,closed inbox,,,
@@ -29,6 +29,7 @@ x,Ocean Protocol,Ocean Protocol (brand account),@oceanprotocol,,,2026-12-18 10:0
 x,Open WebUI,Open WebUI (brand account),@openwebui,,,2026-12-17 12:56,2026-12-17 12:56,1,sent,,d369a5b8-2f29-4aba-8b4e-a7930b2572fd,5afdf027-5b27-406e-af76-8961e7fbc391
 x,OpenGradient,"Adam, builder",@kukac24,,,2026-12-17 17:57,2026-12-17 17:57,1,sent,,,
 x,Portkey Ai,Portkey Ai (brand account),@portkeyai,,,2026-12-17 17:13,2026-12-17 17:13,1,sent,,b230af50-f02f-4d71-abd7-b2e3f4dd49c6,dc24bb59-90c7-472a-b84f-f9358882b26d
+x,Slash,Slash (brand account),@slashapp,,,2026-12-18 10:22,2026-12-18 10:22,1,sent,,5fcba091-f724-4cc8-8ca4-48b8a508e3e8,726b8456-32de-4bd9-aa6e-b7a18c757225
 x,Together,"Ce Zhang, CTO",@ce_zhang,,,2026-12-15 19:04,2026-12-15 19:04,1,sent,,b2349dfb-fefc-48d0-977e-c7eef639d7ab,5c26677c-7378-479e-b821-a5759d2006c8
 x,Zed Editor,Zed Editor (brand account),@zededitor,,closed_inbox,,,0,closed inbox,,142ad819-e425-4707-9130-0763c50a7a8f,
 x,manadia,manadia (brand account),@paywithmana,,,2026-12-18 10:00,2026-12-18 10:00,1,sent,,,
