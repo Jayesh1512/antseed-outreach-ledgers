@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 03:25 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-19 01:10 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -99,7 +99,7 @@ linkedin,Descript,Rachel Bloch Mellon,https://www.linkedin.com/in/rachel-bloch-m
 linkedin,Descript,Ryan Rosenfeld,https://linkedin.com/in/ryan-rosenfeld-a4380a10b,,,2026-12-04 15:54,2026-12-04 15:54,1,sent,,e6f29fa7-1961-4eb7-a579-e1b67c14d232,c9c5c7c0-66ce-4302-9f83-540787a27c73
 linkedin,Descript,Sophie Hinkley,https://linkedin.com/in/sophie-hinkley-ab196329,,,2026-12-04 16:14,2026-12-04 16:14,1,sent,,e6f29fa7-1961-4eb7-a579-e1b67c14d232,c9c5c7c0-66ce-4302-9f83-540787a27c73
 linkedin,Descript,Sunny Rochiramani,https://www.linkedin.com/in/sunnybr/,,,2026-11-29 18:00,2026-11-29 18:00,1,sent,,e6f29fa7-1961-4eb7-a579-e1b67c14d232,c9c5c7c0-66ce-4302-9f83-540787a27c73
-linkedin,DevRel Bridge,Marcos Placona,https://linkedin.com/in/marcosplacona,,,2026-12-11 09:39,2026-12-11 09:39,1,sent,,e5a90fc1-9738-44dd-bd69-cc24890db9c9,7f386875-9f59-408f-85ae-f1cf1f5133da
+linkedin,DevRel Bridge,Marcos Placona,https://linkedin.com/in/marcosplacona,,,2026-12-11 09:39,2026-12-11 09:39,1,sent,yes,e5a90fc1-9738-44dd-bd69-cc24890db9c9,7f386875-9f59-408f-85ae-f1cf1f5133da
 linkedin,Dial,Gal Dayan,https://linkedin.com/in/gal-dayan-0b2bb5155,AI automation and agent orchestration,,2026-12-03 17:12,2026-12-03 17:12,1,sent,,a02e8d17-a29f-4942-8b37-ddc2bcb9f8de,60ecda79-5e97-4dbe-915c-da060d83d3ae
 linkedin,Dial,Jeremy Meyer,https://linkedin.com/in/jeremypmeyer,AI automation and agent orchestration,,2026-12-04 07:33,2026-12-04 07:33,1,sent,,a02e8d17-a29f-4942-8b37-ddc2bcb9f8de,60ecda79-5e97-4dbe-915c-da060d83d3ae
 linkedin,Dial,Omri Ben-Shoham,https://linkedin.com/in/omri-ben-shoham-689138125,AI automation and agent orchestration,,2026-12-03 17:11,2026-12-03 17:11,1,sent,,a02e8d17-a29f-4942-8b37-ddc2bcb9f8de,60ecda79-5e97-4dbe-915c-da060d83d3ae
@@ -408,7 +408,7 @@ linkedin,Timeless Code,Eilon Mor,https://linkedin.com/in/eilonmor,"Knowledge bas
 linkedin,Timeless Code,Ilan Benisty,https://linkedin.com/in/ilanbenisty,"Knowledge base, notes and second brain",,2026-12-15 03:40,2026-12-15 03:40,1,sent,,543e841d-bc65-45d0-b5d4-fcb574df6731,54705318-9a2b-4267-99eb-347b89e7242d
 linkedin,Tobira Site Agent,Vlad Shipilov,https://linkedin.com/in/vladshipilov,GTM and Marketing,,2026-12-02 18:24,2026-12-02 18:24,1,sent,,24f01993-0005-47b6-8278-8d45f93b1f75,3666e541-bff2-4f88-a466-554d3b410114
 linkedin,ToneBird,Monica Cheng,https://linkedin.com/in/mengqi-cheng,AI writing and content tools,,2026-12-09 22:04,2026-12-09 22:04,1,sent,,b95f5cc1-25ec-4e4b-a767-16a136d1f41a,fe00934f-d0df-4f29-9a3f-865327184c8f
-linkedin,TraceX,Charles Rollet,https://linkedin.com/in/charles-rollet,,,2026-12-09 18:04,2026-12-09 18:04,1,sent,,2d1af446-5d11-4b31-93a2-1b6fc680a1c9,c3f834ec-c730-4de4-8a32-0defda808b81
+linkedin,TraceX,Charles Rollet,https://linkedin.com/in/charles-rollet,,,2026-12-09 18:04,2026-12-09 18:04,1,sent,yes,2d1af446-5d11-4b31-93a2-1b6fc680a1c9,c3f834ec-c730-4de4-8a32-0defda808b81
 linkedin,Traycer,Hardik Shingala,https://linkedin.com/in/hardik-shingala,,,2026-12-10 19:32,2026-12-10 19:32,1,sent,,8462d7b9-da60-4cad-b70b-2e8775c3c2b9,42770932-eb57-42b1-9935-d6c23a9ac9e8
 linkedin,TrueNorth,Agustin Sanchez,https://www.linkedin.com/in/sanchez-agustin/,,,2026-11-30 01:38,2026-11-30 01:38,1,already_pending,,0612d994-e8ec-415c-9b23-ddbbec540e8b,2b18033b-d54a-4783-b22c-707bfc036757
 linkedin,TrueNorth,Alex Gonikman,https://www.linkedin.com/in/alexgonikman/,,,2026-11-30 01:38,2026-11-30 01:38,1,already_pending,,0612d994-e8ec-415c-9b23-ddbbec540e8b,2b18033b-d54a-4783-b22c-707bfc036757
