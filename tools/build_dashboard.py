@@ -93,7 +93,7 @@ HTML = """<!doctype html>
 <style>
   :root{
     --ink:#0a0908; --surface:#121110; --line:#2a2724; --line-soft:#1e1b19;
-    --text:#f0eae0; --muted:#9a9186; --muted-dim:#786f64;
+    --text:#f0eae0; --muted:#a89f93; --muted-dim:#948a7d;
     --accent:#c9a227; --accent-dim:#8a6f1c;
     --pill:999px;
     --serif: ui-serif, "New York", "Iowan Old Style", Palatino, Georgia, serif;
@@ -127,7 +127,8 @@ HTML = """<!doctype html>
 
   /* chart: real calendar days, faint grid, labels that stay readable */
   .chartwrap{position:relative;padding-top:26px}
-  .grid{position:absolute;left:0;right:0;border-top:1px solid var(--line-soft)}
+  .chartbox{position:relative}
+  .grid{position:absolute;left:0;right:0;border-top:1px solid var(--line)}
   .grid span{position:absolute;right:0;top:-15px;font:10.5px var(--mono);color:var(--muted-dim);
              background:var(--ink);padding-left:6px}
   .chart{position:relative;display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px;
@@ -140,7 +141,7 @@ HTML = """<!doctype html>
          font:10.5px var(--mono);color:var(--accent);opacity:0;transition:opacity .15s}
   .bar:hover b{opacity:1}
   .axis{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px;margin-top:10px}
-  .axis span{font:10.5px/1 var(--mono);color:var(--muted-dim);text-align:center}
+  .axis span{font:10px/1 var(--mono);color:var(--muted-dim);text-align:center;letter-spacing:-.02em}
   .axis span.hide{visibility:hidden}
 
   .cols{display:grid;grid-template-columns:.82fr 1.18fr;border-top:1px solid var(--line)}
@@ -157,9 +158,11 @@ HTML = """<!doctype html>
   td{padding:10px 0;border-bottom:1px solid var(--line-soft);vertical-align:baseline}
   tbody tr:last-child td{border-bottom:0}
   tbody tr:hover td{background:#ffffff06}
-  .who{font:13.5px/1.35 var(--sans);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .who{font:13.5px/1.35 var(--sans);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+       overflow:hidden;overflow-wrap:anywhere}
   .sub{font:11.5px/1.45 var(--mono);color:var(--muted-dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .num{font:12.5px var(--mono);font-variant-numeric:tabular-nums;color:var(--muted)}
+  td .num{white-space:normal;overflow-wrap:anywhere;line-height:1.4}
   .flag{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent)}
   .flag.mute{background:var(--muted-dim)}
   .chip{display:inline-block;font:10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;
@@ -216,9 +219,11 @@ HTML = """<!doctype html>
       <div class="sec-note">__SPAN__ · every calendar day shown, blanks are zero</div>
     </div>
     <div class="chartwrap">
-      <div class="grid" style="top:0"><span>__MAX__</span></div>
-      <div class="grid" style="top:50%"><span>__HALF__</span></div>
-      <div class="chart" style="--cols:__COLS__" id="chart"></div>
+      <div class="chartbox">
+        <div class="grid" style="top:0"><span>__MAX__</span></div>
+        <div class="grid" style="top:50%"><span>__HALF__</span></div>
+        <div class="chart" style="--cols:__COLS__" id="chart"></div>
+      </div>
     </div>
     <div class="axis" style="--cols:__COLS__" id="axis"></div>
   </section>
@@ -247,7 +252,8 @@ tl.forEach((d,i)=>{
   bar.append(fill, el('b', null, String(d.n)));
   bar.title = d.d + ' — ' + d.n + ' delivered (X ' + d.x + ', LinkedIn ' + d.li + ')';
   chart.append(bar);
-  const span = el('span', (tl.length > 10 && i % 2) ? 'hide' : null, d.d.slice(8));
+  const every = window.innerWidth < 700 ? 4 : (window.innerWidth < 1000 ? 2 : 1);
+  const span = el('span', (tl.length > 10 && (i % every)) ? 'hide' : null, d.d.slice(8));
   axis.append(span);
 });
 
