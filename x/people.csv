@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 10:59 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 11:05 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 x,,@LibreChatAI,@LibreChatAI,,closed_inbox,,,0,closed inbox,,,
 x,,@marvin_tong,@marvin_tong,,closed_inbox,,,0,closed inbox,,,
@@ -36,6 +36,7 @@ x,Slash,Slash (brand account),@slashapp,,,2026-12-18 10:22,2026-12-18 10:22,1,se
 x,Tensorplex Labs,Tensorplex Labs (brand account),@TensorplexLabs,,,2026-12-18 10:59,2026-12-18 10:59,1,sent,,,
 x,Together,"Ce Zhang, CTO",@ce_zhang,,,2026-12-15 19:04,2026-12-15 19:04,1,sent,,b2349dfb-fefc-48d0-977e-c7eef639d7ab,5c26677c-7378-479e-b821-a5759d2006c8
 x,TrueNorth,TrueNorth (brand account),@get_truenorth,,,2026-12-18 10:46,2026-12-18 10:46,1,sent,,0612d994-e8ec-415c-9b23-ddbbec540e8b,2b18033b-d54a-4783-b22c-707bfc036757
+x,VeryAI,VeryAI (brand account),@VeryAI,,,2026-12-18 11:05,2026-12-18 11:05,1,sent,,,
 x,Zama,Zama (brand account),@zama,,,2026-12-18 10:27,2026-12-18 10:27,1,sent,,,
 x,Zed Editor,Zed Editor (brand account),@zededitor,,closed_inbox,,,0,closed inbox,,142ad819-e425-4707-9130-0763c50a7a8f,
 x,manadia,manadia (brand account),@paywithmana,,,2026-12-18 10:00,2026-12-18 10:00,1,sent,,,
