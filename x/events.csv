@@ -1,4 +1,4 @@
-# generated_at 2026-12-18 11:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-18 11:22 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
@@ -37,3 +37,4 @@ x,2026-12-18 10:53,2026-12-18,Bluwhale AI,Bluwhale AI (brand account),@bluwhalea
 x,2026-12-18 10:59,2026-12-18,Tensorplex Labs,Tensorplex Labs (brand account),@TensorplexLabs,,sent,Tensorplex Labs @TensorplexLabs,,
 x,2026-12-18 11:05,2026-12-18,VeryAI,VeryAI (brand account),@VeryAI,,sent,Very @VeryAI,,
 x,2026-12-18 11:10,2026-12-18,Core Scientific,Core Scientific (brand account),@Core_Scientific,,sent,Core Scientific @Core_Scientific,,
+x,2026-12-18 11:22,2026-12-18,OpenEvidence,OpenEvidence (brand account),@OpenEvidence,,sent,OpenEvidence @OpenEvidence,ca6cf645-4379-4fa8-8eba-abece03cbc08,5fdd0ba8-9b5e-40be-b86c-c400ee9fdd57
