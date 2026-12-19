@@ -1,34 +1,34 @@
-# generated_at 2026-12-19 15:22 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-19 16:35 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
-x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,,
-x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,,
-x,2026-12-15 19:04,2026-12-15,Together,"Ce Zhang, CTO",@ce_zhang,,sent,Ce Zhang @ce_zhang,,
+x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
+x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
+x,2026-12-15 19:04,2026-12-15,Together,"Ce Zhang, CTO",@ce_zhang,,sent,Ce Zhang @ce_zhang,b2349dfb-fefc-48d0-977e-c7eef639d7ab,5c26677c-7378-479e-b821-a5759d2006c8
 x,2026-12-15 19:14,2026-12-15,Digen AI,Digen AI (brand),@Digen_AI,,sent,digen.ai @Digen_AI,,
 x,2026-12-15 19:20,2026-12-15,Command Code,Ahmad Awais,@MrAhmadAwais,,sent,Ahmad Awais @MrAhmadAwais,,
-x,2026-12-16 00:18,2026-12-16,CrewAI,"Joao Moura, founder",@joaomdmoura,,sent,João Moura @joaomdmoura,,
-x,2026-12-16 00:19,2026-12-16,Menlo Research,Daniel Ong,@dan_menlo,,sent,Daniel Ong @dan_menlo,,
-x,2026-12-16 00:21,2026-12-16,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,sent,ag @ashokgelal,,
+x,2026-12-16 00:18,2026-12-16,CrewAI,"Joao Moura, founder",@joaomdmoura,,sent,João Moura @joaomdmoura,55aeba58-fd47-4439-bc29-23531e265dda,18240c6c-ffa5-4cb2-ae7f-1acf03b0de0b
+x,2026-12-16 00:19,2026-12-16,Menlo Research,Daniel Ong,@dan_menlo,,sent,Daniel Ong @dan_menlo,6d583ac1-a1d0-4f57-97b1-235bdcb979cf,2d4116d8-a370-4f8a-9f5a-de2e87480aaa
+x,2026-12-16 00:21,2026-12-16,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,sent,ag @ashokgelal,38505130-49df-4300-a2f7-b0d1e7e1f1bb,e284792a-52b9-4436-8ebe-5511b958fd18
 x,2026-12-16 12:36,2026-12-16,Agent Zero,Agent Zero (brand),@Agent0ai,,sent,Agent Zero @Agent0ai,,
-x,2026-12-16 12:37,2026-12-16,Ekko Studio,Ekko Studio Bot,@ekkostudio,,sent,Ekko Studio Bot @ekkostudio,,
-x,2026-12-16 12:38,2026-12-16,DXAP - Agentic Trading Protocol,DX Research Group (brand),@DXRGai,,sent,DX Research Group @DXRGai,,
+x,2026-12-16 12:37,2026-12-16,Ekko Studio,Ekko Studio Bot,@ekkostudio,,sent,Ekko Studio Bot @ekkostudio,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
+x,2026-12-16 12:38,2026-12-16,DXAP - Agentic Trading Protocol,DX Research Group (brand),@DXRGai,,sent,DX Research Group @DXRGai,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-16 12:45,2026-12-16,Giza,Renc Korzay,@renckorzay,,sent,Renç Korzay @renckorzay,,
 x,2026-12-16 12:47,2026-12-16,Kite AI,"Chi Zhang, CEO Kite AI",@ChiZhangData,,sent,Chi Zhang @ChiZhangData,08109cee-c0d5-4928-b010-855bd985d6b6,3c996764-65b2-4e17-a143-3d2510f2ce58
-x,2026-12-17 12:52,2026-12-17,Cline,Cline (brand account),@cline,,sent,Cline @cline,,
-x,2026-12-17 12:54,2026-12-17,Dify,Dify (brand account),@dify_ai,,sent,Dify @dify_ai,,
+x,2026-12-17 12:52,2026-12-17,Cline,Cline (brand account),@cline,,sent,Cline @cline,3a17c29a-0f60-4e00-bfbd-88e646fdba04,ce92d3ac-48b5-4e0b-b27d-997e2d45f3fe
+x,2026-12-17 12:54,2026-12-17,Dify,Dify (brand account),@dify_ai,,sent,Dify @dify_ai,6844f638-e252-4384-8c98-9a8bd27a8a4c,d7abc57b-7590-459b-aeb1-b0b24fd59748
 x,2026-12-17 12:56,2026-12-17,Open WebUI,Open WebUI (brand account),@openwebui,,sent,Open WebUI @OpenWebUI,,
 x,2026-12-17 13:44,2026-12-17,Descript,Descript (brand account),@descript,,sent,Descript @descript,,
 x,2026-12-17 16:41,2026-12-17,pi,pi (brand account),@pidotdev,,sent,Pi @pidotdev,,
 x,2026-12-17 16:54,2026-12-17,13.Strixstrix.aiCLI Agents,13.Strixstrix.aiCLI Agents (brand account),@strix_ai,,sent,Strix @strix_ai,,
 x,2026-12-17 17:00,2026-12-17,17.HighLevelwww.gohighlevel.com,17.HighLevelwww.gohighlevel.com (brand account),@gohighlevel,,sent,HighLevel @gohighlevel,,
 x,2026-12-17 17:06,2026-12-17,Langchain,Langchain (brand account),@LangChain,,sent,LangChain @LangChain,235b9b56-b695-44ad-aa40-267470432ec3,f21281d6-b739-4158-8025-418f7a721399
-x,2026-12-17 17:13,2026-12-17,Portkey Ai,Portkey Ai (brand account),@portkeyai,,sent,Portkey @PortkeyAI,,
-x,2026-12-17 17:46,2026-12-17,ChatPRD,"Claire Vo, founder",@clairevo,,sent,claire vo 🖤 @clairevo,,
+x,2026-12-17 17:13,2026-12-17,Portkey Ai,Portkey Ai (brand account),@portkeyai,,sent,Portkey @PortkeyAI,b230af50-f02f-4d71-abd7-b2e3f4dd49c6,dc24bb59-90c7-472a-b84f-f9358882b26d
+x,2026-12-17 17:46,2026-12-17,ChatPRD,"Claire Vo, founder",@clairevo,,sent,claire vo 🖤 @clairevo,779f6fd5-d8e8-46d9-a1ac-f6fd133e6e40,
 x,2026-12-17 17:51,2026-12-17,Chatbox AI,"Benn, creator of Chatbox",@benn_huang,,sent,Benn @benn_huang,,
 x,2026-12-17 17:57,2026-12-17,OpenGradient,"Adam, builder",@kukac24,,sent,Adam @kukac24,,
 x,2026-12-18 10:00,2026-12-18,manadia,manadia (brand account),@paywithmana,,sent,manadia @paywithmana,,
 x,2026-12-18 10:08,2026-12-18,Ocean Protocol,Ocean Protocol (brand account),@oceanprotocol,,sent,Ocean Protocol @oceanprotocol,,
 x,2026-12-18 10:14,2026-12-18,Intuition,Intuition (brand account),@0xIntuition,,sent,Intuition 👁️ @0xIntuition,,
-x,2026-12-18 10:22,2026-12-18,Slash,Slash (brand account),@slashapp,,sent,Slash @slashapp,,
+x,2026-12-18 10:22,2026-12-18,Slash,Slash (brand account),@slashapp,,sent,Slash @slashapp,5fcba091-f724-4cc8-8ca4-48b8a508e3e8,726b8456-32de-4bd9-aa6e-b7a18c757225
 x,2026-12-18 10:27,2026-12-18,Zama,Zama (brand account),@zama,,sent,Zama @zama,,
 x,2026-12-18 10:34,2026-12-18,AIT Protocol,AIT Protocol (brand account),@AITProtocol,,sent,AIT Protocol @AITProtocol,,
 x,2026-12-18 10:40,2026-12-18,Rena Labs,Rena Labs (brand account),@Rena_labs,,sent,Rena Labs @Rena_labs,,
@@ -37,8 +37,8 @@ x,2026-12-18 10:53,2026-12-18,Bluwhale AI,Bluwhale AI (brand account),@bluwhalea
 x,2026-12-18 10:59,2026-12-18,Tensorplex Labs,Tensorplex Labs (brand account),@TensorplexLabs,,sent,Tensorplex Labs @TensorplexLabs,,
 x,2026-12-18 11:05,2026-12-18,VeryAI,VeryAI (brand account),@VeryAI,,sent,Very @VeryAI,,
 x,2026-12-18 11:10,2026-12-18,Core Scientific,Core Scientific (brand account),@Core_Scientific,,sent,Core Scientific @Core_Scientific,,
-x,2026-12-18 11:22,2026-12-18,OpenEvidence,OpenEvidence (brand account),@OpenEvidence,,sent,OpenEvidence @OpenEvidence,,
-x,2026-12-18 11:35,2026-12-18,Openhands,Openhands (brand account),@OpenHandsDev,,sent,OpenHands @OpenHandsDev,,
+x,2026-12-18 11:22,2026-12-18,OpenEvidence,OpenEvidence (brand account),@OpenEvidence,,sent,OpenEvidence @OpenEvidence,ca6cf645-4379-4fa8-8eba-abece03cbc08,5fdd0ba8-9b5e-40be-b86c-c400ee9fdd57
+x,2026-12-18 11:35,2026-12-18,Openhands,Openhands (brand account),@OpenHandsDev,,sent,OpenHands @OpenHandsDev,b87df9e4-14af-45be-b605-8bbfa418a34b,
 x,2026-12-18 12:22,2026-12-18,,@davidcondrey,@davidcondrey,,sent,David Lee Condrey @davidcondrey,,
 x,2026-12-18 12:32,2026-12-18,,@anthonyriera,@anthonyriera,,sent,Anthony Riera @anthonyriera,,
 x,2026-12-18 12:37,2026-12-18,,@kalp_adhwaryu,@kalp_adhwaryu,,sent,Kalp Adhwaryu  @kalp_adhwaryu,,
