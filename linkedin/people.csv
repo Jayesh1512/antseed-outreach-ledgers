@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 13:40 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 13:50 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -397,6 +397,7 @@ linkedin,Space and Time,Nate Holiday,https://www.linkedin.com/in/nate-holiday-39
 linkedin,Spacebot,Angelo Garetto,https://linkedin.com/in/angelo-garetto,AI email and inbox agents,,2026-12-21 11:53,2026-12-21 11:53,1,sent,,fee82cab-1ecd-46e4-9c9d-5b1e04e168ef,59d4dd8d-d59f-46da-8900-0a24917b73c9
 linkedin,Spacebot,David Turner,https://linkedin.com/in/david-turner-8757304,AI email and inbox agents,,2026-12-21 11:48,2026-12-21 11:48,1,sent,,fee82cab-1ecd-46e4-9c9d-5b1e04e168ef,59d4dd8d-d59f-46da-8900-0a24917b73c9
 linkedin,Spacesheep,Michael Makarov,http://www.linkedin.com/in/micmakarov,AI writing and content tools,,2026-12-17 23:29,2026-12-17 23:29,1,sent,,7c3e3058-c360-40b4-957d-08d503259c3f,91a629d2-9692-4cdd-ab6f-35b903035027
+linkedin,SparrowDesk Phone Calls,Madhureema Burh,http://www.linkedin.com/in/madhureema-burh9495,Voice Agents,,2026-12-21 13:46,2026-12-21 13:46,1,sent,,322b3648-9bff-4b05-b921-ce1d7412685c,e663b497-b82e-4b6c-9306-88909c3620a3
 linkedin,Specsight,Ola Piętka,https://linkedin.com/in/olapietka,"AI infra tooling: RAG, evals, observability",,2026-12-17 16:59,2026-12-17 16:59,1,sent,,0c305ed1-8e5e-4a40-b8e6-193d481e3e3f,020d90d6-662e-4e3b-8419-8907ca15f46d
 linkedin,Speko,xeeshanpk Mohsin,https://linkedin.com/in/xeeshanpk-mohsin-4a1593199,Voice Agents,,2026-12-04 09:22,2026-12-04 09:22,1,sent,,2ec13ad5-7d5b-4404-a34d-a3b43c8fedad,14258d7f-3e90-4880-b39a-e6b192fe4361
 linkedin,Spira AI,Long Ma,https://linkedin.com/in/llma,,,2026-12-02 15:27,2026-12-02 15:27,1,sent,,1f3f33d5-06b9-46c1-9943-c03d388a5a36,3a35594f-b7a0-4146-9f64-3f864c4e5bb2
