@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 11:11 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 11:15 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -579,3 +579,4 @@ linkedin,2026-12-18 03:17,2026-12-18,bolt forge,Alexander Berger,https://linkedi
 linkedin,2026-12-18 03:21,2026-12-18,Plurai Simulation,Ilan Kadar,http://www.linkedin.com/in/ilan-kadar,AI Infra,sent,1208-612,96b8892b-a92c-4f19-8e2e-d3109d6deb98,79ede0f1-fcee-4282-b064-05a134a5fdef
 linkedin,2026-12-21 11:02,2026-12-21,Metabase,Roman Abdulmanov,https://linkedin.com/in/roman-abdulmanov,"AI data, analytics and BI",sent,1211-795,22285aff-556f-4a3b-b88a-38cd82029f2e,aef7f439-13e6-4d3d-9f11-db3812e99e0d
 linkedin,2026-12-21 11:08,2026-12-21,Daydream,Shravan Rajinikanth,https://linkedin.com/in/shravan-rajinikanth,Consumer AI shopping & money agents (AI twins),sent,1211-823,,
+linkedin,2026-12-21 11:12,2026-12-21,Daydream,Pavel Fux,https://linkedin.com/in/pavelfux,Consumer AI shopping & money agents (AI twins),sent,1211-826,,
