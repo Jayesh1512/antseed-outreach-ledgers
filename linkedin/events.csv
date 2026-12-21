@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:05 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:10 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -634,3 +634,4 @@ linkedin,2026-12-21 17:45,2026-12-21,MagiCrew,Enzy T.,https://linkedin.com/in/en
 linkedin,2026-12-21 17:49,2026-12-21,Faylee,Bobbie Houston,https://linkedin.com/in/bobbie-houston-b2477138,AI coding agents and code tooling,sent,1217-973,1070984e-87bd-4dbc-856d-68e8f2d8c404,79a076ae-0822-4962-aa98-bb7a97e83833
 linkedin,2026-12-21 17:58,2026-12-21,SpeakON Agent,Amy Wang,http://www.linkedin.com/in/xqwang1996,Voice Agents,sent,1217-974,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
 linkedin,2026-12-21 18:05,2026-12-21,SpeakON Agent,Yanni Huang,http://www.linkedin.com/in/yannihuang,Voice Agents,sent,1217-975,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
+linkedin,2026-12-21 18:09,2026-12-21,Keryx,Keishana Lee,https://linkedin.com/in/keishana-lee-4845a247,AI Infra,sent,1217-976,,
