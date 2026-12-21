@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 11:35 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 11:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -583,3 +583,4 @@ linkedin,2026-12-21 11:12,2026-12-21,Daydream,Pavel Fux,https://linkedin.com/in/
 linkedin,2026-12-21 11:21,2026-12-21,Iwantmy,Joe Welch,https://linkedin.com/in/iwantmyh2o,AI coding agents and code tooling,sent,1217-920,d36d03d5-7285-4624-a376-6052aae645af,c7d42842-92c2-44c6-b199-90d62a34acc9
 linkedin,2026-12-21 11:26,2026-12-21,Iwantmy,Stuart Rice,https://linkedin.com/in/stuart-rice-5a65345,AI coding agents and code tooling,sent,1217-921,d36d03d5-7285-4624-a376-6052aae645af,c7d42842-92c2-44c6-b199-90d62a34acc9
 linkedin,2026-12-21 11:33,2026-12-21,Loqua,Isaac Jones,https://linkedin.com/in/isaac-jones-b538872b6,Voice Agents,sent,1217-922,030b4833-db6b-4503-8019-970b0e91c448,550cdc79-de31-437f-b77a-5013decb4890
+linkedin,2026-12-21 11:41,2026-12-21,Loqua,Ling Miao,https://linkedin.com/in/ling-miao-163bb91b3,Voice Agents,sent,1217-923,030b4833-db6b-4503-8019-970b0e91c448,550cdc79-de31-437f-b77a-5013decb4890
