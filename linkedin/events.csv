@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 12:40 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 12:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -584,11 +584,12 @@ linkedin,2026-12-21 11:21,2026-12-21,Iwantmy,Joe Welch,https://linkedin.com/in/i
 linkedin,2026-12-21 11:26,2026-12-21,Iwantmy,Stuart Rice,https://linkedin.com/in/stuart-rice-5a65345,AI coding agents and code tooling,sent,1217-921,d36d03d5-7285-4624-a376-6052aae645af,c7d42842-92c2-44c6-b199-90d62a34acc9
 linkedin,2026-12-21 11:33,2026-12-21,Loqua,Isaac Jones,https://linkedin.com/in/isaac-jones-b538872b6,Voice Agents,sent,1217-922,030b4833-db6b-4503-8019-970b0e91c448,550cdc79-de31-437f-b77a-5013decb4890
 linkedin,2026-12-21 11:41,2026-12-21,Loqua,Ling Miao,https://linkedin.com/in/ling-miao-163bb91b3,Voice Agents,sent,1217-923,030b4833-db6b-4503-8019-970b0e91c448,550cdc79-de31-437f-b77a-5013decb4890
-linkedin,2026-12-21 11:48,2026-12-21,Spacebot,David Turner,https://linkedin.com/in/david-turner-8757304,AI email and inbox agents,sent,1217-924,,
-linkedin,2026-12-21 11:53,2026-12-21,Spacebot,Angelo Garetto,https://linkedin.com/in/angelo-garetto,AI email and inbox agents,sent,1217-925,,
-linkedin,2026-12-21 12:02,2026-12-21,LiveReview,Shrijith Venkatramana,https://linkedin.com/in/shrijith-venkatramana-32741b2b0,AI coding agents and code tooling,sent,1217-926,,
-linkedin,2026-12-21 12:10,2026-12-21,LiveReview,Demetris Cheatham,http://www.linkedin.com/in/dwcheatham,AI coding agents and code tooling,sent,1217-927,,
+linkedin,2026-12-21 11:48,2026-12-21,Spacebot,David Turner,https://linkedin.com/in/david-turner-8757304,AI email and inbox agents,sent,1217-924,fee82cab-1ecd-46e4-9c9d-5b1e04e168ef,59d4dd8d-d59f-46da-8900-0a24917b73c9
+linkedin,2026-12-21 11:53,2026-12-21,Spacebot,Angelo Garetto,https://linkedin.com/in/angelo-garetto,AI email and inbox agents,sent,1217-925,fee82cab-1ecd-46e4-9c9d-5b1e04e168ef,59d4dd8d-d59f-46da-8900-0a24917b73c9
+linkedin,2026-12-21 12:02,2026-12-21,LiveReview,Shrijith Venkatramana,https://linkedin.com/in/shrijith-venkatramana-32741b2b0,AI coding agents and code tooling,sent,1217-926,d881b645-f47d-4111-9d91-999a90573b85,9fbfbdc9-201e-4dfb-bb31-6779e7500309
+linkedin,2026-12-21 12:10,2026-12-21,LiveReview,Demetris Cheatham,http://www.linkedin.com/in/dwcheatham,AI coding agents and code tooling,sent,1217-927,d881b645-f47d-4111-9d91-999a90573b85,9fbfbdc9-201e-4dfb-bb31-6779e7500309
 linkedin,2026-12-21 12:17,2026-12-21,Onepin,Feyzi Celik,https://linkedin.com/in/feyzicelik,Voice Agents,sent,1217-928,e83f06b6-852d-4230-b604-12bf55819668,60280bb2-a7ac-4c4a-965e-510033187829
 linkedin,2026-12-21 12:25,2026-12-21,Onepin,Marcin Nowak,https://linkedin.com/in/mnowak-boston,Voice Agents,sent,1217-929,e83f06b6-852d-4230-b604-12bf55819668,60280bb2-a7ac-4c4a-965e-510033187829
 linkedin,2026-12-21 12:31,2026-12-21,Fincept Terminal,Aviral Deep,http://www.linkedin.com/in/aviral-deep,AI search and research tools,sent,1217-931,,
 linkedin,2026-12-21 12:36,2026-12-21,Wellapp,Bastien Blanc,http://www.linkedin.com/in/bastien-blanc,AI finance and back-office tools,sent,1217-932,7cac9f4b-a3f2-425f-a4be-a8f9bd725dba,c02a9cc6-37a2-46d1-b603-08bdeae794df
+linkedin,2026-12-21 12:43,2026-12-21,Wellapp,Maxime Champoux,http://www.linkedin.com/in/champouxmaxime,AI finance and back-office tools,sent,1217-933,7cac9f4b-a3f2-425f-a4be-a8f9bd725dba,c02a9cc6-37a2-46d1-b603-08bdeae794df
