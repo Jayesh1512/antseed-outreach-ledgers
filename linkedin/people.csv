@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 12:35 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 12:40 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -461,6 +461,7 @@ linkedin,Vozy,Ricardo Marin,https://www.linkedin.com/in/rmarinv/,Voice Agents,,2
 linkedin,Wafflenote,Vlad Samonin,https://linkedin.com/in/stormdevelop,AI writing and content tools,,2026-12-10 11:06,2026-12-10 11:06,1,sent,,f1c3a67c-e73e-4b0c-90b8-ab8f1b085a15,2d9fe7e4-bd9f-4828-942d-8b1231f234c0
 linkedin,Wand,Evan Nicoles,https://linkedin.com/in/enicoles,Voice Agents,,2026-12-09 18:54,2026-12-09 18:54,1,sent,,0b9a5f54-2457-4e96-b3ea-4d4a5f5e4a22,f1daf065-1761-483e-abcf-013a43569ef2
 linkedin,Wand,Zach Rueda,https://linkedin.com/in/zrueda,Voice Agents,,2026-12-10 14:00,2026-12-10 14:00,1,sent,,0b9a5f54-2457-4e96-b3ea-4d4a5f5e4a22,f1daf065-1761-483e-abcf-013a43569ef2
+linkedin,Wellapp,Bastien Blanc,http://www.linkedin.com/in/bastien-blanc,AI finance and back-office tools,,2026-12-21 12:36,2026-12-21 12:36,1,sent,,7cac9f4b-a3f2-425f-a4be-a8f9bd725dba,c02a9cc6-37a2-46d1-b603-08bdeae794df
 linkedin,Widgo,Trevor Lowe,https://linkedin.com/in/trevor-lowe,GTM and Marketing,,2026-12-02 19:22,2026-12-02 19:22,1,sent,,388bd0ef-0e15-438f-8c92-90c78bea6930,4db91f0f-0609-4240-b297-080b295d96b5
 linkedin,WisdomAI,Arvind Balakrishnan,https://linkedin.com/in/arvindbalakrish,,,2026-12-11 07:23,2026-12-11 07:23,1,sent,,bab540b2-1f35-4fc6-aec8-f08c1155e0d7,58787d68-d095-4c94-a3a5-086aca06f23a
 linkedin,Wisry,Kasra Vafaey,https://linkedin.com/in/kasra-vafaey-894ba5150,AI automation and agent orchestration,,2026-12-03 18:58,2026-12-03 18:58,1,sent,,b83c47d7-1232-47fe-9667-6d3def1dacc0,000aa491-4389-417b-b36e-5e820a145b74
