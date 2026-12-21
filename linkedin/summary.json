@@ -1,10 +1,10 @@
 {
  "channel": "linkedin",
- "events": 637,
- "attempts": 637,
- "contacts": 637,
+ "events": 638,
+ "attempts": 638,
+ "contacts": 638,
  "failures_excluded": 529,
- "people": 611,
+ "people": 612,
  "companies": 400,
  "with_crm_card": 393,
  "replied": 10,
@@ -26,6 +26,6 @@
   "2026-12-16": 59,
   "2026-12-17": 16,
   "2026-12-18": 7,
-  "2026-12-21": 60
+  "2026-12-21": 61
  }
 }

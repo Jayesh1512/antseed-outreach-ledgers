@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:20 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:30 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -201,6 +201,7 @@ linkedin,JustCall,Tushar Sankla,https://linkedin.com/in/tushar-sankla-030423109,
 linkedin,KAPOW,Agustin Sacanell,https://www.linkedin.com/in/agustin-sacanell-65914b13/,Voice Agents,,2026-12-01 19:19,2026-12-01 19:19,1,sent,,59fa20f2-0b73-4ccd-a90e-d45be9b755c5,1698c7bf-52bc-4ec3-b6b1-aab9b1224539
 linkedin,Kai,Damiano Bolzoni,https://linkedin.com/in/damianobolzoni/,"AI image, design and creative tooling",,2026-12-10 16:16,2026-12-10 16:16,1,sent,,f26777cf-83fc-4994-b78c-a5a1d648ab48,32aec15e-cf8b-4549-a14e-81684e86b8e1
 linkedin,Kai,Victor Kwok,https://linkedin.com/in/victor-kwok-8979404a/,"AI image, design and creative tooling",,2026-12-17 16:21,2026-12-17 16:21,1,sent,,f26777cf-83fc-4994-b78c-a5a1d648ab48,32aec15e-cf8b-4549-a14e-81684e86b8e1
+linkedin,Keryx,Greg Pitcher,https://linkedin.com/in/greg-pitcher-7b0b2021,AI Infra,,2026-12-21 18:28,2026-12-21 18:28,1,sent,,,
 linkedin,Keryx,Keishana Lee,https://linkedin.com/in/keishana-lee-4845a247,AI Infra,,2026-12-21 18:09,2026-12-21 18:09,1,sent,,,
 linkedin,Kilo Code for JetBrains,Joshua Lambert,https://linkedin.com/in/jshlmbrt,AI coding agents and code tooling,,2026-12-15 04:31,2026-12-15 04:31,1,sent,,406137d7-5ecc-4ee6-8e79-6e4f7f456710,473ef7f8-de16-48aa-b46b-853bd43d750e
 linkedin,Kleros,Santiago Algozino,https://linkedin.com/in/salgozino,AI Infra,,2026-12-17 22:34,2026-12-17 22:34,1,sent,,e69c2c29-eafc-4fc5-bb0b-6e32560d975b,afe8a7be-4042-4000-8200-68f28f39afab
