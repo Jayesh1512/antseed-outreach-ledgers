@@ -1,4 +1,4 @@
-# generated_at 2026-12-19 18:54 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 11:06 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -210,6 +210,7 @@ linkedin,Memgraph,Marko Budiselić,https://linkedin.com/in/markobudiselic,"Agent
 linkedin,MentionBird,Salil Panikkaveettil,https://linkedin.com/in/salil-panikkaveettil-bba33315,GTM and Marketing,,2026-12-10 16:52,2026-12-10 16:52,1,sent,,4ecaed29-72fa-4f1b-9a45-a0c739d52976,8360871a-7de3-463c-8154-f06e28938600
 linkedin,Mermaid Flow,Ashish Jain,https://linkedin.com/in/ashishjain90,AI automation and agent orchestration,,2026-12-15 03:30,2026-12-15 03:30,1,sent,,34e56464-0065-41d4-910a-6cd9a851e381,7cc5910f-3b1e-4233-961a-202945892e0d
 linkedin,Mermaid Flow,Knut Sveidqvist,https://linkedin.com/in/knut-sveidqvist,AI automation and agent orchestration,,2026-12-15 03:15,2026-12-15 03:15,1,sent,,34e56464-0065-41d4-910a-6cd9a851e381,7cc5910f-3b1e-4233-961a-202945892e0d
+linkedin,Metabase,Roman Abdulmanov,https://linkedin.com/in/roman-abdulmanov,"AI data, analytics and BI",,2026-12-21 11:02,2026-12-21 11:02,1,sent,,22285aff-556f-4a3b-b88a-38cd82029f2e,aef7f439-13e6-4d3d-9f11-db3812e99e0d
 linkedin,Minicart,Chris Nguyen,https://linkedin.com/in/christophernguyen,Consumer AI shopping & money agents (AI twins),,2026-12-04 07:24,2026-12-04 07:24,1,sent,,90b8ac7c-1e16-4573-b326-56f89879c02e,58511659-408f-425c-bc33-db4d38bb77ba
 linkedin,Minicart,Lee Liu,https://linkedin.com/in/leeliu,Consumer AI shopping & money agents (AI twins),,2026-12-04 07:30,2026-12-04 07:30,1,sent,,90b8ac7c-1e16-4573-b326-56f89879c02e,58511659-408f-425c-bc33-db4d38bb77ba
 linkedin,Mira,Gleb Molchanov,https://linkedin.com/in/gbmolchanov,,,2026-12-15 23:26,2026-12-15 23:26,1,sent,,f60a5616-7f36-467b-a1bc-3c12464f6f2f,2d39347c-4c25-466d-8232-828b5760cefe
