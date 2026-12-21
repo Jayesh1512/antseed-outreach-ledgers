@@ -1,4 +1,4 @@
-# generated_at 2026-12-22 00:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-22 01:25 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -405,7 +405,7 @@ linkedin,2026-12-15 01:18,2026-12-15,Hopscotch AI,David Liu,https://linkedin.com
 linkedin,2026-12-15 01:21,2026-12-15,Synter Canvas,Joel Horwitz,https://linkedin.com/in/joelshorwitz,"AI image, design and creative tooling",sent_unverified,1214-L13,4929f283-b0c3-4bea-8460-9d95807494d9,6617ce6e-6966-47c3-8354-e47c53f7b622
 linkedin,2026-12-15 01:23,2026-12-15,Arcads,Romain Torres,https://linkedin.com/in/romain-torres-arcads,AI creative generation platforms (multi-model aggregators),sent,1214-L20,9d652475-036d-4f66-a6a0-3d39ae541d56,99605af6-a06d-4424-8d92-76607d9436bd
 linkedin,2026-12-15 01:24,2026-12-15,Arcads,Yuzzy Itaba,https://linkedin.com/in/yuzzy,AI creative generation platforms (multi-model aggregators),sent_unverified,1214-L21,9d652475-036d-4f66-a6a0-3d39ae541d56,99605af6-a06d-4424-8d92-76607d9436bd
-linkedin,2026-12-15 01:27,2026-12-15,Sim,Matthew Binns,https://linkedin.com/in/matthew-binns-2b8003b9,AI DevOps and cloud ops,sent,1214-L27,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
+linkedin,2026-12-15 01:27,2026-12-15,Sim,Matthew Binns,https://linkedin.com/in/matthew-binns-2b8003b9,AI automation and agent orchestration,sent,1214-L27,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
 linkedin,2026-12-15 01:40,2026-12-15,Synter Canvas,Joel Horwitz,https://linkedin.com/in/joelshorwitz,"AI image, design and creative tooling",sent_unverified,1214-L13,4929f283-b0c3-4bea-8460-9d95807494d9,6617ce6e-6966-47c3-8354-e47c53f7b622
 linkedin,2026-12-15 01:42,2026-12-15,Arcads,Yuzzy Itaba,https://linkedin.com/in/yuzzy,AI creative generation platforms (multi-model aggregators),sent,1214-L21,9d652475-036d-4f66-a6a0-3d39ae541d56,99605af6-a06d-4424-8d92-76607d9436bd
 linkedin,2026-12-15 01:44,2026-12-15,EkLine,Arun Bhalla,https://linkedin.com/in/arunbhalla,GTM and Marketing,sent,1214-L29,4067748a-9422-48e8-9bf2-4aa7cc4cec89,6b50b904-6be9-42e3-964b-5dfd6787e7eb
@@ -515,7 +515,7 @@ linkedin,2026-12-16 02:19,2026-12-16,newton school,Siddharth Maheshwari,https://
 linkedin,2026-12-16 02:24,2026-12-16,netlify server,Dana Lawson,http://www.linkedin.com/in/dglawson,AI coding agents and code tooling,sent,1215-S17,12189325-1bc0-4a5e-aa17-818332696daf,0fdde328-b6b0-49da-a1a8-e3fbe3c69ad8
 linkedin,2026-12-16 02:57,2026-12-16,solo tech,Dhruv Diddi,https://linkedin.com/in/dhruvdiddi,Physical AI and robotics,sent,1215-S18,dd7c8b61-fe1c-4f93-b593-d4bbd9a7fb26,6ce57d6f-4c80-4716-8ceb-4cea76580b41
 linkedin,2026-12-16 03:03,2026-12-16,tauric research,Edward Sun,https://linkedin.com/in/edward-sun-208b73203,AI search and research tools,sent,1215-S19,26824c83-0880-4ff8-8875-649f38c0a855,03ad9892-632e-4455-9bd9-13f11a43b4de
-linkedin,2026-12-16 03:07,2026-12-16,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,AI services studios and SMB agencies,sent,1215-S20,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
+linkedin,2026-12-16 03:07,2026-12-16,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,AI automation and agent orchestration,sent,1215-S20,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
 linkedin,2026-12-16 12:57,2026-12-16,Brandlight,Ido Gadiel,https://linkedin.com/in/ido-gadiel,GTM and Marketing,sent,1214-834,4872075c-fa62-4353-bdb9-7b9dc39e0bca,227ae81f-6e29-43ee-9318-674bacf7d46d
 linkedin,2026-12-16 13:05,2026-12-16,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,sent,1214-835,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,2026-12-16 13:15,2026-12-16,Clarity AI,Yago González,https://linkedin.com/in/yago-gonzalez,"AI image, design and creative tooling",sent,1214-836,28f56d14-eb10-40f1-992a-faed7ab64948,23598011-2a84-4a82-a084-e642b0aa21d9
@@ -545,7 +545,7 @@ linkedin,2026-12-16 18:47,2026-12-16,Overmind,Rohit Gupta,http://www.linkedin.co
 linkedin,2026-12-16 18:54,2026-12-16,appxiom,Sandra Rosa Antony,https://linkedin.com/in/sandra-rosa-antony-66a964220,AI coding agents and code tooling,sent,1215-849,596a82c4-c8d1-44b3-987d-a88d458c3ea9,a4bacb35-cb5e-4992-9772-d6a571bb5a45
 linkedin,2026-12-16 19:00,2026-12-16,tracex,Alexey Zinoviev,https://linkedin.com/in/aszinoviev,,sent,1215-851,2d1af446-5d11-4b31-93a2-1b6fc680a1c9,c3f834ec-c730-4de4-8a32-0defda808b81
 linkedin,2026-12-16 19:07,2026-12-16,intuitem,Nassim Tabchiche,https://linkedin.com/in/nassim-tabchiche,AI security and compliance,sent,1215-854,a84c5c2d-0278-4863-a577-6e82657d06b6,ff36a1f5-2f93-4760-8516-fcda7b609421
-linkedin,2026-12-16 19:12,2026-12-16,Sim,Naomi Bennett,https://linkedin.com/in/naomi-bennett-496892428,AI DevOps and cloud ops,sent,1215-855,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
+linkedin,2026-12-16 19:12,2026-12-16,Sim,Naomi Bennett,https://linkedin.com/in/naomi-bennett-496892428,AI automation and agent orchestration,sent,1215-855,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
 linkedin,2026-12-16 19:18,2026-12-16,Nex Playground,Fanny Ma,https://linkedin.com/in/fannyma,,sent,1215-857,d5c6fc84-d0a0-4b0a-a207-db9e2f23f51a,5b264102-69d3-475c-89d4-89eac4fa2295
 linkedin,2026-12-16 19:23,2026-12-16,Memgraph,Marko Budiselić,https://linkedin.com/in/markobudiselic,"Agent infrastructure: memory, evals and guardrails",sent,1215-861,4d3821ad-7839-49a6-8bc0-01105acad5d4,77791c2a-d010-46e9-bc12-27c96b2aa237
 linkedin,2026-12-16 19:30,2026-12-16,Memgraph,Josip Mrđen,https://linkedin.com/in/mrdenjosip,"Agent infrastructure: memory, evals and guardrails",sent,1215-862,4d3821ad-7839-49a6-8bc0-01105acad5d4,77791c2a-d010-46e9-bc12-27c96b2aa237
