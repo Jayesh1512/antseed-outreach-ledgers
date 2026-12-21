@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 15:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 15:05 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -608,3 +608,4 @@ linkedin,2026-12-21 14:03,2026-12-21,Docsgpt,Alex Tushynski,https://linkedin.com
 linkedin,2026-12-21 14:12,2026-12-21,Dippr,Sarah Ewing,https://linkedin.com/in/sarahmewing,"AI data, analytics and BI",sent,1217-946,a74ed5e2-a02a-4f62-a030-31a8574ad5f1,224c786b-84ad-412f-8462-439e1f5e099c
 linkedin,2026-12-21 14:52,2026-12-21,Dippr,Frank T. Mtetwa,https://linkedin.com/in/frank-mtetwa-79857042,"AI data, analytics and BI",sent,1217-947,a74ed5e2-a02a-4f62-a030-31a8574ad5f1,224c786b-84ad-412f-8462-439e1f5e099c
 linkedin,2026-12-21 14:58,2026-12-21,Spiik,Karl-Magnus Spiik,https://linkedin.com/in/karl-magnus-spiik-15b90731,Voice Agents,sent,1217-948,,
+linkedin,2026-12-21 15:04,2026-12-21,QueryPal,Dev Nag,https://linkedin.com/in/devnag,"Knowledge base, notes and second brain",sent,1217-949,,
