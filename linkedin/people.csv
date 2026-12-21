@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:00 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:05 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -449,6 +449,7 @@ linkedin,TrueNorth,Lucas Tiritilli,https://www.linkedin.com/in/lucastiritilli/,,
 linkedin,TrueNorth,Ted Ritchie,https://linkedin.com/in/theodoreritchie,,,2026-12-04 12:58,2026-12-04 12:58,1,already_pending,,0612d994-e8ec-415c-9b23-ddbbec540e8b,2b18033b-d54a-4783-b22c-707bfc036757
 linkedin,Trypost,Paulo Castellano,https://linkedin.com/in/paulocastellano,Social media and content repurposing,,2026-12-09 19:08,2026-12-09 19:08,1,sent,,9577bc85-e005-4bf9-afb5-0b6f9feb27e6,0d230ecf-8bbe-49da-a237-5c3209b09fac
 linkedin,Tucky,Shakeela Hyderally,https://linkedin.com/in/shakeela-hyderally-bba44275,AI writing and content tools,,2026-12-21 15:38,2026-12-21 15:38,1,sent,,,
+linkedin,Tulvo,Md Mizanur Rahman,https://linkedin.com/in/mohammadmizan,AI automation and agent orchestration,,2026-12-21 16:03,2026-12-21 16:03,1,sent,,82221d8a-5ab7-4519-bbc6-61425e7009dd,83d5b4dc-ec23-47c7-9a79-5c9369e12a13
 linkedin,Turnstone,Cole Jaillet,https://linkedin.com/in/colejaillet,AI automation and agent orchestration,,2026-12-15 03:57,2026-12-15 03:57,1,sent,,891ddf10-08a2-4107-9b8d-b1dd91bbbbe8,3954236d-76fd-4f7b-80a4-cc04573b7dac
 linkedin,Turnstone,Jai Bhatia,https://linkedin.com/in/jai-bhatia-,AI automation and agent orchestration,,2026-12-15 03:59,2026-12-15 03:59,1,sent,,891ddf10-08a2-4107-9b8d-b1dd91bbbbe8,3954236d-76fd-4f7b-80a4-cc04573b7dac
 linkedin,Twigg,Matti de Beer,https://www.linkedin.com/in/mattidebeer/,,,2026-12-10 15:38,2026-12-10 15:38,1,sent,,667928dd-2f7e-4e24-90c5-4986a89d29e3,0d31e60a-8242-4afb-a27d-cf1f255f1e0f
