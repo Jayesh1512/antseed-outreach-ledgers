@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:55 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 17:00 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -372,7 +372,7 @@ linkedin,2026-12-11 09:39,2026-12-11,DevRel Bridge,Marcos Placona,https://linked
 linkedin,2026-12-11 09:46,2026-12-11,unleashx,Ajay Kadyan,https://www.linkedin.com/in/ajaykadyan/,AI automation and agent orchestration,sent,1207-565,fa6a6fcf-9bbe-4167-867d-ec471dc5ea2e,39f0f7ea-4a85-4607-b998-3592590289ef
 linkedin,2026-12-11 16:56,2026-12-11,PolyAI,Arkadiusz Kwapiszewski,https://linkedin.com/in/arkadiusz-kwapiszewski,Voice Agents,already_pending,1127-61,a54e7699-05e8-4d7b-ac67-8acd263d9efa,e9f12a74-2752-41a2-8106-b4ac4cfbc778
 linkedin,2026-12-11 16:59,2026-12-11,PolyAI,Eddy Su,https://linkedin.com/in/phs26,Voice Agents,sent,1128-251,a54e7699-05e8-4d7b-ac67-8acd263d9efa,e9f12a74-2752-41a2-8106-b4ac4cfbc778
-linkedin,2026-12-11 17:16,2026-12-11,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,AI creative generation platforms (multi-model aggregators),sent,1211-794,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
+linkedin,2026-12-11 17:16,2026-12-11,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,Voice Agents,sent,1211-794,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
 linkedin,2026-12-14 22:18,2026-12-14,hearth,Anne-Kate Borel,https://linkedin.com/in/anne-kate-borel/,AI Infra,sent,1207-560,069e08f0-b6ad-4c71-8f8f-a900f37d4192,9bd80cf4-0af1-4488-b2fc-bcb7dc2c7f5c
 linkedin,2026-12-14 22:32,2026-12-14,unleashx,Pawan Dalal,https://linkedin.com/in/pawan-dalal-16948582,AI automation and agent orchestration,sent,1207-566,fa6a6fcf-9bbe-4167-867d-ec471dc5ea2e,39f0f7ea-4a85-4607-b998-3592590289ef
 linkedin,2026-12-14 22:41,2026-12-14,phonely,Jeremy Haddock,https://linkedin.com/in/jeremyrhaddock,Voice Agents,sent,1207-568,a14ce620-e399-48f7-9dfe-2b27cfea37ff,6cc21b0d-d8f7-49c6-8e5b-efcc07e70e53
@@ -625,3 +625,4 @@ linkedin,2026-12-21 16:32,2026-12-21,Backdrop,Akanksha Singh,https://linkedin.co
 linkedin,2026-12-21 16:39,2026-12-21,ABrush,Ivanna Pogrebniak,https://linkedin.com/in/ivannapogrebniak,"AI image, design and creative tooling",sent,1217-964,bc01bd5b-5835-4807-b8f1-473699d24b44,ba1ac79e-2ef5-44cb-ab58-bedeccd832fb
 linkedin,2026-12-21 16:47,2026-12-21,SiteSpin,Adam Hassan,https://linkedin.com/in/adamhassanb98a297a,,sent,1217-965,,
 linkedin,2026-12-21 16:54,2026-12-21,ABrush,Dennis Beytekin,https://linkedin.com/in/ufukbeytekin,"AI image, design and creative tooling",sent,1217-966,bc01bd5b-5835-4807-b8f1-473699d24b44,ba1ac79e-2ef5-44cb-ab58-bedeccd832fb
+linkedin,2026-12-21 16:58,2026-12-21,Postt,Postt App,https://linkedin.com/in/postt-app-270279186,,sent,1217-967,,

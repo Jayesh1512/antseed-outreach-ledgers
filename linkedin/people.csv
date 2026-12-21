@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:55 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 17:00 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -324,6 +324,7 @@ linkedin,PolyAI,Paul Annetts,https://linkedin.com/in/paul-annetts-8380bb1,Voice 
 linkedin,PolyAI,Razvan Kusztos,https://www.linkedin.com/in/razvan-kusztos/,Voice Agents,,2026-11-29 17:42,2026-11-29 17:42,1,sent,,a54e7699-05e8-4d7b-ac67-8acd263d9efa,e9f12a74-2752-41a2-8106-b4ac4cfbc778
 linkedin,Pomerado,Akshay Manglik,https://linkedin.com/in/akshay-manglik,AI automation and agent orchestration,,2026-12-10 17:30,2026-12-10 17:30,1,sent,,ad9a8434-0f58-4465-9bc8-f9ad8e5a6525,149dd447-fa77-4b02-840f-ee60e33ab33a
 linkedin,Postbase,Syed Shah,https://linkedin.com/in/syedfounder,Social media and content repurposing,,2026-12-09 19:14,2026-12-09 19:14,1,sent,,12556144-db13-4fd7-a086-d15dd8f595ad,30a60ae4-70f5-4fc9-8da8-b7c938a2a5fe
+linkedin,Postt,Postt App,https://linkedin.com/in/postt-app-270279186,,,2026-12-21 16:58,2026-12-21 16:58,1,sent,,,
 linkedin,Prelulu,Siyu X.,https://linkedin.com/in/siyuxiong,Voice Agents,,2026-12-09 17:49,2026-12-09 17:49,1,sent,,4acc77c3-bb57-4ed1-8871-7dc9ea34daef,63e02ed1-62e9-4f3e-8660-fd6e1fd169d4
 linkedin,Prismix,Nver Khachatryan,https://linkedin.com/in/nver-khachatryan-792b26155,AI screen recording and demo tools,,2026-12-09 21:58,2026-12-09 21:58,1,sent,,9c78d1e7-81a6-4b14-8df8-c115f8536a77,b4a9e2da-bc32-406b-b5e3-157d97ead869
 linkedin,Prominara,Nicolás Rodríguez Seara,https://linkedin.com/in/nicolasseara,GTM and Marketing,,2026-12-01 20:56,2026-12-01 20:56,1,sent,,e8933b4e-da6e-43d7-9c93-4de4d4a1187b,e9bec25a-90ef-46ea-813e-bb6324b1f616
@@ -427,7 +428,7 @@ linkedin,Stacktrace AI,Vinod Kone,https://www.linkedin.com/in/vinodkone,AI codin
 linkedin,Stammer AI,M Omer Sharif Bhatti,https://linkedin.com/in/omerbhatti1,Voice Agents,,2026-12-03 07:27,2026-12-03 07:27,1,sent,,53018579-200c-4a57-9d6c-55aa22ef46af,1ee322e9-916b-46e6-9cae-7fa948d22b74
 linkedin,Stammer AI,Ross F.,https://linkedin.com/in/rfledderjohn,Voice Agents,,2026-12-01 20:53,2026-12-01 20:53,1,sent,,53018579-200c-4a57-9d6c-55aa22ef46af,1ee322e9-916b-46e6-9cae-7fa948d22b74
 linkedin,Stellarcast,Somya Goyal,https://www.linkedin.com/in/somya-goyal17/,GTM and Marketing,,2026-12-01 20:55,2026-12-01 20:55,1,sent,yes,896a938a-fc1a-499e-b94d-43a8fc7285fc,3f52b4a0-34a2-4433-b932-1ebc037c005b
-linkedin,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,AI creative generation platforms (multi-model aggregators),,2026-12-11 17:16,2026-12-11 17:16,1,sent,,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
+linkedin,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,Voice Agents,,2026-12-11 17:16,2026-12-11 17:16,1,sent,,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
 linkedin,StudyPDF,Luis Henrich-Bandis,https://www.linkedin.com/in/luishenrich/,,,2026-11-30 01:32,2026-11-30 01:32,1,already_pending,,48d0f949-1e23-41f5-aaab-649ddb134628,cc9b069e-e777-4392-9768-95538534a896
 linkedin,Superhuman Go,Glenn Jaume,https://linkedin.com/in/glennjaume,AI writing and content tools,,2026-12-04 13:50,2026-12-04 13:50,1,sent,,db881b04-08b5-40eb-b16d-e53c892e0192,aaaf435c-8aea-4253-bd89-6db8d10410c4
 linkedin,Synter Canvas,Joel Horwitz,https://linkedin.com/in/joelshorwitz,"AI image, design and creative tooling",,2026-12-15 00:43,2026-12-15 13:09,13,sent_unverified,,4929f283-b0c3-4bea-8460-9d95807494d9,6617ce6e-6966-47c3-8354-e47c53f7b622
