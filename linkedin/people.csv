@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:40 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:45 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -145,6 +145,7 @@ linkedin,Fetch,Surya Manchikanti,https://linkedin.com/in/suryamp,AI Infra,,2026-
 linkedin,Figo,Dean King,https://linkedin.com/in/dean-king-7b194a101,GTM and Marketing,,2026-12-04 09:20,2026-12-04 09:20,1,sent,,605df38b-4068-41d9-af46-527db98e756d,65d466c8-9a02-4200-bda2-a5cfd4268159
 linkedin,Fincept Terminal,Aviral Deep,http://www.linkedin.com/in/aviral-deep,AI search and research tools,,2026-12-21 12:31,2026-12-21 12:31,1,sent,,17627e5b-8297-4cc0-b2eb-2c23c3d52eb4,046e13bf-ddef-45e0-8a40-cad7c335dd87
 linkedin,Findrix,Yosif Merman,https://www.linkedin.com/in/iosif-merman/,GTM and Marketing,,2026-12-01 19:18,2026-12-01 19:18,1,sent,,8a358c91-d06d-4f35-9a5f-62c9192a9261,df06ba38-57a4-4c5b-bc50-ed36426692ea
+linkedin,FleetQ,Dunia Tambang Event,https://linkedin.com/in/duniatambangcoid,AI automation and agent orchestration,,2026-12-21 18:41,2026-12-21 18:41,1,sent,,6d5f1600-91d8-4773-8b57-85d11abbeb8d,d6f07c52-ae14-4a3c-8424-bfc7bf87ff8b
 linkedin,FleetQ,Nikola Katsarov,https://linkedin.com/in/katsarov,AI automation and agent orchestration,,2026-12-21 18:35,2026-12-21 18:35,1,sent,,6d5f1600-91d8-4773-8b57-85d11abbeb8d,d6f07c52-ae14-4a3c-8424-bfc7bf87ff8b
 linkedin,Forest AI,Johannes Wolff,https://www.linkedin.com/in/johannes-wolff-md-phd-2a8998106/,,,2026-11-29 18:08,2026-11-29 18:08,1,already_pending,,2362cf2a-fb59-430d-b896-1e77c0230c29,7085dea7-527e-4452-bb32-15bd2e8345e5
 linkedin,Forest AI,Maria Dzhevaha,https://www.linkedin.com/in/maria-dzhevaga/,,,2026-11-29 18:08,2026-11-29 18:08,1,already_pending,,2362cf2a-fb59-430d-b896-1e77c0230c29,7085dea7-527e-4452-bb32-15bd2e8345e5
