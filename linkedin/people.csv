@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 13:50 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 13:55 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -138,6 +138,8 @@ linkedin,Forest AI,Johannes Wolff,https://www.linkedin.com/in/johannes-wolff-md-
 linkedin,Forest AI,Maria Dzhevaha,https://www.linkedin.com/in/maria-dzhevaga/,,,2026-11-29 18:08,2026-11-29 18:08,1,already_pending,,2362cf2a-fb59-430d-b896-1e77c0230c29,7085dea7-527e-4452-bb32-15bd2e8345e5
 linkedin,Forest AI,Ruben Wolff,https://www.linkedin.com/in/ruben-wolff/,,,2026-11-29 18:08,2026-11-29 18:08,1,already_pending,,2362cf2a-fb59-430d-b896-1e77c0230c29,7085dea7-527e-4452-bb32-15bd2e8345e5
 linkedin,FortyTwo,Arya Yuyutsu,https://linkedin.com/in/aryayuyutsu,,,2026-12-16 00:07,2026-12-16 00:07,1,sent,,c1167445-60f4-48e3-adb7-82bba3889543,2c6e9885-5aae-40ee-8b7e-886f4600bd00
+linkedin,Freebuff,Dawson Chen,https://linkedin.com/in/dawson-chen-letterbook,,,2026-12-21 13:52,2026-12-21 13:52,1,already_connected,yes,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
+linkedin,Freebuff,Sam Park,https://linkedin.com/in/samuelkpark,,,2026-12-21 13:53,2026-12-21 13:53,1,sent,,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
 linkedin,Future AGI,Aman kumar singh,https://linkedin.com/in/aman-kumar-singh-13a913214,"AI infra tooling: RAG, evals, observability",,2026-12-15 03:32,2026-12-15 03:32,1,sent,,92fa3ded-480c-486d-a859-972127402f03,229aa8e3-92c8-47a0-984d-3d31b056ee1e
 linkedin,Future AGI,Vrinda Damani,https://linkedin.com/in/vrinda-damani,"AI infra tooling: RAG, evals, observability",,2026-12-15 03:34,2026-12-15 03:34,1,sent,,92fa3ded-480c-486d-a859-972127402f03,229aa8e3-92c8-47a0-984d-3d31b056ee1e
 linkedin,Futuro AI,Brandon Gillespie,https://www.linkedin.com/in/brandon-gillespie/,Voice Agents,,2026-12-01 19:09,2026-12-01 19:09,1,sent,,febf1614-e71f-4d19-af73-ec4e85fcbe69,63b00a3f-b6bf-4e91-adb5-33457cf485bd

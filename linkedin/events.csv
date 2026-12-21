@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 13:50 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 13:55 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -602,3 +602,5 @@ linkedin,2026-12-21 13:24,2026-12-21,Watari,Aashish Maskey,https://linkedin.com/
 linkedin,2026-12-21 13:32,2026-12-21,Hello Minds,Srinivas Krishnan,https://linkedin.com/in/srinivas-krishnan-b75015102,,sent,1217-940,,
 linkedin,2026-12-21 13:37,2026-12-21,Hello Minds,Jason Ong,https://linkedin.com/in/jasononguk,,sent,1217-941,,
 linkedin,2026-12-21 13:46,2026-12-21,SparrowDesk Phone Calls,Madhureema Burh,http://www.linkedin.com/in/madhureema-burh9495,Voice Agents,sent,1217-942,322b3648-9bff-4b05-b921-ce1d7412685c,e663b497-b82e-4b6c-9306-88909c3620a3
+linkedin,2026-12-21 13:52,2026-12-21,Freebuff,Dawson Chen,https://linkedin.com/in/dawson-chen-letterbook,,already_connected,1217-943,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
+linkedin,2026-12-21 13:53,2026-12-21,Freebuff,Sam Park,https://linkedin.com/in/samuelkpark,,sent,1217-944,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
