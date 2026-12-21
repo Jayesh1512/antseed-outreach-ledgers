@@ -1,7 +1,7 @@
-# generated_at 2026-12-19 18:54 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 x,2026-12-15 17:40,2026-12-15,DXAP - Agentic Trading Protocol,@poof_eth,@poof_eth,,sent,poof @poof_eth,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
-x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
+x,2026-12-15 18:43,2026-12-15,Ekko Studio,ekko (operator),@lumao_2026,AI desktop and browser utilities,sent,ekko @lumao_2026,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
 x,2026-12-15 19:04,2026-12-15,Together,"Ce Zhang, CTO",@ce_zhang,,sent,Ce Zhang @ce_zhang,b2349dfb-fefc-48d0-977e-c7eef639d7ab,5c26677c-7378-479e-b821-a5759d2006c8
 x,2026-12-15 19:14,2026-12-15,Digen AI,Digen AI (brand),@Digen_AI,,sent,digen.ai @Digen_AI,f1f092e4-4af4-4493-bdde-7e8be4293c9e,cd05b102-ba87-48f3-a24b-721509113739
 x,2026-12-15 19:20,2026-12-15,Command Code,Ahmad Awais,@MrAhmadAwais,,sent,Ahmad Awais @MrAhmadAwais,cd68aadb-d547-4607-b43d-912d909f0432,90fbe5e4-9af8-4059-ad78-e8632da7a16d
@@ -9,7 +9,7 @@ x,2026-12-16 00:18,2026-12-16,CrewAI,"Joao Moura, founder",@joaomdmoura,,sent,Jo
 x,2026-12-16 00:19,2026-12-16,Menlo Research,Daniel Ong,@dan_menlo,,sent,Daniel Ong @dan_menlo,6d583ac1-a1d0-4f57-97b1-235bdcb979cf,2d4116d8-a370-4f8a-9f5a-de2e87480aaa
 x,2026-12-16 00:21,2026-12-16,Msty,"Ashok Gelal, author of Msty",@ashokgelal,,sent,ag @ashokgelal,38505130-49df-4300-a2f7-b0d1e7e1f1bb,e284792a-52b9-4436-8ebe-5511b958fd18
 x,2026-12-16 12:36,2026-12-16,Agent Zero,Agent Zero (brand),@Agent0ai,,sent,Agent Zero @Agent0ai,f11f7f8d-dea8-4d69-86b6-131c33211466,40f8b647-3a73-44be-95b7-30590b0700db
-x,2026-12-16 12:37,2026-12-16,Ekko Studio,Ekko Studio Bot,@ekkostudio,,sent,Ekko Studio Bot @ekkostudio,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
+x,2026-12-16 12:37,2026-12-16,Ekko Studio,Ekko Studio Bot,@ekkostudio,AI desktop and browser utilities,sent,Ekko Studio Bot @ekkostudio,6658b9f1-e41a-4764-a218-997fb77f372a,2a3f12ae-020a-45ff-afee-daf6e11de028
 x,2026-12-16 12:38,2026-12-16,DXAP - Agentic Trading Protocol,DX Research Group (brand),@DXRGai,,sent,DX Research Group @DXRGai,4b0a7cae-ad8e-44ad-bb18-044ba1eb4edf,7306d2b9-cbf9-434a-8d9c-a40cab7f45c0
 x,2026-12-16 12:45,2026-12-16,Giza,Renc Korzay,@renckorzay,,sent,Renç Korzay @renckorzay,d72be053-ceb2-4ffc-95cd-2445a7746fcf,ebf9875f-a895-4560-a3d7-f104a5d6ac91
 x,2026-12-16 12:47,2026-12-16,Kite AI,"Chi Zhang, CEO Kite AI",@ChiZhangData,,sent,Chi Zhang @ChiZhangData,08109cee-c0d5-4928-b010-855bd985d6b6,3c996764-65b2-4e17-a143-3d2510f2ce58
