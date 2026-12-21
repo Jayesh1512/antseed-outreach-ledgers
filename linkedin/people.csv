@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 15:40 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 15:45 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -469,6 +469,7 @@ linkedin,Val Town,Tom MacWright,https://linkedin.com/in/macwright,,,2026-12-16 0
 linkedin,Vapi,Bharatharajan Pudugramam,https://www.linkedin.com/in/bharatharajan/,Voice Agents,,2026-11-30 01:46,2026-11-30 01:46,1,sent,,094094c0-99cf-402a-8c16-37915df54193,2c51abbe-045d-4324-ba7c-9aab1c7fc524
 linkedin,Vapi,Jordan Dearsley,https://www.linkedin.com/in/jordandearsley/,Voice Agents,,2026-11-30 01:44,2026-11-30 01:44,1,sent,,094094c0-99cf-402a-8c16-37915df54193,2c51abbe-045d-4324-ba7c-9aab1c7fc524
 linkedin,Vapi,Nikhil Gupta,https://www.linkedin.com/in/nikhilro/,Voice Agents,,2026-11-29 17:40,2026-11-29 17:40,1,sent,,094094c0-99cf-402a-8c16-37915df54193,2c51abbe-045d-4324-ba7c-9aab1c7fc524
+linkedin,Verdikta,Mark Baker,http://www.linkedin.com/in/vpsails,AI Infra,,2026-12-21 15:43,2026-12-21 15:43,1,sent,,7698172f-d3ef-4ee5-8cc1-a4c83535529d,96b12f7e-4776-44fc-af1d-ceb97985c0ca
 linkedin,Videco,Malith Gamage,https://linkedin.com/in/malithmcr,GTM and Marketing,,2026-12-09 22:14,2026-12-09 22:14,1,sent,,231d0380-5795-4813-ba57-f8b10cadd541,d617e3a7-ace2-44e5-aff0-32e0398b5480
 linkedin,Viktor Code,Filip Kubicki,http://www.linkedin.com/in/filip-kubicki,AI coding agents and code tooling,,2026-12-15 13:46,2026-12-15 13:46,1,sent,,4da94849-5f4c-4cc2-a4ea-8922c2a194ea,c3c021bb-9a30-4204-82a2-821830de22e7
 linkedin,Voctiv,Ilia Ryzhov,https://linkedin.com/in/ilia-ryzhov294,Voice Agents,,2026-12-10 19:48,2026-12-10 19:48,1,sent,,758b155e-b42f-4df3-8e9b-1894d91fda0d,339c487f-f47c-4a74-bc75-2ec0f8094ca4
