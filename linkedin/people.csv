@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 14:49 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 14:55 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -109,6 +109,7 @@ linkedin,Dial,Jeremy Meyer,https://linkedin.com/in/jeremypmeyer,AI automation an
 linkedin,Dial,Omri Ben-Shoham,https://linkedin.com/in/omri-ben-shoham-689138125,AI automation and agent orchestration,,2026-12-03 17:11,2026-12-03 17:11,1,sent,,a02e8d17-a29f-4942-8b37-ddc2bcb9f8de,60ecda79-5e97-4dbe-915c-da060d83d3ae
 linkedin,Dialpad,Etienne Manderscheid,https://www.linkedin.com/in/etiennemanderscheid/,Voice Agents,,2026-12-01 19:58,2026-12-01 19:58,1,sent,,270d1dce-141b-409b-9264-237c2a83efdc,05549f81-678b-463f-8a0b-3de6abb47b39
 linkedin,Dialpad,Guido de Caso,https://linkedin.com/in/gdecaso,Voice Agents,,2026-12-10 18:30,2026-12-10 18:30,1,sent,,270d1dce-141b-409b-9264-237c2a83efdc,05549f81-678b-463f-8a0b-3de6abb47b39
+linkedin,Dippr,Frank T. Mtetwa,https://linkedin.com/in/frank-mtetwa-79857042,"AI data, analytics and BI",,2026-12-21 14:52,2026-12-21 14:52,1,sent,,a74ed5e2-a02a-4f62-a030-31a8574ad5f1,224c786b-84ad-412f-8462-439e1f5e099c
 linkedin,Dippr,Sarah Ewing,https://linkedin.com/in/sarahmewing,"AI data, analytics and BI",,2026-12-21 14:12,2026-12-21 14:12,1,sent,,a74ed5e2-a02a-4f62-a030-31a8574ad5f1,224c786b-84ad-412f-8462-439e1f5e099c
 linkedin,DoNotPay,Joshua Browder,https://linkedin.com/in/joshua-browder-b0b573116,Consumer AI shopping & money agents (AI twins),,2026-12-02 12:50,2026-12-02 12:50,1,sent,,1946db19-d561-466a-9f65-0f862f2741f9,a3ce9b70-31a8-4155-a940-9a13464e70ec
 linkedin,Docsgpt,Alex Tushynski,https://linkedin.com/in/alex-tushynski-02b486200,AI customer support and CX agents,,2026-12-21 14:03,2026-12-21 14:03,1,sent,,974c36c2-00f0-4df8-8d82-19c44c7bf28b,bc9cd231-75fb-4f5d-82b2-1c8b7f361a37
