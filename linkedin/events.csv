@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 15:25 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 15:35 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -612,3 +612,4 @@ linkedin,2026-12-21 15:04,2026-12-21,QueryPal,Dev Nag,https://linkedin.com/in/de
 linkedin,2026-12-21 15:12,2026-12-21,QueryPal,Jason Goocher,http://www.linkedin.com/in/jason-goocher,"Knowledge base, notes and second brain",sent,1217-950,,
 linkedin,2026-12-21 15:18,2026-12-21,IsOn24,Vimal Misra,https://linkedin.com/in/vimalmisra,Voice Agents,sent,1217-951,2e813f7a-805c-445d-afd5-b4689e79b34d,d1ca2276-6a0f-480b-a0d7-3314fc0a02fa
 linkedin,2026-12-21 15:25,2026-12-21,IsOn24,Manu Pandey,https://linkedin.com/in/manupandeyln,Voice Agents,sent,1217-952,2e813f7a-805c-445d-afd5-b4689e79b34d,d1ca2276-6a0f-480b-a0d7-3314fc0a02fa
+linkedin,2026-12-21 15:33,2026-12-21,Embage,Aradhya Tiwari,http://www.linkedin.com/in/aradhya-tiwari-7ab767144,AI automation and agent orchestration,sent,1217-953,4b8e818f-c4fa-4f29-98ee-55e9ff0a0930,5c49badd-d23a-46a7-8874-56440f7926d6
