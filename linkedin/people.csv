@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:20 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -365,6 +365,7 @@ linkedin,Ritual,Matthew Luyber,https://www.linkedin.com/in/matthewluyber/,,,2026
 linkedin,Rosie,Mitra Raman,https://www.linkedin.com/in/mitra-raman/,Voice Agents,,2026-12-01 19:10,2026-12-01 19:10,1,sent,,728c1eb9-5691-4101-b8fc-bc1d9a349f3b,ffad06a4-08e0-42d8-bdf4-4f3ca57e84ed
 linkedin,Runway,Yaseen Ali,https://linkedin.com/in/yaseen-ali-35734a40,AI creative generation platforms (multi-model aggregators),,2026-12-16 19:44,2026-12-16 19:44,1,sent,,f9379ca0-8f0c-41a9-b7ce-a8ff911db899,f2ce688e-bb7e-4456-8cc5-8bf7bf4f2fec
 linkedin,S.Space,Chi Wang,http://www.linkedin.com/in/chi-wang-autogen,AI automation and agent orchestration,,2026-12-21 16:10,2026-12-21 16:10,1,sent,,,
+linkedin,S.Space,Irfan Handoko,https://linkedin.com/in/irfan-handoko-425950b3,AI automation and agent orchestration,,2026-12-21 16:16,2026-12-21 16:16,1,sent,,,
 linkedin,SAI,Abhijit Sanyal,https://linkedin.com/in/abhijit-sanyal-0a452039,AI automation and agent orchestration,,2026-12-04 09:17,2026-12-04 09:17,1,sent,,9ce758f4-c64b-47aa-91b8-613e4b83ce7e,42a55802-4ef2-46cf-9bec-5af4950d45c7
 linkedin,SAI,Som Sinha,https://linkedin.com/in/somsinha,AI automation and agent orchestration,,2026-12-04 09:16,2026-12-04 09:16,1,sent,,9ce758f4-c64b-47aa-91b8-613e4b83ce7e,42a55802-4ef2-46cf-9bec-5af4950d45c7
 linkedin,SEOmatic,Minh Pham,https://www.linkedin.com/in/minh-pham-tech/,GTM and Marketing,,2026-12-01 21:00,2026-12-01 21:00,1,sent,,9981fbb1-f54e-4cf3-8d9f-f1bc5d3d30b0,96b14a84-41bd-4216-9350-2219b47d53f1

@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:20 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -619,3 +619,4 @@ linkedin,2026-12-21 15:51,2026-12-21,gutcheck,Laura Fuquay,https://linkedin.com/
 linkedin,2026-12-21 15:56,2026-12-21,gutcheck,Pamela Dunaway,https://linkedin.com/in/pamela-dunaway-396387263,AI coding agents and code tooling,sent,1217-957,797aef40-7589-4640-9185-44af8f87272f,37783743-e1c5-4090-9102-c46855acd65a
 linkedin,2026-12-21 16:03,2026-12-21,Tulvo,Md Mizanur Rahman,https://linkedin.com/in/mohammadmizan,AI automation and agent orchestration,sent,1217-959,82221d8a-5ab7-4519-bbc6-61425e7009dd,83d5b4dc-ec23-47c7-9a79-5c9369e12a13
 linkedin,2026-12-21 16:10,2026-12-21,S.Space,Chi Wang,http://www.linkedin.com/in/chi-wang-autogen,AI automation and agent orchestration,sent,1217-960,,
+linkedin,2026-12-21 16:16,2026-12-21,S.Space,Irfan Handoko,https://linkedin.com/in/irfan-handoko-425950b3,AI automation and agent orchestration,sent,1217-961,,
