@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:20 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -358,6 +358,7 @@ linkedin,Quo,Lee Morris,https://linkedin.com/in/leeallanmorris,Voice Agents,,202
 linkedin,Quo,Mahyar Raissi,https://linkedin.com/in/mahyarr,Voice Agents,,2026-12-01 20:38,2026-12-01 20:38,1,sent,,a46ae40f-daed-4857-b4f2-f5b22ba2309b,763901d8-f203-4af4-96ac-352649989c16
 linkedin,RADAR,Eric Mogil,https://linkedin.com/in/emogil,"AI infra tooling: RAG, evals, observability",,2026-12-16 16:39,2026-12-16 16:39,1,sent,,9b943dfd-d340-4edd-b3cb-e6711df42cd3,206af292-4d08-467d-812b-7013de0f52c6
 linkedin,Rainbrand,Ray Fitzgerald,https://linkedin.com/in/ray-fitzgerald-86b451148,AI automation and agent orchestration,,2026-12-17 23:22,2026-12-17 23:22,1,sent,,572a88f0-ebc6-4f92-884a-2a25519a47c0,afbc8e34-bba5-4f66-9fa3-206583a736a9
+linkedin,Rankhog,Anthony Riera,https://linkedin.com/in/anthonyriera,,,2026-12-21 18:20,2026-12-21 18:20,1,sent,,637e6738-1cc8-4a9d-8dea-aa26085dcd86,2c576b79-f0c3-47bd-8abf-75318fc61691
 linkedin,Rankscale,Mathias Ptacek,https://www.linkedin.com/in/mathias-ptacek/,GTM and Marketing,,2026-12-01 18:46,2026-12-01 18:46,1,sent,,92665b81-8039-4d8e-bedf-10dd62205704,9b5ea8a1-7388-498f-a94c-0716d18f39b6
 linkedin,ReSO AI,Aanchal Dahiya,https://linkedin.com/in/aanchaldahiya1212,GTM and Marketing,,2026-12-10 16:09,2026-12-10 16:09,1,sent,,7f70fde5-ce04-40c4-b95e-7ff6d9febfbc,cd8f60e9-86d7-4278-8405-b8780816ae24
 linkedin,ReSO AI,Mohit Gupta,https://linkedin.com/in/mohitgupta138,GTM and Marketing,,2026-12-10 15:51,2026-12-10 15:51,1,sent,,7f70fde5-ce04-40c4-b95e-7ff6d9febfbc,cd8f60e9-86d7-4278-8405-b8780816ae24
@@ -380,6 +381,7 @@ linkedin,S.Space,Irfan Handoko,https://linkedin.com/in/irfan-handoko-425950b3,AI
 linkedin,SAI,Abhijit Sanyal,https://linkedin.com/in/abhijit-sanyal-0a452039,AI automation and agent orchestration,,2026-12-04 09:17,2026-12-04 09:17,1,sent,,9ce758f4-c64b-47aa-91b8-613e4b83ce7e,42a55802-4ef2-46cf-9bec-5af4950d45c7
 linkedin,SAI,Som Sinha,https://linkedin.com/in/somsinha,AI automation and agent orchestration,,2026-12-04 09:16,2026-12-04 09:16,1,sent,,9ce758f4-c64b-47aa-91b8-613e4b83ce7e,42a55802-4ef2-46cf-9bec-5af4950d45c7
 linkedin,SEOmatic,Minh Pham,https://www.linkedin.com/in/minh-pham-tech/,GTM and Marketing,,2026-12-01 21:00,2026-12-01 21:00,1,sent,,9981fbb1-f54e-4cf3-8d9f-f1bc5d3d30b0,96b14a84-41bd-4216-9350-2219b47d53f1
+linkedin,SaleSmartly,Jonathan Zeng,https://linkedin.com/in/jonathan-zeng-729b51422,AI sales and advertising tools,,2026-12-21 18:16,2026-12-21 18:16,1,sent,,3321446a-2486-4113-a0b4-d44c2cef6c91,68e2841e-977e-4968-8fcf-4874115e438f
 linkedin,Sameday,Aaron Cooper,https://www.linkedin.com/in/aarongcooper/,Voice Agents,,2026-12-01 18:55,2026-12-01 18:55,1,sent,,d3ccef1a-e968-4ed1-b433-4eb0ab42c3d8,a4ce71bb-db69-47e8-8a8e-0e4557a54ab5
 linkedin,Search Atlas,Andre Carneiro Alves Rocha,https://linkedin.com/in/andrerocha,GTM and Marketing,,2026-12-02 21:20,2026-12-02 21:20,1,sent,,48ffd59a-735d-4512-bab0-b82fd56b50f8,3c5d24fa-47cd-4e08-9aa6-40e63687cd21
 linkedin,Search Atlas,Manick Bhan,https://linkedin.com/in/manick-bhan,GTM and Marketing,,2026-12-01 20:59,2026-12-01 20:59,1,sent,,48ffd59a-735d-4512-bab0-b82fd56b50f8,3c5d24fa-47cd-4e08-9aa6-40e63687cd21
@@ -594,7 +596,7 @@ linkedin,socfortress,Taylor Walton,https://linkedin.com/in/taylor-walton-b772a6b
 linkedin,solo tech,Dhruv Diddi,https://linkedin.com/in/dhruvdiddi,Physical AI and robotics,,2026-12-16 02:57,2026-12-16 02:57,1,sent,,dd7c8b61-fe1c-4f93-b593-d4bbd9a7fb26,6ce57d6f-4c80-4716-8ceb-4cea76580b41
 linkedin,superagent,Yuriy Braterskyy,https://linkedin.com/in/braterskyy,AI security and compliance,,2026-12-15 20:33,2026-12-15 20:33,1,sent,,7063402e-70cb-494a-a2ad-26c9a521e3ca,36275abb-12d5-47d4-a761-ff8c1e0b00ed
 linkedin,tadata,Tori Seidenstein,https://linkedin.com/in/toriseidenstein,AI automation and agent orchestration,,2026-12-03 17:16,2026-12-03 17:16,1,sent,,994f7ddf-3b7e-41ce-a84d-1cb0e5f29dc2,c65947c9-5b03-4fe9-a1be-965f3a43fbc9
-linkedin,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,"AI data, analytics and BI",,2026-12-16 03:07,2026-12-16 03:07,1,sent,,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
+linkedin,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,AI services studios and SMB agencies,,2026-12-16 03:07,2026-12-16 03:07,1,sent,,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
 linkedin,tauric research,Edward Sun,https://linkedin.com/in/edward-sun-208b73203,AI search and research tools,,2026-12-16 03:03,2026-12-16 03:03,1,sent,,26824c83-0880-4ff8-8875-649f38c0a855,03ad9892-632e-4455-9bd9-13f11a43b4de
 linkedin,teaflask,Ragav Sachdeva,https://www.linkedin.com/in/ragavsachdeva/,AI automation and agent orchestration,,2026-12-15 22:51,2026-12-15 22:51,1,sent,,cba00501-c274-4d8a-85d0-698e2a552743,d20a5a80-5fad-426d-b7c2-ca9b58f922e7
 linkedin,teamily ai,Yize Wang,https://linkedin.com/in/yize-wang-8345a6396,Social media and content repurposing,,2026-12-15 22:23,2026-12-15 22:23,1,sent,,f4f8262f-a7d7-4e66-95b3-8237ae113e54,28701a9b-1001-44e6-b1bc-7e3bfeaed778

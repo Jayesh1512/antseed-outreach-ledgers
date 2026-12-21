@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:10 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:20 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -515,7 +515,7 @@ linkedin,2026-12-16 02:19,2026-12-16,newton school,Siddharth Maheshwari,https://
 linkedin,2026-12-16 02:24,2026-12-16,netlify server,Dana Lawson,http://www.linkedin.com/in/dglawson,AI coding agents and code tooling,sent,1215-S17,12189325-1bc0-4a5e-aa17-818332696daf,0fdde328-b6b0-49da-a1a8-e3fbe3c69ad8
 linkedin,2026-12-16 02:57,2026-12-16,solo tech,Dhruv Diddi,https://linkedin.com/in/dhruvdiddi,Physical AI and robotics,sent,1215-S18,dd7c8b61-fe1c-4f93-b593-d4bbd9a7fb26,6ce57d6f-4c80-4716-8ceb-4cea76580b41
 linkedin,2026-12-16 03:03,2026-12-16,tauric research,Edward Sun,https://linkedin.com/in/edward-sun-208b73203,AI search and research tools,sent,1215-S19,26824c83-0880-4ff8-8875-649f38c0a855,03ad9892-632e-4455-9bd9-13f11a43b4de
-linkedin,2026-12-16 03:07,2026-12-16,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,"AI data, analytics and BI",sent,1215-S20,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
+linkedin,2026-12-16 03:07,2026-12-16,taipy,Vincent Gosselin,https://linkedin.com/in/vincent-gosselin-5011559,AI services studios and SMB agencies,sent,1215-S20,4ca94f88-80c8-436f-96bc-3b04891f5f05,0328f81a-0f76-41bd-a994-4e12929121ae
 linkedin,2026-12-16 12:57,2026-12-16,Brandlight,Ido Gadiel,https://linkedin.com/in/ido-gadiel,GTM and Marketing,sent,1214-834,4872075c-fa62-4353-bdb9-7b9dc39e0bca,227ae81f-6e29-43ee-9318-674bacf7d46d
 linkedin,2026-12-16 13:05,2026-12-16,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,sent,1214-835,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,2026-12-16 13:15,2026-12-16,Clarity AI,Yago González,https://linkedin.com/in/yago-gonzalez,"AI image, design and creative tooling",sent,1214-836,28f56d14-eb10-40f1-992a-faed7ab64948,23598011-2a84-4a82-a084-e642b0aa21d9
@@ -635,3 +635,5 @@ linkedin,2026-12-21 17:49,2026-12-21,Faylee,Bobbie Houston,https://linkedin.com/
 linkedin,2026-12-21 17:58,2026-12-21,SpeakON Agent,Amy Wang,http://www.linkedin.com/in/xqwang1996,Voice Agents,sent,1217-974,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
 linkedin,2026-12-21 18:05,2026-12-21,SpeakON Agent,Yanni Huang,http://www.linkedin.com/in/yannihuang,Voice Agents,sent,1217-975,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
 linkedin,2026-12-21 18:09,2026-12-21,Keryx,Keishana Lee,https://linkedin.com/in/keishana-lee-4845a247,AI Infra,sent,1217-976,,
+linkedin,2026-12-21 18:16,2026-12-21,SaleSmartly,Jonathan Zeng,https://linkedin.com/in/jonathan-zeng-729b51422,AI sales and advertising tools,sent,1217-978,3321446a-2486-4113-a0b4-d44c2cef6c91,68e2841e-977e-4968-8fcf-4874115e438f
+linkedin,2026-12-21 18:20,2026-12-21,Rankhog,Anthony Riera,https://linkedin.com/in/anthonyriera,,sent,1217-979,637e6738-1cc8-4a9d-8dea-aa26085dcd86,2c576b79-f0c3-47bd-8abf-75318fc61691
