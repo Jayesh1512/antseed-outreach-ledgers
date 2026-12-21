@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 12:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 12:55 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -62,6 +62,7 @@ linkedin,C3A Labs,Avantika Sahay,https://linkedin.com/in/avantika-sahay-3098636,
 linkedin,CALL-E,Bradley Schouw,https://linkedin.com/in/bradley-schouw,Voice Agents,,2026-12-10 11:11,2026-12-10 11:11,1,sent,,d12f4d1d-67a0-487c-b2a2-b3e15f694025,a7767c1c-c516-44a8-b88d-ef7b83c28e97
 linkedin,Carly,Avid Avini,https://www.linkedin.com/in/avidavini/,Voice Agents,,2026-12-01 19:01,2026-12-01 19:01,1,sent,,57ba8b64-4eeb-411f-8b19-cc823902c2ef,46832ac6-0cbd-47ee-b5c6-46c1bbaf0a41
 linkedin,Carly,Faisal Raza,https://linkedin.com/in/faisalraza7,Voice Agents,,2026-12-09 17:03,2026-12-09 17:03,1,sent,,57ba8b64-4eeb-411f-8b19-cc823902c2ef,46832ac6-0cbd-47ee-b5c6-46c1bbaf0a41
+linkedin,Chat with Work,Carmine Paolino,https://linkedin.com/in/carminepaolino,AI automation and agent orchestration,,2026-12-21 12:50,2026-12-21 12:50,1,sent,,37f5a1fd-3df6-402c-bbef-cec66d791f56,25bda101-d362-4695-9355-d90d214305b4
 linkedin,ChatRank,Jonathan Mest,https://www.linkedin.com/in/jonathanmest/,GTM and Marketing,,2026-12-01 20:06,2026-12-01 20:06,1,sent,,b5d8c6ae-52f5-4909-8ed6-2fec47bc6145,a9646ecc-878b-4f3e-8302-a9020e48b99f
 linkedin,Chatbase,Abdullah Tayel,https://www.linkedin.com/in/tayelno/,,,2026-11-29 17:53,2026-11-29 17:53,1,already_pending,,9b866592-3150-477c-9fc6-2400ed8871c3,f937633f-a6b8-4e1e-b9b1-1e30f4ea45f3
 linkedin,Chatbase,Khaled ElSaeed,https://www.linkedin.com/in/khaledelsaeed/,,,2026-11-29 17:53,2026-11-29 17:53,1,already_pending,,9b866592-3150-477c-9fc6-2400ed8871c3,f937633f-a6b8-4e1e-b9b1-1e30f4ea45f3

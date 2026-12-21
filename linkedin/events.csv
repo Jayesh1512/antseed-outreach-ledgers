@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 12:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 12:55 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -593,3 +593,4 @@ linkedin,2026-12-21 12:25,2026-12-21,Onepin,Marcin Nowak,https://linkedin.com/in
 linkedin,2026-12-21 12:31,2026-12-21,Fincept Terminal,Aviral Deep,http://www.linkedin.com/in/aviral-deep,AI search and research tools,sent,1217-931,,
 linkedin,2026-12-21 12:36,2026-12-21,Wellapp,Bastien Blanc,http://www.linkedin.com/in/bastien-blanc,AI finance and back-office tools,sent,1217-932,7cac9f4b-a3f2-425f-a4be-a8f9bd725dba,c02a9cc6-37a2-46d1-b603-08bdeae794df
 linkedin,2026-12-21 12:43,2026-12-21,Wellapp,Maxime Champoux,http://www.linkedin.com/in/champouxmaxime,AI finance and back-office tools,sent,1217-933,7cac9f4b-a3f2-425f-a4be-a8f9bd725dba,c02a9cc6-37a2-46d1-b603-08bdeae794df
+linkedin,2026-12-21 12:50,2026-12-21,Chat with Work,Carmine Paolino,https://linkedin.com/in/carminepaolino,AI automation and agent orchestration,sent,1217-934,37f5a1fd-3df6-402c-bbef-cec66d791f56,25bda101-d362-4695-9355-d90d214305b4
