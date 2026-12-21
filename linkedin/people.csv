@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:40 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:50 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -387,6 +387,7 @@ linkedin,Sider Omni Sidebar,Joel Liu,https://linkedin.com/in/joelliu,AI automati
 linkedin,SigNoz,Pranay Prateek,https://www.linkedin.com/in/pranay01/,AI Infra,,2026-12-10 14:56,2026-12-10 14:56,1,sent,,5a919ad7-cca8-4de6-9ffb-15ca82727e3a,e4c54b46-5f02-4338-974e-318e032467ca
 linkedin,Sim,Matthew Binns,https://linkedin.com/in/matthew-binns-2b8003b9,AI DevOps and cloud ops,,2026-12-15 01:27,2026-12-15 01:27,1,sent,,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
 linkedin,Sim,Naomi Bennett,https://linkedin.com/in/naomi-bennett-496892428,AI DevOps and cloud ops,,2026-12-16 19:12,2026-12-16 19:12,1,sent,,ed319250-8fc1-4958-9436-f214da5899f0,5f550f64-f870-485e-9d00-761019678193
+linkedin,SiteSpin,Adam Hassan,https://linkedin.com/in/adamhassanb98a297a,,,2026-12-21 16:47,2026-12-21 16:47,1,sent,,,
 linkedin,Skit.ai,Akshay Deshraj,https://www.linkedin.com/in/akshaydeshraj/,Voice Agents,,2026-12-01 19:46,2026-12-01 19:46,1,sent,,98dffd36-de23-46e2-b935-9769824c9491,e8b10a8f-0277-4b03-8db1-fc7e107fd697
 linkedin,Slang AI,Alex Sambvani,https://www.linkedin.com/in/alexsambvani/,Voice Agents,,2026-12-01 18:43,2026-12-01 18:43,1,sent,,92269be2-22bd-4e8c-a464-158a15d84cf4,0431fc76-8f25-41fc-b803-6cb849e8d901
 linkedin,Slang AI,Jennie Park,https://www.linkedin.com/in/parkjennie/,Voice Agents,,2026-12-01 20:08,2026-12-01 20:08,1,sent,,92269be2-22bd-4e8c-a464-158a15d84cf4,0431fc76-8f25-41fc-b803-6cb849e8d901
