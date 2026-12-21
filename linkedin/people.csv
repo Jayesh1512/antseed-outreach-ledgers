@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 16:25 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:30 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -163,7 +163,7 @@ linkedin,Hello Patient,Alex Cohen,https://linkedin.com/in/alexander-cohen,Voice 
 linkedin,Hello Patient,Kiersten Ruecke,https://linkedin.com/in/kiersten-ruecke,Voice Agents,,2026-12-03 07:26,2026-12-03 07:26,1,sent,,4e577851-c966-4793-b6f0-bae234c92bba,2ad5dbc1-889c-4121-87c3-bb3e6ab2700f
 linkedin,Hello Patient,Nick DeRobertis,https://linkedin.com/in/nick-derobertis,Voice Agents,,2026-12-01 21:18,2026-12-01 21:18,1,sent,,4e577851-c966-4793-b6f0-bae234c92bba,2ad5dbc1-889c-4121-87c3-bb3e6ab2700f
 linkedin,Helpin,Soso Sadunashvili,https://linkedin.com/in/sososadunashvili,AI customer support and CX agents,,2026-12-09 22:10,2026-12-09 22:10,1,sent,,e54f9581-9060-4f05-8ada-71264ff43ac6,7ac61dac-11bd-4b06-965c-e4ab8f0a5e7d
-linkedin,Higgsfield AI,Didar Nurkair,https://linkedin.com/in/didar-nurkair-93b7a3166,,,2026-12-16 17:10,2026-12-16 17:10,1,sent,,,
+linkedin,Higgsfield AI,Didar Nurkair,https://linkedin.com/in/didar-nurkair-93b7a3166,AI creative generation platforms (multi-model aggregators),,2026-12-16 17:10,2026-12-16 17:10,1,sent,,,
 linkedin,Higgsfield API,Axultan Alimkulov\nMember of Technical Staff,https://www.linkedin.com/in/axultan/,AI video generation and editing,,2026-12-10 20:01,2026-12-10 20:01,1,sent,,3141f3a6-2a75-49fe-aca8-0bb92beaf2f4,16e67a8f-3e32-414b-bd72-8ae9a8689e23
 linkedin,Higgsfield API,"Yerzat Dulat\nCo-Founder, CTO",https://www.linkedin.com/in/yerzat-dulat-96b149443/,AI video generation and editing,,2026-12-10 20:40,2026-12-10 20:40,1,sent,,3141f3a6-2a75-49fe-aca8-0bb92beaf2f4,16e67a8f-3e32-414b-bd72-8ae9a8689e23
 linkedin,HighLevel,Robin Alex,https://www.linkedin.com/in/robinalex/,,,2026-11-29 18:10,2026-11-29 18:10,1,sent,,d03500d2-50d8-45ce-8c38-64e01e9bacfb,7aa783bf-1f58-4f8a-ba4f-1081a2635a7d
@@ -423,7 +423,7 @@ linkedin,Stacktrace AI,Vinod Kone,https://www.linkedin.com/in/vinodkone,AI codin
 linkedin,Stammer AI,M Omer Sharif Bhatti,https://linkedin.com/in/omerbhatti1,Voice Agents,,2026-12-03 07:27,2026-12-03 07:27,1,sent,,53018579-200c-4a57-9d6c-55aa22ef46af,1ee322e9-916b-46e6-9cae-7fa948d22b74
 linkedin,Stammer AI,Ross F.,https://linkedin.com/in/rfledderjohn,Voice Agents,,2026-12-01 20:53,2026-12-01 20:53,1,sent,,53018579-200c-4a57-9d6c-55aa22ef46af,1ee322e9-916b-46e6-9cae-7fa948d22b74
 linkedin,Stellarcast,Somya Goyal,https://www.linkedin.com/in/somya-goyal17/,GTM and Marketing,,2026-12-01 20:55,2026-12-01 20:55,1,sent,yes,896a938a-fc1a-499e-b94d-43a8fc7285fc,3f52b4a0-34a2-4433-b932-1ebc037c005b
-linkedin,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,"Agent infrastructure: memory, evals and guardrails",,2026-12-11 17:16,2026-12-11 17:16,1,sent,,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
+linkedin,Stream,Thierry Schellenbach,https://linkedin.com/in/thierryschellenbach,AI creative generation platforms (multi-model aggregators),,2026-12-11 17:16,2026-12-11 17:16,1,sent,,51c1be39-a2ca-40aa-aee6-52772e76ddf5,7fdf7bf0-c3eb-4ada-b5b7-eb1da62e1fd8
 linkedin,StudyPDF,Luis Henrich-Bandis,https://www.linkedin.com/in/luishenrich/,,,2026-11-30 01:32,2026-11-30 01:32,1,already_pending,,48d0f949-1e23-41f5-aaab-649ddb134628,cc9b069e-e777-4392-9768-95538534a896
 linkedin,Superhuman Go,Glenn Jaume,https://linkedin.com/in/glennjaume,AI writing and content tools,,2026-12-04 13:50,2026-12-04 13:50,1,sent,,db881b04-08b5-40eb-b16d-e53c892e0192,aaaf435c-8aea-4253-bd89-6db8d10410c4
 linkedin,Synter Canvas,Joel Horwitz,https://linkedin.com/in/joelshorwitz,"AI image, design and creative tooling",,2026-12-15 00:43,2026-12-15 13:09,13,sent_unverified,,4929f283-b0c3-4bea-8460-9d95807494d9,6617ce6e-6966-47c3-8354-e47c53f7b622
@@ -506,9 +506,9 @@ linkedin,bot.spot,Håvard Kalliainen,https://linkedin.com/in/haavardmk,GTM and M
 linkedin,bot.spot,Mikael Marisa,https://www.linkedin.com/in/mikael-marisa/,GTM and Marketing,,2026-12-01 20:52,2026-12-01 20:52,1,sent,yes,50fbabf6-d880-426e-83d2-e74d185b0f45,e5c8d5db-806b-4465-8fed-83bfe27085ef
 linkedin,bracket,Tim Cross,https://linkedin.com/in/timcross83,AI automation and agent orchestration,,2026-12-16 01:18,2026-12-16 01:18,1,sent,,0094a8ed-3ebe-4adb-b2d5-265b46a68631,457f102b-07ef-47e5-8dde-0582e90675fb
 linkedin,budibase,Michael Shanks,https://linkedin.com/in/mjashanks,AI automation and agent orchestration,,2026-12-15 21:26,2026-12-15 21:26,1,sent,,f395d9e9-f67c-409b-acbc-1f439fd13cb2,ed515183-149c-4b21-b5cb-52cfa64d1c1b
-linkedin,camelAI,Illiana Reed,https://www.linkedin.com/in/illiana-reed/,,,2026-11-30 01:53,2026-11-30 01:53,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
-linkedin,camelAI,Isabella Reed,https://www.linkedin.com/in/isabellareed/,,,2026-11-30 01:53,2026-11-30 01:53,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
-linkedin,camelAI,Miguel Salinas,https://www.linkedin.com/in/miguel-salinas-b2781426/,,,2026-11-30 01:52,2026-11-30 01:52,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
+linkedin,camelAI,Illiana Reed,https://www.linkedin.com/in/illiana-reed/,AI finance and back-office tools,,2026-11-30 01:53,2026-11-30 01:53,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
+linkedin,camelAI,Isabella Reed,https://www.linkedin.com/in/isabellareed/,AI finance and back-office tools,,2026-11-30 01:53,2026-11-30 01:53,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
+linkedin,camelAI,Miguel Salinas,https://www.linkedin.com/in/miguel-salinas-b2781426/,AI finance and back-office tools,,2026-11-30 01:52,2026-11-30 01:52,1,already_pending,,27fc105a-ac34-4245-8c2f-df5f87b0de1a,c8a307b0-74ef-41f4-81e3-67e826a59d2d
 linkedin,cerb,Pascal Champeroux,https://linkedin.com/in/pascal-champeroux-850b1b13,AI customer support and CX agents,,2026-12-15 21:33,2026-12-15 21:33,1,sent,,4d763e23-31e0-48a5-abaf-2e2f1644fedc,0161882a-e27c-47ec-bd01-0f72271ab446
 linkedin,codesignal,Sophia (Saeyoon) Baik,https://linkedin.com/in/sophiab,AI education and upskilling marketplaces,,2026-12-16 01:53,2026-12-16 01:53,1,sent,,7e0fdbe1-ec08-412d-abd9-1455eaad6a4d,1ebdb89e-6fd9-401e-b99f-e70262422ded
 linkedin,cognee,Nemanja Bibic,https://linkedin.com/in/nemanja-bibic-20523b87,"Agent infrastructure: memory, evals and guardrails",,2026-12-16 17:30,2026-12-16 17:30,1,sent,,524a9b2c-b8db-46e6-afb5-e7d7cd9d9e63,80a4e9f9-e92e-4560-8dd7-8737825f60d5
