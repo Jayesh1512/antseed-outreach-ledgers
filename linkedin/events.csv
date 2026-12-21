@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 22:30 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-22 00:45 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -204,7 +204,7 @@ linkedin,2026-12-03 07:32,2026-12-03,Deepline,Chirag Toprani,https://linkedin.co
 linkedin,2026-12-03 07:35,2026-12-03,Naoma AI,David Klassen,https://linkedin.com/in/david-klassen,,sent,1203-414,6a923b03-d105-49ee-b085-16010530f300,970c6ff6-001e-48e2-9cfd-9b2e6a5fff32
 linkedin,2026-12-03 07:36,2026-12-03,Monid,Shengkun Y.,https://www.linkedin.com/in/shengkun-ye/,,sent,1203-417,3a984809-6932-49c2-a129-0520736ec675,7f68cc1e-616f-4fc0-8b06-65e8440d800e
 linkedin,2026-12-03 07:39,2026-12-03,fastn,Syed Ammar Qadir,https://linkedin.com/in/saqadir,,sent,1203-418,eaf8c9f8-17ae-41e8-9496-868b7f9b6aae,99755c34-88bc-4b86-9fff-46d6543813b0
-linkedin,2026-12-03 07:40,2026-12-03,Ploid,Kevin Wang,https://linkedin.com/in/kevin-wang-02a801232,,sent,1203-419,49668da7-41e0-48f7-9f39-fabf52346a3e,78c2b9e1-a4fc-4b3b-8d89-d29a979f41f5
+linkedin,2026-12-03 07:40,2026-12-03,Ploid,Kevin Wang,https://linkedin.com/in/kevin-wang-02a801232,AI search and research tools,sent,1203-419,49668da7-41e0-48f7-9f39-fabf52346a3e,78c2b9e1-a4fc-4b3b-8d89-d29a979f41f5
 linkedin,2026-12-03 07:43,2026-12-03,OpenSEO,Ben Senescu,https://linkedin.com/in/bensenescu,GTM and Marketing,sent,1203-420,28851456-bacc-4505-8bfe-1eb51a443c9b,38b175d0-e6af-4860-a842-bbfdb524222f
 linkedin,2026-12-03 12:15,2026-12-03,Modeinspect,Adam Pavlisin,https://linkedin.com/in/adampavlisin,AI coding agents and code tooling,sent,1203-421,27005714-4f60-4f43-bbc8-838999f1bd58,f4a5a005-606f-44fa-9210-0fbb9ba918dd
 linkedin,2026-12-03 12:16,2026-12-03,openmarket,Issam Haggui,https://linkedin.com/in/haggui-issam,Consumer AI shopping & money agents (AI twins),sent,1203-422,965635d5-a5b6-4b6c-96ba-0932a5a01175,bdcdf6bb-d54b-4ff2-a15a-610a0b77c86d
@@ -298,7 +298,7 @@ linkedin,2026-12-09 19:21,2026-12-09,Open-creator,Dylan Zhuo,https://linkedin.co
 linkedin,2026-12-09 19:34,2026-12-09,Airbot,Muneeb Wasif,https://linkedin.com/in/muneeb-wasif-1b280331a,AI customer support and CX agents,sent,1209-704,2470ca18-9278-42e9-80d7-6d89ebb25c65,a76b4383-9334-4d01-ac98-bff1c1a0cdab
 linkedin,2026-12-09 19:56,2026-12-09,myPip,David Song,https://linkedin.com/in/david-song-65a1851ab,AI app builders and vibe coding,sent,1209-705,84062c47-3815-47cf-a8df-97bb1a4d71c1,1095fd09-2980-456a-ab58-22e3a1cfb9a5
 linkedin,2026-12-09 21:19,2026-12-09,Impeccable,Siddharth Srivastava,https://linkedin.com/in/siddharth-srivastava-299198102,AI coding agents and code tooling,sent,1209-706,7c06a0d8-8a96-40c8-a13f-1552fb47b64f,692784c4-3838-43bd-970a-586bf5f8004c
-linkedin,2026-12-09 21:24,2026-12-09,Nevermind,Shawn A'Neals,https://linkedin.com/in/shawn-a-neals-58380157,,sent,1209-707,eb07c8b8-99e8-4351-979f-95bd67edc96d,587a205e-6625-4843-9b4b-39d13ae9cf6e
+linkedin,2026-12-09 21:24,2026-12-09,Nevermind,Shawn A'Neals,https://linkedin.com/in/shawn-a-neals-58380157,AI search and research tools,sent,1209-707,eb07c8b8-99e8-4351-979f-95bd67edc96d,587a205e-6625-4843-9b4b-39d13ae9cf6e
 linkedin,2026-12-09 21:48,2026-12-09,Bracket,Adam Massoud,https://linkedin.com/in/adam-massoud-0b0136165,AI automation and agent orchestration,already_pending,1209-708,0094a8ed-3ebe-4adb-b2d5-265b46a68631,457f102b-07ef-47e5-8dde-0582e90675fb
 linkedin,2026-12-09 21:58,2026-12-09,Prismix,Nver Khachatryan,https://linkedin.com/in/nver-khachatryan-792b26155,AI screen recording and demo tools,sent,1209-709,9c78d1e7-81a6-4b14-8df8-c115f8536a77,b4a9e2da-bc32-406b-b5e3-157d97ead869
 linkedin,2026-12-09 22:04,2026-12-09,ToneBird,Monica Cheng,https://linkedin.com/in/mengqi-cheng,AI writing and content tools,sent,1209-710,b95f5cc1-25ec-4e4b-a767-16a136d1f41a,fe00934f-d0df-4f29-9a3f-865327184c8f

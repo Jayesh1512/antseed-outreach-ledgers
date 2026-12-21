@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 22:30 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-22 00:45 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -265,7 +265,7 @@ linkedin,NOVA,Ramón Rodrigáñez Riesco,https://linkedin.com/in/ramonrodriganez
 linkedin,Naise AI,Roy Kek,https://linkedin.com/in/roy-kek,AI automation and agent orchestration,,2026-12-04 11:09,2026-12-04 11:09,1,sent,,00787aa3-4eef-437c-befc-9681ac230134,e5f855de-ae25-442f-abe7-74abbf1490bb
 linkedin,Naoma AI,David Klassen,https://linkedin.com/in/david-klassen,,,2026-12-03 07:35,2026-12-03 07:35,1,sent,,6a923b03-d105-49ee-b085-16010530f300,970c6ff6-001e-48e2-9cfd-9b2e6a5fff32
 linkedin,Naoma AI,Dmitry Zakharov,https://linkedin.com/in/dmitryzakharov-ai,,,2026-12-02 15:15,2026-12-02 15:15,1,sent,,6a923b03-d105-49ee-b085-16010530f300,970c6ff6-001e-48e2-9cfd-9b2e6a5fff32
-linkedin,Nevermind,Shawn A'Neals,https://linkedin.com/in/shawn-a-neals-58380157,,,2026-12-09 21:24,2026-12-09 21:24,1,sent,,eb07c8b8-99e8-4351-979f-95bd67edc96d,587a205e-6625-4843-9b4b-39d13ae9cf6e
+linkedin,Nevermind,Shawn A'Neals,https://linkedin.com/in/shawn-a-neals-58380157,AI search and research tools,,2026-12-09 21:24,2026-12-09 21:24,1,sent,,eb07c8b8-99e8-4351-979f-95bd67edc96d,587a205e-6625-4843-9b4b-39d13ae9cf6e
 linkedin,Nex Playground,Fanny Ma,https://linkedin.com/in/fannyma,,,2026-12-16 19:18,2026-12-16 19:18,1,sent,,d5c6fc84-d0a0-4b0a-a207-db9e2f23f51a,5b264102-69d3-475c-89d4-89eac4fa2295
 linkedin,Nexo,Gabriel Vutev,https://linkedin.com/in/gabriel-vutev-117147164,Neobanks,,2026-12-11 07:31,2026-12-11 07:31,1,sent,,f450a470-6f32-45f7-a7eb-285def987ffe,84cf0161-65f6-41c5-a309-56bce1f565d0
 linkedin,NitroStack,Pablo Jimenez Godoy,https://linkedin.com/in/pablojgodoy,AI coding agents and code tooling,,2026-12-10 18:47,2026-12-10 18:47,1,sent,,2d93e29c-e3de-4e1a-82b2-6492cdc08b89,69d2f797-2f8e-41f8-aa40-d1d1c33418a9
@@ -318,7 +318,7 @@ linkedin,Periscope,Sven Van Der Zee,https://linkedin.com/in/svenvdz,AI automatio
 linkedin,Pexo,Evan Liao,https://linkedin.com/in/evanliaoq,,,2026-12-02 18:21,2026-12-02 18:21,1,sent,,9d7f13c5-2175-4181-bf9f-e340e1d07a79,77d5c768-f778-4cbf-bdba-5789e1f27e8c
 linkedin,Phonely,Nisal Ranasinghe,https://www.linkedin.com/in/nisalr/,Voice Agents,,2026-12-01 19:23,2026-12-01 19:23,1,sent,,a14ce620-e399-48f7-9dfe-2b27cfea37ff,6cc21b0d-d8f7-49c6-8e5b-efcc07e70e53
 linkedin,Pika,Madi Khamitbekov,https://linkedin.com/in/khmadi,AI creative generation platforms (multi-model aggregators),,2026-12-16 18:03,2026-12-16 18:03,1,sent,,3281f7ce-5ff6-4f0a-9ffa-21e7af04449f,c808592b-6387-4b26-b8ac-c397fbfe9d41
-linkedin,Ploid,Kevin Wang,https://linkedin.com/in/kevin-wang-02a801232,,,2026-12-03 07:40,2026-12-03 07:40,1,sent,,49668da7-41e0-48f7-9f39-fabf52346a3e,78c2b9e1-a4fc-4b3b-8d89-d29a979f41f5
+linkedin,Ploid,Kevin Wang,https://linkedin.com/in/kevin-wang-02a801232,AI search and research tools,,2026-12-03 07:40,2026-12-03 07:40,1,sent,,49668da7-41e0-48f7-9f39-fabf52346a3e,78c2b9e1-a4fc-4b3b-8d89-d29a979f41f5
 linkedin,Plurai Simulation,Ilan Kadar,http://www.linkedin.com/in/ilan-kadar,AI Infra,,2026-12-18 03:21,2026-12-18 03:21,1,sent,,96b8892b-a92c-4f19-8e2e-d3109d6deb98,79ede0f1-fcee-4282-b064-05a134a5fdef
 linkedin,Plurio,Denis Pushkin,https://www.linkedin.com/in/densmr/,,,2026-11-30 01:13,2026-11-30 01:13,1,sent,,f3536553-5f44-4f50-b596-601e8554da5d,1a51c3aa-712c-4472-8343-b2c8ded82df8
 linkedin,Plurio,Kirill Kasimskiy,https://www.linkedin.com/in/kirill-kasimskiy/,,,2026-11-30 01:12,2026-11-30 01:12,1,sent,,f3536553-5f44-4f50-b596-601e8554da5d,1a51c3aa-712c-4472-8343-b2c8ded82df8
