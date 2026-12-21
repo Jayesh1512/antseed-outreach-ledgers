@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 11:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 11:50 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -383,6 +383,7 @@ linkedin,Snoika,Nikita Sivtsov,https://www.linkedin.com/in/nikita-sivtsov-b72171
 linkedin,Snoika,Roman Khlon,https://linkedin.com/in/romankhlon,GTM and Marketing,,2026-12-04 13:10,2026-12-04 13:10,1,sent,,ed3f79dd-4e6c-4add-91ba-6a56b3e945f6,67c226b1-e3c8-4e74-bd6c-b8806ffe4366
 linkedin,Solid,tejesh s,https://linkedin.com/in/tejeshs,AI Infra,,2026-12-04 07:02,2026-12-04 07:02,1,sent,,a093d41c-87e8-4593-94a6-60196843662f,9f210772-2a24-41ee-9079-04a815e3498e
 linkedin,Space and Time,Nate Holiday,https://www.linkedin.com/in/nate-holiday-3976345/,AI Infra,,2026-12-01 18:54,2026-12-01 18:54,1,sent,,04fb2b88-d678-4239-9fe4-f41dc8277c93,59756280-22da-43d5-9d92-4c8e7b9d0d9b
+linkedin,Spacebot,David Turner,https://linkedin.com/in/david-turner-8757304,AI email and inbox agents,,2026-12-21 11:48,2026-12-21 11:48,1,sent,,,
 linkedin,Spacesheep,Michael Makarov,http://www.linkedin.com/in/micmakarov,AI writing and content tools,,2026-12-17 23:29,2026-12-17 23:29,1,sent,,7c3e3058-c360-40b4-957d-08d503259c3f,91a629d2-9692-4cdd-ab6f-35b903035027
 linkedin,Specsight,Ola Piętka,https://linkedin.com/in/olapietka,"AI infra tooling: RAG, evals, observability",,2026-12-17 16:59,2026-12-17 16:59,1,sent,,0c305ed1-8e5e-4a40-b8e6-193d481e3e3f,020d90d6-662e-4e3b-8419-8907ca15f46d
 linkedin,Speko,xeeshanpk Mohsin,https://linkedin.com/in/xeeshanpk-mohsin-4a1593199,Voice Agents,,2026-12-04 09:22,2026-12-04 09:22,1,sent,,2ec13ad5-7d5b-4404-a34d-a3b43c8fedad,14258d7f-3e90-4880-b39a-e6b192fe4361
