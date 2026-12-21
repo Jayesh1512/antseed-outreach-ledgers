@@ -1,9 +1,10 @@
-# generated_at 2026-12-21 16:36 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 16:40 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,2U2ai,Juan Esteban Sierra,https://www.linkedin.com/in/juanesbuilds/,,,2026-11-29 17:48,2026-11-29 17:48,1,already_pending,,df1736ff-1bbb-4e33-b5c4-f4e60e7a22a7,69191e1a-eb9f-43b9-a22d-da4a7e1eb0c3
 linkedin,3Commas,Daniil Miroshnichenko,https://linkedin.com/in/danmirosh,Trading Agents,,2026-12-16 17:02,2026-12-16 17:02,1,sent,,8eb27389-b466-4f4a-bca2-1fc49dbb2fea,ca90256b-3908-4705-ab7a-22372999b299
+linkedin,ABrush,Ivanna Pogrebniak,https://linkedin.com/in/ivannapogrebniak,"AI image, design and creative tooling",,2026-12-21 16:39,2026-12-21 16:39,1,sent,,bc01bd5b-5835-4807-b8f1-473699d24b44,ba1ac79e-2ef5-44cb-ab58-bedeccd832fb
 linkedin,AINA,Apoorv Shankar,https://linkedin.com/in/apoorvshankar,,,2026-12-02 20:17,2026-12-02 20:17,1,sent,,98b0bda6-7bc5-4081-8b2c-7b01e011ff57,3a89cbe3-0723-4a7b-bf80-36677a09e2ba
 linkedin,Activepieces,Ash Samhouri,https://linkedin.com/in/ashrafsam,AI automation and agent orchestration,,2026-12-15 02:45,2026-12-15 02:45,1,sent,,a3625e40-69d5-46ba-a544-a879fbb8f94f,f679c65a-f91d-435b-8ce4-d5dd089096fb
 linkedin,Activepieces,Kareem Nofal,https://linkedin.com/in/kareem-nofal-3016091a1,AI automation and agent orchestration,,2026-12-15 02:47,2026-12-15 03:05,2,sent,,a3625e40-69d5-46ba-a544-a879fbb8f94f,f679c65a-f91d-435b-8ce4-d5dd089096fb
@@ -344,7 +345,7 @@ linkedin,Quest,Vincent Nallatamby,https://linkedin.com/in/nallatamby,AI customer
 linkedin,Quest,Walta Kazzi,https://linkedin.com/in/walta-kazzi-18422965,AI customer support and CX agents,,2026-12-15 02:16,2026-12-15 02:37,2,sent,,7956b944-f451-4324-96a5-0ed4b6526c5a,86f34ba1-0caa-4535-bfe9-8dfb56451968
 linkedin,Questflow,Bob Xu,https://www.linkedin.com/in/boyue-bob-xu/,,,2026-11-30 01:19,2026-11-30 01:19,1,already_pending,,41d972c6-52e5-41ac-adb0-6b99222ae051,dea4b2a0-b8ed-4d76-ba49-d83d08377698
 linkedin,Questflow,Carney Chu,https://www.linkedin.com/in/carney-chu-56a012204/,,,2026-11-30 01:19,2026-11-30 01:19,1,already_pending,,41d972c6-52e5-41ac-adb0-6b99222ae051,dea4b2a0-b8ed-4d76-ba49-d83d08377698
-linkedin,QuickVOC,Konstantin Baturin,https://linkedin.com/in/koka-baturin,,,2026-12-09 17:58,2026-12-09 17:58,1,sent,,1248dad2-d8fa-4b58-8938-16b8513137d5,cd2eac37-a071-4cfc-a5ca-fc6f04662bfc
+linkedin,QuickVOC,Konstantin Baturin,https://linkedin.com/in/koka-baturin,AI sales and advertising tools,,2026-12-09 17:58,2026-12-09 17:58,1,sent,,1248dad2-d8fa-4b58-8938-16b8513137d5,cd2eac37-a071-4cfc-a5ca-fc6f04662bfc
 linkedin,Quo,Lee Morris,https://linkedin.com/in/leeallanmorris,Voice Agents,,2026-12-02 14:15,2026-12-02 14:15,1,sent,,a46ae40f-daed-4857-b4f2-f5b22ba2309b,763901d8-f203-4af4-96ac-352649989c16
 linkedin,Quo,Mahyar Raissi,https://linkedin.com/in/mahyarr,Voice Agents,,2026-12-01 20:38,2026-12-01 20:38,1,sent,,a46ae40f-daed-4857-b4f2-f5b22ba2309b,763901d8-f203-4af4-96ac-352649989c16
 linkedin,RADAR,Eric Mogil,https://linkedin.com/in/emogil,"AI infra tooling: RAG, evals, observability",,2026-12-16 16:39,2026-12-16 16:39,1,sent,,9b943dfd-d340-4edd-b3cb-e6711df42cd3,206af292-4d08-467d-812b-7013de0f52c6
@@ -352,9 +353,9 @@ linkedin,Rainbrand,Ray Fitzgerald,https://linkedin.com/in/ray-fitzgerald-86b4511
 linkedin,Rankscale,Mathias Ptacek,https://www.linkedin.com/in/mathias-ptacek/,GTM and Marketing,,2026-12-01 18:46,2026-12-01 18:46,1,sent,,92665b81-8039-4d8e-bedf-10dd62205704,9b5ea8a1-7388-498f-a94c-0716d18f39b6
 linkedin,ReSO AI,Aanchal Dahiya,https://linkedin.com/in/aanchaldahiya1212,GTM and Marketing,,2026-12-10 16:09,2026-12-10 16:09,1,sent,,7f70fde5-ce04-40c4-b95e-7ff6d9febfbc,cd8f60e9-86d7-4278-8405-b8780816ae24
 linkedin,ReSO AI,Mohit Gupta,https://linkedin.com/in/mohitgupta138,GTM and Marketing,,2026-12-10 15:51,2026-12-10 15:51,1,sent,,7f70fde5-ce04-40c4-b95e-7ff6d9febfbc,cd8f60e9-86d7-4278-8405-b8780816ae24
-linkedin,Readwise,Daniel Doyon,https://www.linkedin.com/in/danielfdoyon/,Mera News,,2026-12-01 19:28,2026-12-01 19:28,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
-linkedin,Readwise,Fernando del Campo,https://www.linkedin.com/in/fernando-del-campo/,Mera News,,2026-12-01 19:32,2026-12-01 19:32,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
-linkedin,Readwise,Tristan Homsi,https://www.linkedin.com/in/tristanhom/,Mera News,,2026-12-01 19:30,2026-12-01 19:30,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
+linkedin,Readwise,Daniel Doyon,https://www.linkedin.com/in/danielfdoyon/,AI email and inbox agents,,2026-12-01 19:28,2026-12-01 19:28,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
+linkedin,Readwise,Fernando del Campo,https://www.linkedin.com/in/fernando-del-campo/,AI email and inbox agents,,2026-12-01 19:32,2026-12-01 19:32,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
+linkedin,Readwise,Tristan Homsi,https://www.linkedin.com/in/tristanhom/,AI email and inbox agents,,2026-12-01 19:30,2026-12-01 19:30,1,sent,,ac5cfec7-8cfb-4014-a745-6c092b2e550b,962d8e4e-07af-432a-9dda-7b9a87165fc0
 linkedin,Recraft,Anna Veronika Dorogush,https://linkedin.com/in/annaveronika,AI creative generation platforms (multi-model aggregators),,2026-12-15 00:30,2026-12-15 00:53,2,sent,,7c9aced9-7cc8-4576-9f33-077f87e03499,8c644396-91b3-424b-adc6-f9543225ce29
 linkedin,Recraft,Ekaterina Voloboy,https://linkedin.com/in/katia-voloboy,AI creative generation platforms (multi-model aggregators),,2026-12-15 00:32,2026-12-15 00:32,1,sent,,7c9aced9-7cc8-4576-9f33-077f87e03499,8c644396-91b3-424b-adc6-f9543225ce29
 linkedin,Recraft,Pavel Ostyakov,https://linkedin.com/in/pavel-ostyakov,AI creative generation platforms (multi-model aggregators),,2026-12-15 00:34,2026-12-15 00:54,2,sent,,7c9aced9-7cc8-4576-9f33-077f87e03499,8c644396-91b3-424b-adc6-f9543225ce29
@@ -551,7 +552,7 @@ linkedin,macro,Jacob Beckerman,https://linkedin.com/in/jbecke,"Agent infrastruct
 linkedin,modem,Ben Vinegar,https://www.linkedin.com/in/benvinegar,AI automation and agent orchestration,,2026-12-15 20:39,2026-12-15 20:39,1,sent,,33cfa8dd-5b6c-4805-8751-537a7e114329,c5f0adf6-2d06-4838-8730-fa14e200a5bb
 linkedin,myPip,David Song,https://linkedin.com/in/david-song-65a1851ab,AI app builders and vibe coding,,2026-12-09 19:56,2026-12-09 19:56,1,sent,,84062c47-3815-47cf-a8df-97bb1a4d71c1,1095fd09-2980-456a-ab58-22e3a1cfb9a5
 linkedin,navige,Shameeh Rahman,https://linkedin.com/in/shameeh-rahman-tp,AI automation and agent orchestration,,2026-12-11 08:27,2026-12-11 08:27,1,sent,,20013eb9-ad85-409c-b0e2-39bcc221ef66,5527b4a8-2605-4deb-a5c6-af6a5e83a88e
-linkedin,netdata,Costa Tsaousis,http://www.linkedin.com/in/costatsaousis,"AI infra tooling: RAG, evals, observability",,2026-12-15 17:42,2026-12-15 17:42,1,sent,,38754480-dc2a-441d-afd8-3a2e0d8c5243,f79ca5b7-cb1d-4e8b-a196-82b1468bb54a
+linkedin,netdata,Costa Tsaousis,http://www.linkedin.com/in/costatsaousis,"Agent infrastructure: memory, evals and guardrails",,2026-12-15 17:42,2026-12-15 17:42,1,sent,,38754480-dc2a-441d-afd8-3a2e0d8c5243,f79ca5b7-cb1d-4e8b-a196-82b1468bb54a
 linkedin,netlify server,Dana Lawson,http://www.linkedin.com/in/dglawson,AI coding agents and code tooling,,2026-12-16 02:24,2026-12-16 02:24,1,sent,,12189325-1bc0-4a5e-aa17-818332696daf,0fdde328-b6b0-49da-a1a8-e3fbe3c69ad8
 linkedin,newton school,Siddharth Maheshwari,https://linkedin.com/in/maheshwarisiddharth,AI education and upskilling marketplaces,,2026-12-16 02:19,2026-12-16 02:19,1,sent,,15af1c82-4a0f-4a7c-b8db-24388ad8f9c9,54d1125b-8764-4c56-a834-58e0ccc01398
 linkedin,ngram 2.0,Devadutta Ghat,https://www.linkedin.com/in/devadutta/,AI video generation and editing,,2026-12-10 17:02,2026-12-10 17:02,1,sent,,4d933393-f6ab-4c21-b4dc-872d7a036b94,4847b102-0216-4f7a-88b6-be69eeb57ce0
