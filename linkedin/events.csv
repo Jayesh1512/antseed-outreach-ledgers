@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 14:05 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 14:49 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -605,3 +605,4 @@ linkedin,2026-12-21 13:46,2026-12-21,SparrowDesk Phone Calls,Madhureema Burh,htt
 linkedin,2026-12-21 13:52,2026-12-21,Freebuff,Dawson Chen,https://linkedin.com/in/dawson-chen-letterbook,,already_connected,1217-943,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
 linkedin,2026-12-21 13:53,2026-12-21,Freebuff,Sam Park,https://linkedin.com/in/samuelkpark,,sent,1217-944,f9c6ba2c-368e-41f3-9ff5-7697d4405fe2,9aff8fb7-591a-492c-a528-778d11d9582c
 linkedin,2026-12-21 14:03,2026-12-21,Docsgpt,Alex Tushynski,https://linkedin.com/in/alex-tushynski-02b486200,AI customer support and CX agents,sent,1217-945,974c36c2-00f0-4df8-8d82-19c44c7bf28b,bc9cd231-75fb-4f5d-82b2-1c8b7f361a37
+linkedin,2026-12-21 14:12,2026-12-21,Dippr,Sarah Ewing,https://linkedin.com/in/sarahmewing,"AI data, analytics and BI",sent,1217-946,a74ed5e2-a02a-4f62-a030-31a8574ad5f1,224c786b-84ad-412f-8462-439e1f5e099c
