@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 17:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 17:50 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -20,7 +20,7 @@ linkedin,Ami AI,Raquel Barrigana,https://linkedin.com/in/raquelbarrigana,GTM and
 linkedin,Ancher 2.0,Jane Li,http://www.linkedin.com/in/jane-li-829ab0165,AI writing and content tools,,2026-12-21 13:11,2026-12-21 13:11,1,sent,,6235e4b1-1f37-4d27-8ff3-75a89ce9bd3c,c8306c8d-9368-4d9a-9f6f-5284731a077a
 linkedin,Anomalo,Elliot Shmukler,https://www.linkedin.com/in/eshmu/,"AI data, analytics and BI",,2026-12-04 13:45,2026-12-04 13:45,1,sent,,2c9a2bc3-a6cc-4790-b26b-b1644830f9c4,84fa0eb9-9a44-42e8-bc78-b2fd24483f12
 linkedin,Anomalo,Erick Peirson,https://linkedin.com/in/erickpeirson,"AI data, analytics and BI",,2026-12-04 13:46,2026-12-04 13:46,1,sent,,2c9a2bc3-a6cc-4790-b26b-b1644830f9c4,84fa0eb9-9a44-42e8-bc78-b2fd24483f12
-linkedin,Ansvisor,Cihan Geyik,https://www.linkedin.com/in/cihangeyik/,GTM and Marketing,,2026-11-29 17:48,2026-11-29 17:48,1,sent,,1702e8fa-561d-4c43-a394-c99eef8eca0c,98d4295b-6b0d-4fc4-8bf9-86b09b846c46
+linkedin,Ansvisor,Cihan Geyik,https://www.linkedin.com/in/cihangeyik/,AI search and research tools,,2026-11-29 17:48,2026-11-29 17:48,1,sent,,1702e8fa-561d-4c43-a394-c99eef8eca0c,98d4295b-6b0d-4fc4-8bf9-86b09b846c46
 linkedin,Antelog,Dheeraj Sarwaiya,https://linkedin.com/in/dheerajsarwaiya,AI coding agents and code tooling,,2026-12-16 19:36,2026-12-16 19:36,1,sent,,b9cbd448-c8ce-412b-a611-1fd40e43bee9,3aae853c-ef6f-4103-b983-b9c9ff28574e
 linkedin,Antelog,Yash Sarwaiya,http://www.linkedin.com/in/yashsarwaiya,AI coding agents and code tooling,,2026-12-18 02:58,2026-12-18 02:58,1,sent,,b9cbd448-c8ce-412b-a611-1fd40e43bee9,3aae853c-ef6f-4103-b983-b9c9ff28574e
 linkedin,Arcads,Romain Torres,https://linkedin.com/in/romain-torres-arcads,AI creative generation platforms (multi-model aggregators),,2026-12-15 01:01,2026-12-15 01:23,2,sent,,9d652475-036d-4f66-a6a0-3d39ae541d56,99605af6-a06d-4424-8d92-76607d9436bd
@@ -135,6 +135,7 @@ linkedin,Experiential Labs,Kion Fallah,https://linkedin.com/in/kfallah,"AI data,
 linkedin,Famulor,Christian Gebuehr,http://www.linkedin.com/in/christian-gebuehr-a5679b319,Voice Agents,,2026-12-15 13:44,2026-12-15 13:44,1,sent,,1d5a199a-dbf4-43cf-b747-ea15ccfd2421,664323d0-eba0-4a6e-894d-cb8abafff799
 linkedin,Fasset,Mohammad Raafi Hossain,https://www.linkedin.com/in/raafihossain/,Neobanks,,2026-12-01 19:04,2026-12-01 19:04,1,sent,,72737cce-2ce9-44d0-87d0-feaa2643ea49,4a8cb897-8cb0-4159-9d00-182d396e8a9f
 linkedin,Fasset,Yue Yu,https://linkedin.com/in/yue-yu-429018161,Neobanks,,2026-12-17 22:53,2026-12-17 22:53,1,sent,,72737cce-2ce9-44d0-87d0-feaa2643ea49,4a8cb897-8cb0-4159-9d00-182d396e8a9f
+linkedin,Faylee,Bobbie Houston,https://linkedin.com/in/bobbie-houston-b2477138,AI coding agents and code tooling,,2026-12-21 17:49,2026-12-21 17:49,1,sent,,1070984e-87bd-4dbc-856d-68e8f2d8c404,79a076ae-0822-4962-aa98-bb7a97e83833
 linkedin,Fensory,Alex von Mühlenen,https://www.linkedin.com/in/alex-von-muhlenen/,Trading Agents,,2026-12-01 19:13,2026-12-01 19:13,1,sent,,6f451a07-8c18-495f-840e-2fc3d2e507af,0261258e-13dd-4368-b7cb-d5095fe30558
 linkedin,Fetch,Anh T.,https://www.linkedin.com/in/trananh/,AI Infra,,2026-11-29 18:05,2026-11-29 18:05,1,sent,,428b1c30-e130-43c4-aa6b-c99bbeb79634,34e7005c-be3b-4974-8937-6928b5677689
 linkedin,Fetch,Bedabrata Patel,https://linkedin.com/in/bedabrata,AI Infra,,2026-12-04 13:08,2026-12-04 13:08,1,sent,,428b1c30-e130-43c4-aa6b-c99bbeb79634,34e7005c-be3b-4974-8937-6928b5677689

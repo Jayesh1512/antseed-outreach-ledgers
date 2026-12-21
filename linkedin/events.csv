@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 17:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 17:50 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -10,7 +10,7 @@ linkedin,2026-11-29 17:44,2026-11-29,PolyAI,Matt Henderson,https://www.linkedin.
 linkedin,2026-11-29 17:45,2026-11-29,Moonbird AI,Wesley Huth,https://www.linkedin.com/in/wesleyhuth/,GTM and Marketing,sent,1127-64,b3ac1991-cc7e-4035-ac4b-6b8e88e38c77,63bc8fe1-bd55-4226-a94b-ad31132f5b0f
 linkedin,2026-11-29 17:47,2026-11-29,Moonbird AI,Sameer Waseem,https://www.linkedin.com/in/sameerwasim/,GTM and Marketing,sent,1127-65,b3ac1991-cc7e-4035-ac4b-6b8e88e38c77,63bc8fe1-bd55-4226-a94b-ad31132f5b0f
 linkedin,2026-11-29 17:48,2026-11-29,2U2ai,Juan Esteban Sierra,https://www.linkedin.com/in/juanesbuilds/,,already_pending,1128-147,df1736ff-1bbb-4e33-b5c4-f4e60e7a22a7,69191e1a-eb9f-43b9-a22d-da4a7e1eb0c3
-linkedin,2026-11-29 17:48,2026-11-29,Ansvisor,Cihan Geyik,https://www.linkedin.com/in/cihangeyik/,GTM and Marketing,sent,1127-114,1702e8fa-561d-4c43-a394-c99eef8eca0c,98d4295b-6b0d-4fc4-8bf9-86b09b846c46
+linkedin,2026-11-29 17:48,2026-11-29,Ansvisor,Cihan Geyik,https://www.linkedin.com/in/cihangeyik/,AI search and research tools,sent,1127-114,1702e8fa-561d-4c43-a394-c99eef8eca0c,98d4295b-6b0d-4fc4-8bf9-86b09b846c46
 linkedin,2026-11-29 17:50,2026-11-29,Automata,Henni Roini,https://www.linkedin.com/in/henniroini/,AI Infra,sent,1128-189,a8629b25-5cbe-4659-a43c-d4913f3c8b04,20df2c4d-5a2f-4979-ba6d-130a0540ac0f
 linkedin,2026-11-29 17:51,2026-11-29,Automata,Christopher Rule,https://www.linkedin.com/in/christopher-rule/,AI Infra,sent,1128-190,a8629b25-5cbe-4659-a43c-d4913f3c8b04,20df2c4d-5a2f-4979-ba6d-130a0540ac0f
 linkedin,2026-11-29 17:52,2026-11-29,Bluwhale,Han Jin,https://www.linkedin.com/in/jinhan8/,,already_pending,1128-148,5a4acaf9-3e12-4ff0-a61f-603f00a471bc,8e3753af-fed8-4c7f-a270-cbbd049adf47
@@ -631,3 +631,4 @@ linkedin,2026-12-21 17:23,2026-12-21,Postt,Elaine Ainsworth Du Toit,https://link
 linkedin,2026-12-21 17:30,2026-12-21,Athas,Mahesh Narayane,https://linkedin.com/in/anandnarayanne,AI customer support and CX agents,sent,1217-970,554df69c-bf3d-4f24-a6b6-f3563ab3e999,c47e94bb-18c6-4852-a7a3-d7f65b9dedb0
 linkedin,2026-12-21 17:39,2026-12-21,VidBee,Ross Mosqueda,https://linkedin.com/in/rossmosqueda,AI screen recording and demo tools,sent,1217-971,,
 linkedin,2026-12-21 17:45,2026-12-21,MagiCrew,Enzy T.,https://linkedin.com/in/enzytian,AI automation and agent orchestration,sent,1217-972,5e456c07-9512-4b5c-ba39-a43e23297b00,cdd8c66e-b7b0-4768-90f9-67bdd36fca51
+linkedin,2026-12-21 17:49,2026-12-21,Faylee,Bobbie Houston,https://linkedin.com/in/bobbie-houston-b2477138,AI coding agents and code tooling,sent,1217-973,1070984e-87bd-4dbc-856d-68e8f2d8c404,79a076ae-0822-4962-aa98-bb7a97e83833
