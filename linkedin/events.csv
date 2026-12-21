@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 18:45 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 22:30 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -620,23 +620,23 @@ linkedin,2026-12-21 15:56,2026-12-21,gutcheck,Pamela Dunaway,https://linkedin.co
 linkedin,2026-12-21 16:03,2026-12-21,Tulvo,Md Mizanur Rahman,https://linkedin.com/in/mohammadmizan,AI automation and agent orchestration,sent,1217-959,82221d8a-5ab7-4519-bbc6-61425e7009dd,83d5b4dc-ec23-47c7-9a79-5c9369e12a13
 linkedin,2026-12-21 16:10,2026-12-21,S.Space,Chi Wang,http://www.linkedin.com/in/chi-wang-autogen,AI automation and agent orchestration,sent,1217-960,3ff3d725-401c-40a7-9598-91319711f51f,19cdc818-a15e-4b7c-9047-25c86b4d77ec
 linkedin,2026-12-21 16:16,2026-12-21,S.Space,Irfan Handoko,https://linkedin.com/in/irfan-handoko-425950b3,AI automation and agent orchestration,sent,1217-961,3ff3d725-401c-40a7-9598-91319711f51f,19cdc818-a15e-4b7c-9047-25c86b4d77ec
-linkedin,2026-12-21 16:25,2026-12-21,Backdrop,Caitlin Short,https://linkedin.com/in/caitlin-short,AI search and research tools,sent,1217-962,,
-linkedin,2026-12-21 16:32,2026-12-21,Backdrop,Akanksha Singh,https://linkedin.com/in/akanksha-singh,AI search and research tools,sent,1217-963,,
+linkedin,2026-12-21 16:25,2026-12-21,Backdrop,Caitlin Short,https://linkedin.com/in/caitlin-short,AI search and research tools,sent,1217-962,91a66600-1905-4447-bb1a-adbc91581dd0,05df7c81-30ae-40c8-84e2-447a879c0c09
+linkedin,2026-12-21 16:32,2026-12-21,Backdrop,Akanksha Singh,https://linkedin.com/in/akanksha-singh,AI search and research tools,sent,1217-963,91a66600-1905-4447-bb1a-adbc91581dd0,05df7c81-30ae-40c8-84e2-447a879c0c09
 linkedin,2026-12-21 16:39,2026-12-21,ABrush,Ivanna Pogrebniak,https://linkedin.com/in/ivannapogrebniak,"AI image, design and creative tooling",sent,1217-964,bc01bd5b-5835-4807-b8f1-473699d24b44,ba1ac79e-2ef5-44cb-ab58-bedeccd832fb
-linkedin,2026-12-21 16:47,2026-12-21,SiteSpin,Adam Hassan,https://linkedin.com/in/adamhassanb98a297a,,sent,1217-965,,
+linkedin,2026-12-21 16:47,2026-12-21,SiteSpin,Adam Hassan,https://linkedin.com/in/adamhassanb98a297a,,sent,1217-965,f9d14827-009c-443d-b566-4d6a9395c2d7,b6b2a174-44ef-4007-9fe2-43eff240bb97
 linkedin,2026-12-21 16:54,2026-12-21,ABrush,Dennis Beytekin,https://linkedin.com/in/ufukbeytekin,"AI image, design and creative tooling",sent,1217-966,bc01bd5b-5835-4807-b8f1-473699d24b44,ba1ac79e-2ef5-44cb-ab58-bedeccd832fb
-linkedin,2026-12-21 16:58,2026-12-21,Postt,Postt App,https://linkedin.com/in/postt-app-270279186,,sent,1217-967,,
+linkedin,2026-12-21 16:58,2026-12-21,Postt,Postt App,https://linkedin.com/in/postt-app-270279186,,sent,1217-967,b32a9edb-2daa-4b35-b463-ce0218e563c2,df85b84b-ff5a-44fe-80e8-c287b2c58680
 linkedin,2026-12-21 17:19,2026-12-21,Athas,Mark Scott,https://linkedin.com/in/mark-scott-2a05798,AI customer support and CX agents,sent,1217-968,554df69c-bf3d-4f24-a6b6-f3563ab3e999,c47e94bb-18c6-4852-a7a3-d7f65b9dedb0
-linkedin,2026-12-21 17:23,2026-12-21,Postt,Elaine Ainsworth Du Toit,https://linkedin.com/in/elaine-ainsworth-du-toit,,sent,1217-969,,
+linkedin,2026-12-21 17:23,2026-12-21,Postt,Elaine Ainsworth Du Toit,https://linkedin.com/in/elaine-ainsworth-du-toit,,sent,1217-969,b32a9edb-2daa-4b35-b463-ce0218e563c2,df85b84b-ff5a-44fe-80e8-c287b2c58680
 linkedin,2026-12-21 17:30,2026-12-21,Athas,Mahesh Narayane,https://linkedin.com/in/anandnarayanne,AI customer support and CX agents,sent,1217-970,554df69c-bf3d-4f24-a6b6-f3563ab3e999,c47e94bb-18c6-4852-a7a3-d7f65b9dedb0
-linkedin,2026-12-21 17:39,2026-12-21,VidBee,Ross Mosqueda,https://linkedin.com/in/rossmosqueda,AI screen recording and demo tools,sent,1217-971,,
+linkedin,2026-12-21 17:39,2026-12-21,VidBee,Ross Mosqueda,https://linkedin.com/in/rossmosqueda,AI screen recording and demo tools,sent,1217-971,089db38f-9218-4822-b94b-9a2511da4cb3,1dcd1a27-e2a2-47fc-863e-52a32a9fadb0
 linkedin,2026-12-21 17:45,2026-12-21,MagiCrew,Enzy T.,https://linkedin.com/in/enzytian,AI automation and agent orchestration,sent,1217-972,5e456c07-9512-4b5c-ba39-a43e23297b00,cdd8c66e-b7b0-4768-90f9-67bdd36fca51
 linkedin,2026-12-21 17:49,2026-12-21,Faylee,Bobbie Houston,https://linkedin.com/in/bobbie-houston-b2477138,AI coding agents and code tooling,sent,1217-973,1070984e-87bd-4dbc-856d-68e8f2d8c404,79a076ae-0822-4962-aa98-bb7a97e83833
 linkedin,2026-12-21 17:58,2026-12-21,SpeakON Agent,Amy Wang,http://www.linkedin.com/in/xqwang1996,Voice Agents,sent,1217-974,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
 linkedin,2026-12-21 18:05,2026-12-21,SpeakON Agent,Yanni Huang,http://www.linkedin.com/in/yannihuang,Voice Agents,sent,1217-975,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
-linkedin,2026-12-21 18:09,2026-12-21,Keryx,Keishana Lee,https://linkedin.com/in/keishana-lee-4845a247,AI Infra,sent,1217-976,,
+linkedin,2026-12-21 18:09,2026-12-21,Keryx,Keishana Lee,https://linkedin.com/in/keishana-lee-4845a247,AI Infra,sent,1217-976,dfe650b4-0d9b-4c7b-b943-98308ce6e884,146cd4b7-75a4-4ce3-85e2-feccb723895a
 linkedin,2026-12-21 18:16,2026-12-21,SaleSmartly,Jonathan Zeng,https://linkedin.com/in/jonathan-zeng-729b51422,AI sales and advertising tools,sent,1217-978,3321446a-2486-4113-a0b4-d44c2cef6c91,68e2841e-977e-4968-8fcf-4874115e438f
 linkedin,2026-12-21 18:20,2026-12-21,Rankhog,Anthony Riera,https://linkedin.com/in/anthonyriera,,sent,1217-979,637e6738-1cc8-4a9d-8dea-aa26085dcd86,2c576b79-f0c3-47bd-8abf-75318fc61691
-linkedin,2026-12-21 18:28,2026-12-21,Keryx,Greg Pitcher,https://linkedin.com/in/greg-pitcher-7b0b2021,AI Infra,sent,1217-977,,
+linkedin,2026-12-21 18:28,2026-12-21,Keryx,Greg Pitcher,https://linkedin.com/in/greg-pitcher-7b0b2021,AI Infra,sent,1217-977,dfe650b4-0d9b-4c7b-b943-98308ce6e884,146cd4b7-75a4-4ce3-85e2-feccb723895a
 linkedin,2026-12-21 18:35,2026-12-21,FleetQ,Nikola Katsarov,https://linkedin.com/in/katsarov,AI automation and agent orchestration,sent,1217-980,6d5f1600-91d8-4773-8b57-85d11abbeb8d,d6f07c52-ae14-4a3c-8424-bfc7bf87ff8b
 linkedin,2026-12-21 18:41,2026-12-21,FleetQ,Dunia Tambang Event,https://linkedin.com/in/duniatambangcoid,AI automation and agent orchestration,sent,1217-981,6d5f1600-91d8-4773-8b57-85d11abbeb8d,d6f07c52-ae14-4a3c-8424-bfc7bf87ff8b
