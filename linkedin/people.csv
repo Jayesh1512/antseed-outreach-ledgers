@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 15:05 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 15:15 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -333,6 +333,7 @@ linkedin,QA.tech MCP,Patrick Lef,https://linkedin.com/in/patricklef,AI coding ag
 linkedin,Qdrant,Bastian Hofmann,https://linkedin.com/in/bastianhofmann,AI search and research tools,,2026-12-16 18:23,2026-12-16 18:23,1,sent,,870bc0ef-4d66-4154-9148-4976acb8e1b5,1554aefe-8c92-4c59-9e19-773258b680a8
 linkedin,Qdrant,Toni Martínez,https://linkedin.com/in/amartinh,AI search and research tools,,2026-12-16 13:36,2026-12-16 13:36,1,sent,,870bc0ef-4d66-4154-9148-4976acb8e1b5,1554aefe-8c92-4c59-9e19-773258b680a8
 linkedin,QueryPal,Dev Nag,https://linkedin.com/in/devnag,"Knowledge base, notes and second brain",,2026-12-21 15:04,2026-12-21 15:04,1,sent,,,
+linkedin,QueryPal,Jason Goocher,http://www.linkedin.com/in/jason-goocher,"Knowledge base, notes and second brain",,2026-12-21 15:12,2026-12-21 15:12,1,sent,,,
 linkedin,Quest,Kurniawan Wijaya,https://linkedin.com/in/kurniwijaya,AI customer support and CX agents,,2026-12-15 02:13,2026-12-15 02:13,1,sent,,7956b944-f451-4324-96a5-0ed4b6526c5a,86f34ba1-0caa-4535-bfe9-8dfb56451968
 linkedin,Quest,Vincent Nallatamby,https://linkedin.com/in/nallatamby,AI customer support and CX agents,,2026-12-15 02:15,2026-12-15 02:15,1,sent,,7956b944-f451-4324-96a5-0ed4b6526c5a,86f34ba1-0caa-4535-bfe9-8dfb56451968
 linkedin,Quest,Walta Kazzi,https://linkedin.com/in/walta-kazzi-18422965,AI customer support and CX agents,,2026-12-15 02:16,2026-12-15 02:37,2,sent,,7956b944-f451-4324-96a5-0ed4b6526c5a,86f34ba1-0caa-4535-bfe9-8dfb56451968
