@@ -3,7 +3,7 @@
  "events": 635,
  "attempts": 635,
  "contacts": 635,
- "failures_excluded": 528,
+ "failures_excluded": 529,
  "people": 609,
  "companies": 398,
  "with_crm_card": 391,
