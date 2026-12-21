@@ -1,4 +1,4 @@
-# generated_at 2026-12-21 17:50 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-21 18:00 IST from the send log and live CRM - do not edit by hand
 channel,company,person,target,campaign_icp,status,first_contact_ist,last_contact_ist,contacts,latest_result,replied,crm_card_id,crm_company_id
 linkedin,1X,Ralf Mayet,https://linkedin.com/in/ralfmayet,Physical AI and robotics,,2026-12-16 13:05,2026-12-16 13:05,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
 linkedin,1X,Tom Sanocki,https://linkedin.com/in/tom-sanocki,Physical AI and robotics,,2026-12-16 13:19,2026-12-16 13:19,1,sent,,c1b44930-bcbb-464f-b7c9-d35c39032209,99b3c78c-453f-46fc-8037-fb7649be1a6e
@@ -421,6 +421,7 @@ linkedin,Spacebot,Angelo Garetto,https://linkedin.com/in/angelo-garetto,AI email
 linkedin,Spacebot,David Turner,https://linkedin.com/in/david-turner-8757304,AI email and inbox agents,,2026-12-21 11:48,2026-12-21 11:48,1,sent,,fee82cab-1ecd-46e4-9c9d-5b1e04e168ef,59d4dd8d-d59f-46da-8900-0a24917b73c9
 linkedin,Spacesheep,Michael Makarov,http://www.linkedin.com/in/micmakarov,AI writing and content tools,,2026-12-17 23:29,2026-12-17 23:29,1,sent,,7c3e3058-c360-40b4-957d-08d503259c3f,91a629d2-9692-4cdd-ab6f-35b903035027
 linkedin,SparrowDesk Phone Calls,Madhureema Burh,http://www.linkedin.com/in/madhureema-burh9495,Voice Agents,,2026-12-21 13:46,2026-12-21 13:46,1,sent,,322b3648-9bff-4b05-b921-ce1d7412685c,e663b497-b82e-4b6c-9306-88909c3620a3
+linkedin,SpeakON Agent,Amy Wang,http://www.linkedin.com/in/xqwang1996,Voice Agents,,2026-12-21 17:58,2026-12-21 17:58,1,sent,,ed86dad5-0f5a-4c5f-a553-dfe44dc598c3,7f509bd6-006e-4dde-b51d-4bd061fa4a98
 linkedin,Specsight,Ola Piętka,https://linkedin.com/in/olapietka,"AI infra tooling: RAG, evals, observability",,2026-12-17 16:59,2026-12-17 16:59,1,sent,,0c305ed1-8e5e-4a40-b8e6-193d481e3e3f,020d90d6-662e-4e3b-8419-8907ca15f46d
 linkedin,Speko,xeeshanpk Mohsin,https://linkedin.com/in/xeeshanpk-mohsin-4a1593199,Voice Agents,,2026-12-04 09:22,2026-12-04 09:22,1,sent,,2ec13ad5-7d5b-4404-a34d-a3b43c8fedad,14258d7f-3e90-4880-b39a-e6b192fe4361
 linkedin,Spiik,Karl-Magnus Spiik,https://linkedin.com/in/karl-magnus-spiik-15b90731,Voice Agents,,2026-12-21 14:58,2026-12-21 14:58,1,sent,,b7b1d66d-fbb6-4e31-ac0d-fc1828d11cfd,18d81135-36e6-4aa7-bd94-e8489aac22fb
