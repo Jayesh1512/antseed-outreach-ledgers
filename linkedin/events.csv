@@ -1,4 +1,4 @@
-# generated_at 2026-12-22 06:20 IST from the send log and live CRM - do not edit by hand
+# generated_at 2026-12-22 14:23 IST from the send log and live CRM - do not edit by hand
 channel,event_at_ist,event_date_ist,company,person,target,campaign_icp,result,detail,crm_card_id,crm_company_id
 linkedin,2026-11-29 05:30,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,sent,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
 linkedin,2026-11-29 17:35,2026-11-29,Peec AI,Daniel Drabo,https://www.linkedin.com/in/daniel-drabo/,GTM and Marketing,already_pending,1127-111,858b3024-4487-4887-9ca3-75cc7627fc7c,4da0b0bf-3dc1-4e26-9ec5-d9dc51e204c4
@@ -291,7 +291,7 @@ linkedin,2026-12-09 17:58,2026-12-09,QuickVOC,Konstantin Baturin,https://linkedi
 linkedin,2026-12-09 18:04,2026-12-09,TraceX,Charles Rollet,https://linkedin.com/in/charles-rollet,,sent,1209-697,2d1af446-5d11-4b31-93a2-1b6fc680a1c9,c3f834ec-c730-4de4-8a32-0defda808b81
 linkedin,2026-12-09 18:31,2026-12-09,Clam AI,Sokratis Vidros,https://www.linkedin.com/in/sokratisvidros/,AI security and compliance,sent,1209-698,8963c74f-26ad-45b8-b40d-bff833388c85,3c3fba2e-79bf-4fb0-9dcb-ce372f8f7e9e
 linkedin,2026-12-09 18:54,2026-12-09,Wand,Evan Nicoles,https://linkedin.com/in/enicoles,Voice Agents,sent,1209-699,0b9a5f54-2457-4e96-b3ea-4d4a5f5e4a22,f1daf065-1761-483e-abcf-013a43569ef2
-linkedin,2026-12-09 18:58,2026-12-09,Spira Maxima,Jianing Wei,https://linkedin.com/in/jianing-wei-4778a8383,GTM and Marketing,sent,1209-700,4452255d-784d-4446-8b9b-93bbc9f49cd6,961337a9-e337-4ab8-8ae9-81b5107c4a95
+linkedin,2026-12-09 18:58,2026-12-09,Spira Maxima,Jianing Wei,https://linkedin.com/in/jianing-wei-4778a8383,GTM and Marketing,sent,1209-700,,
 linkedin,2026-12-09 19:08,2026-12-09,Trypost,Paulo Castellano,https://linkedin.com/in/paulocastellano,Social media and content repurposing,sent,1209-701,9577bc85-e005-4bf9-afb5-0b6f9feb27e6,0d230ecf-8bbe-49da-a237-5c3209b09fac
 linkedin,2026-12-09 19:14,2026-12-09,Postbase,Syed Shah,https://linkedin.com/in/syedfounder,Social media and content repurposing,sent,1209-702,12556144-db13-4fd7-a086-d15dd8f595ad,30a60ae4-70f5-4fc9-8da8-b7c938a2a5fe
 linkedin,2026-12-09 19:21,2026-12-09,Open-creator,Dylan Zhuo,https://linkedin.com/in/dylan-zhuo,AI screen recording and demo tools,sent,1209-703,5929554c-ff8c-4cfc-b11f-acb2646738a4,c550cf14-6d70-4a89-8c19-7995ee2c2516
@@ -344,7 +344,7 @@ linkedin,2026-12-10 18:36,2026-12-10,Harmony,Nitzan Shapira,https://linkedin.com
 linkedin,2026-12-10 18:42,2026-12-10,daily.dev for agents,Ido Shamun,https://linkedin.com/in/ido-shamun,Mera News,sent,1205-523,cab925e4-9e59-4505-9ea6-fb9b02cb9db1,76bcad06-c6c0-4f30-887a-7415942a2257
 linkedin,2026-12-10 18:47,2026-12-10,NitroStack,Pablo Jimenez Godoy,https://linkedin.com/in/pablojgodoy,AI coding agents and code tooling,sent,1205-524,2d93e29c-e3de-4e1a-82b2-6492cdc08b89,69d2f797-2f8e-41f8-aa40-d1d1c33418a9
 linkedin,2026-12-10 18:54,2026-12-10,MyLens,Ardalan Mirshani,https://linkedin.com/in/mirshani,AI writing and content tools,sent,1206-527,14fcee16-5cbf-467e-b7ad-1f33c0770598,18b9530a-d63e-4287-9fc4-e8c77c2cf9a7
-linkedin,2026-12-10 19:00,2026-12-10,Ariso,Max Heckel,https://linkedin.com/in/max-heckel,,already_pending,1206-526,,
+linkedin,2026-12-10 19:00,2026-12-10,Ariso,Max Heckel,https://linkedin.com/in/max-heckel,,already_pending,1206-526,f2dd5840-f318-401f-9ebe-50df646bf95b,4cb00f4f-4b28-49fd-b715-41968f026b36
 linkedin,2026-12-10 19:01,2026-12-10,Pactto,Sherif Assaf,https://linkedin.com/in/sherif-assaf-6947a317,AI video generation and editing,sent,1206-528,97b76c06-ddd7-4767-bc80-099acc8285d1,98013fcd-eb37-43aa-a720-c8b495cfedd2
 linkedin,2026-12-10 19:32,2026-12-10,Traycer,Hardik Shingala,https://linkedin.com/in/hardik-shingala,,sent,1206-529,8462d7b9-da60-4cad-b70b-2e8775c3c2b9,42770932-eb57-42b1-9935-d6c23a9ac9e8
 linkedin,2026-12-10 19:39,2026-12-10,Cognizo,Mete K.,https://linkedin.com/in/metekabak,GTM and Marketing,sent,1206-530,a92df0ce-db95-4ab8-8772-5d70b2f5e1ae,3a1e6c24-938a-473b-ad36-0bacb5ea2d82
@@ -477,7 +477,7 @@ linkedin,2026-12-15 20:23,2026-12-15,Lumibot,Alicja Grzesik,http://www.linkedin.
 linkedin,2026-12-15 20:27,2026-12-15,opendesign,Ronen Kadushin,https://linkedin.com/in/ronen-kadushin-58b7801,AI creative generation platforms (multi-model aggregators),sent,1215-L18,b33f76de-6e18-45f8-91c4-0436eab885b2,82dae8f3-13b5-4fa7-b009-4e96f2205560
 linkedin,2026-12-15 20:33,2026-12-15,superagent,Yuriy Braterskyy,https://linkedin.com/in/braterskyy,AI security and compliance,sent,1215-L19,7063402e-70cb-494a-a2ad-26c9a521e3ca,36275abb-12d5-47d4-a761-ff8c1e0b00ed
 linkedin,2026-12-15 20:39,2026-12-15,modem,Ben Vinegar,https://www.linkedin.com/in/benvinegar,AI automation and agent orchestration,sent,1215-L20,33cfa8dd-5b6c-4805-8751-537a7e114329,c5f0adf6-2d06-4838-8730-fa14e200a5bb
-linkedin,2026-12-15 20:45,2026-12-15,ibl,C. P. Pandey,https://linkedin.com/in/c-p-pandey-09ba715,AI education and tutoring,sent,1215-L22,734d364d-4a2e-4153-a700-b1abf6b61842,af27ce74-1e97-49cc-9649-05e8de1bfd46
+linkedin,2026-12-15 20:45,2026-12-15,ibl,C. P. Pandey,https://linkedin.com/in/c-p-pandey-09ba715,AI education and tutoring,sent,1215-L22,,
 linkedin,2026-12-15 21:10,2026-12-15,pika,Matan Cohen Grumi,https://linkedin.com/in/matan-cohen-grumi-6224a1287,AI creative generation platforms (multi-model aggregators),sent,1215-L23,3281f7ce-5ff6-4f0a-9ffa-21e7af04449f,c808592b-6387-4b26-b8ac-c397fbfe9d41
 linkedin,2026-12-15 21:19,2026-12-15,trustgraph,Mark Adams,https://linkedin.com/in/cybermaggedon,"Agent infrastructure: memory, evals and guardrails",sent,1215-L25,40db7a65-3b49-49e6-b6b8-680c63890298,15ca786c-5ca1-458f-8273-1bfa2270ac39
 linkedin,2026-12-15 21:26,2026-12-15,budibase,Michael Shanks,https://linkedin.com/in/mjashanks,AI automation and agent orchestration,sent,1215-L26,f395d9e9-f67c-409b-acbc-1f439fd13cb2,ed515183-149c-4b21-b5cb-52cfa64d1c1b
@@ -553,7 +553,7 @@ linkedin,2026-12-16 19:36,2026-12-16,Antelog,Dheeraj Sarwaiya,https://linkedin.c
 linkedin,2026-12-16 19:44,2026-12-16,Runway,Yaseen Ali,https://linkedin.com/in/yaseen-ali-35734a40,AI creative generation platforms (multi-model aggregators),sent,1216-870,f9379ca0-8f0c-41a9-b7ce-a8ff911db899,f2ce688e-bb7e-4456-8cc5-8bf7bf4f2fec
 linkedin,2026-12-16 19:50,2026-12-16,Cognigy,Jaimie Spears,http://www.linkedin.com/in/jaimie-spears,Voice Agents,sent,1216-872,aac695f9-7b2d-45c9-ac85-2844cc5ebc08,67030c35-f878-413a-a1d7-ae847b79f5d2
 linkedin,2026-12-16 19:57,2026-12-16,Cognigy,Michael Gruen,http://www.linkedin.com/in/michaelgruen1,Voice Agents,sent,1216-873,aac695f9-7b2d-45c9-ac85-2844cc5ebc08,67030c35-f878-413a-a1d7-ae847b79f5d2
-linkedin,2026-12-16 20:04,2026-12-16,Maximem Synap,Anish Yadav,http://www.linkedin.com/in/visy-ani,"Knowledge base, notes and second brain",sent,1216-874,d46e355c-8dcf-487f-bab4-77a91eed4918,3fd61711-8982-4343-b9b5-6e6f06e224d1
+linkedin,2026-12-16 20:04,2026-12-16,Maximem Synap,Anish Yadav,http://www.linkedin.com/in/visy-ani,"Knowledge base, notes and second brain",sent,1216-874,,
 linkedin,2026-12-17 16:21,2026-12-17,Kai,Victor Kwok,https://linkedin.com/in/victor-kwok-8979404a/,"AI image, design and creative tooling",sent,1205-508,f26777cf-83fc-4994-b78c-a5a1d648ab48,32aec15e-cf8b-4549-a14e-81684e86b8e1
 linkedin,2026-12-17 16:27,2026-12-17,testifly,Eyal Nayowitz,https://www.linkedin.com/in/eyal-nayowitz-54934112/,AI automation and agent orchestration,sent,1207-571,144fc1a5-6844-44a1-8051-d5e5726290a0,f9697d0f-dd28-41a6-a9f5-fdaf10e8b6b0
 linkedin,2026-12-17 16:35,2026-12-17,skit.ai,Aditya Satyavada,https://linkedin.com/in/adityasatyavada,Voice Agents,sent,1207-582,98dffd36-de23-46e2-b935-9769824c9491,e8b10a8f-0277-4b03-8db1-fc7e107fd697
